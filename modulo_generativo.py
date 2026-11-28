@@ -1013,7 +1013,7 @@ def run_from_m1_social_story(
     media_lang: str = "pt-BR",
     seed: int = 42,
     print_json: bool = False,
-    max_pessoas: int = 1,
+    max_pessoas: int = 5,
     tipo_desastre: str = "inundacao",
     random_choice: bool = True,
 ) -> Dict[str, Any]:
@@ -1147,7 +1147,7 @@ def _build_arg_parser() -> argparse.ArgumentParser:
         "--n_pessoas",
         dest="max_pessoas",
         type=int,
-        default=1,
+        default=5,
         help="Quantidade de pessoas a processar (padrão=1; máximo = nº de linhas da matriz_caa_ajustada).",
     )
     p.add_argument(
