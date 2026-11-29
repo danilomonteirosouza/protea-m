@@ -63,6 +63,7 @@ def verificar(out: Path, completo: bool = True) -> list[str]:
 
 if __name__ == "__main__":  # pragma: no cover
     import sys
-    alvo = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[2] / "resultados_tese" / "preditivo"
+    padrao = Path(__file__).resolve().parents[2] / "resultados_tese" / "preditivo"
+    alvo = Path(sys.argv[1]) if len(sys.argv) > 1 else padrao
     probs = verificar(alvo, completo="--parcial" not in sys.argv)
     print("OK: todas as conferências passaram" if not probs else "\n".join(probs))

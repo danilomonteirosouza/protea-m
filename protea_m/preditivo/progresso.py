@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import logging
+import math
 import sys
 import time
 from pathlib import Path
@@ -56,6 +57,6 @@ class Progresso:
         taxa = self.feito_nesta_sessao / dec if dec > 0 else 0.0
         resto = (self.total - self.feito) / taxa if taxa > 0 else float("nan")
         pct = 100.0 * self.feito / self.total
-        eta = fmt_dur(resto) if resto == resto else "?"
+        eta = fmt_dur(resto) if math.isfinite(resto) else "?"
         self.lg.info(f"[{self.etapa}] concluído {chave} | {pct:5.1f}% | decorrido {fmt_dur(dec)} "
                      f"| ETA {eta} {extra}")

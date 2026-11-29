@@ -8,14 +8,22 @@ from sklearn.preprocessing import StandardScaler
 
 from protea_m.preditivo import elm as E
 from protea_m.preditivo.comparadores import FrankHall, RegraPROC
-from protea_m.preditivo.dados import (BLOCOS, CAMINHO_PADRAO, TAMANHOS_BLOCOS, VARIAVEIS_ENTRADA,
-                                      carregar_marsoch, nivel_regra_proc)
+from protea_m.preditivo.dados import (
+    BLOCOS,
+    CAMINHO_PADRAO,
+    TAMANHOS_BLOCOS,
+    VARIAVEIS_ENTRADA,
+    carregar_marsoch,
+    nivel_regra_proc,
+)
 from protea_m.preditivo.metricas import ece, metricas_binarias, metricas_ordinais
 from protea_m.preditivo.particoes import particao_externa, particao_operacao
 
 
 @pytest.fixture(scope="module")
 def base():
+    if not CAMINHO_PADRAO.exists():
+        pytest.skip("base MARSOCH ausente (defina PROTEA_MARSOCH_CSV)")
     return carregar_marsoch()
 
 
@@ -51,7 +59,8 @@ def test_label_smoothing():
 
 def test_ridge_forma_fechada():
     rng = np.random.default_rng(0)
-    X = rng.normal(size=(200, 83)); y = rng.integers(1, 8, 200)
+    X = rng.normal(size=(200, 83))
+    y = rng.integers(1, 8, 200)
     m = E.ELM(64, "relu", 0.5, 7).fit(X, E.suavizar(E.one_hot(y), 0.1))
     H = m.oculta(X)
     Yt = E.suavizar(E.one_hot(y), 0.1)
@@ -65,7 +74,9 @@ def test_ridge_forma_fechada():
 @pytest.mark.parametrize("ativ", E.ATIVACOES)
 def test_busca_espectral_igual_a_forma_fechada(ativ):
     rng = np.random.default_rng(1)
-    Xtr = rng.normal(size=(150, 83)); ytr = rng.integers(1, 8, 150); Xva = rng.normal(size=(40, 83))
+    Xtr = rng.normal(size=(150, 83))
+    ytr = rng.integers(1, 8, 150)
+    Xva = rng.normal(size=(40, 83))
     out = E.probas_grade(Xtr, ytr, Xva, 32, ativ, [0.1, 10.0], [0.0, 0.2], 3, 99)
     for i, lam in enumerate([0.1, 10.0]):
         for j, eps in enumerate([0.0, 0.2]):
@@ -75,7 +86,8 @@ def test_busca_espectral_igual_a_forma_fechada(ativ):
 
 def test_ensemble_media_e_logits():
     rng = np.random.default_rng(2)
-    X = rng.normal(size=(100, 83)); y = rng.integers(1, 8, 100)
+    X = rng.normal(size=(100, 83))
+    y = rng.integers(1, 8, 100)
     ens = E.EnsembleELM(32, "swish", 1.0, 4, 0.05, 3).fit(X, y)
     P = np.mean([m.predict_proba(X) for m in ens.membros], axis=0)
     assert np.allclose(ens.proba_nao_calibrada(X), P)
@@ -84,7 +96,8 @@ def test_ensemble_media_e_logits():
 
 def test_temperatura_nao_muda_argmax():
     rng = np.random.default_rng(3)
-    X = rng.normal(size=(300, 83)); y = rng.integers(1, 8, 300)
+    X = rng.normal(size=(300, 83))
+    y = rng.integers(1, 8, 300)
     ens = E.EnsembleELM(64, "relu", 1.0, 5, 0.1, 4).fit(X, y)
     base_arg = ens.predict(X)
     for T in [0.05, 0.3, 1.0, 2.5, 9.0]:
@@ -98,7 +111,8 @@ def test_temperatura_nao_muda_argmax():
 
 def test_reprodutibilidade_por_semente():
     rng = np.random.default_rng(4)
-    X = rng.normal(size=(120, 83)); y = rng.integers(1, 8, 120)
+    X = rng.normal(size=(120, 83))
+    y = rng.integers(1, 8, 120)
     a = E.EnsembleELM(32, "elu", 1.0, 3, 0.1, 11).fit(X, y).proba_nao_calibrada(X)
     b = E.EnsembleELM(32, "elu", 1.0, 3, 0.1, 11).fit(X, y).proba_nao_calibrada(X)
     c = E.EnsembleELM(32, "elu", 1.0, 3, 0.1, 12).fit(X, y).proba_nao_calibrada(X)
@@ -138,7 +152,8 @@ def test_padronizacao_sem_vazamento(base):
 
 def test_frank_hall_distribuicao():
     rng = np.random.default_rng(5)
-    X = rng.normal(size=(300, 5)); y = np.clip((X[:, 0] * 2 + 4).round().astype(int), 1, 7)
+    X = rng.normal(size=(300, 5))
+    y = np.clip((X[:, 0] * 2 + 4).round().astype(int), 1, 7)
     P = FrankHall(1.0).fit(X, y).proba(X)
     assert np.allclose(P.sum(1), 1) and (P >= 0).all()
 
@@ -154,9 +169,11 @@ def test_metricas_basicas():
 
 
 def test_preditor_binario_f():
+    pytest.importorskip("dependable_xai")
     from protea_m.cefc.preditor import PreditorBinarioELM
     rng = np.random.default_rng(6)
-    X = rng.normal(size=(80, 83)); y = rng.integers(1, 8, 80)
+    X = rng.normal(size=(80, 83))
+    y = rng.integers(1, 8, 80)
     ens = E.EnsembleELM(32, "selu", 1.0, 3, 0.1, 5).fit(X, y)
     ens.T = 0.7
     a = ens.para_arrays()

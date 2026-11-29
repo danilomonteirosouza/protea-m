@@ -6,8 +6,9 @@ f = p5 + p6 + p7 (Eq. f_binaria), igual para todos os modelos.
 from __future__ import annotations
 
 import itertools
+from collections.abc import Callable
 from dataclasses import dataclass
-from typing import Any, Callable
+from typing import Any
 
 import numpy as np
 from sklearn.calibration import CalibratedClassifierCV

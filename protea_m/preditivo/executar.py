@@ -81,7 +81,9 @@ def _trabalhador_cefc(cfg: dict, explicador: str, k: int) -> tuple[str, int, flo
     res = ler_pickle(ckpt_preditivo(cfg, "elm", k))
     part = res["particao"]
     mean, scale = res["scaler_mean"], res["scaler_scale"]
-    std = lambda idx: (base.X[idx] - mean) / scale  # noqa: E731
+
+    def std(idx):
+        return (base.X[idx] - mean) / scale
     backend = cfg["cefc"].get("backend", "numpy")
     pred = PreditorBinarioELM.de_checkpoint(res, backend=backend)
     logger = criar_logger(dir_saida(cfg) / "logs" / f"cefc_{explicador}_k{k}.log",
@@ -101,11 +103,8 @@ def _trabalhador_cefc(cfg: dict, explicador: str, k: int) -> tuple[str, int, flo
 def _init_trabalhador(threads: int) -> None:
     for v in ("OMP_NUM_THREADS", "MKL_NUM_THREADS", "OPENBLAS_NUM_THREADS"):
         os.environ[v] = str(threads)
-    try:
-        from threadpoolctl import threadpool_limits
-        threadpool_limits(threads)
-    except Exception:
-        pass
+    from threadpoolctl import threadpool_limits
+    threadpool_limits(threads)
 
 
 def etapa_cefc(cfg: dict, logger) -> None:
@@ -134,7 +133,7 @@ def etapa_cefc(cfg: dict, logger) -> None:
             try:
                 _, _, seg = f.result()
                 prog.concluir(f"{e}_k{k}", f"| bloco em {fmt_dur(seg)}")
-            except Exception as err:  # registra e segue; a retomada refaz o bloco
+            except Exception as err:  # noqa: BLE001 - registra e segue; a retomada refaz o bloco
                 falhas.append((e, k))
                 logger.error(f"[cefc] bloco {e}_k{k} falhou: {err}\n{traceback.format_exc()}")
     if falhas:
@@ -158,7 +157,7 @@ def checar_ambiente_gpu() -> str:
     try:
         import torch
         return f"torch {torch.__version__}; cuda={torch.cuda.is_available()}"
-    except Exception as err:
+    except ImportError as err:
         return f"torch indisponível ({type(err).__name__})"
 
 
@@ -166,5 +165,11 @@ def resumo_tempo(t0: float) -> str:
     return fmt_dur(time.time() - t0)
 
 
-__all__ = ["ler_config", "etapa_preditiva", "etapa_cefc", "etapa_operacao", "logger_principal",
-           "np"]
+__all__ = [
+    "etapa_cefc",
+    "etapa_operacao",
+    "etapa_preditiva",
+    "ler_config",
+    "logger_principal",
+    "np",
+]

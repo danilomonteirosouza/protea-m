@@ -15,7 +15,7 @@ from __future__ import annotations
 import hashlib
 import json
 import time
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 import joblib
@@ -88,10 +88,15 @@ def construir_modelo_operacao(cfg: dict, base: BaseMarsoch, logger, destino: Pat
         if velho.stem[5:] not in explicadores:
             velho.unlink()
     arquivos = sorted(destino.glob("elm.npz")) + sorted(destino.glob("cefc_*.joblib"))
+    # Versão determinística: conteúdo numérico do modelo (não os bytes do zip, que têm data/hora).
     h = hashlib.sha256()
-    for f in arquivos:
-        h.update(f.name.encode())
-        h.update(_sha(f).encode())
+    for nome in ("W", "b", "B"):
+        h.update(np.ascontiguousarray(a[nome], dtype=np.float64).tobytes())
+    h.update(np.ascontiguousarray(mean, dtype=np.float64).tobytes())
+    h.update(np.ascontiguousarray(scale, dtype=np.float64).tobytes())
+    h.update(json.dumps({"theta": theta, "T": res["elm_meta"]["T"],
+                         "cefc": {e: {k: cefc_meta[e][k] for k in ("limiar", "certificado", "U", "n", "k")}
+                                  for e in sorted(cefc_meta)}}, sort_keys=True, default=str).encode())
     perfil = str(cfg.get("perfil", ""))
     versao = ("protea-m-preditivo-" + ("provisorio-" if perfil != "full" else "") + h.hexdigest()[:12])
     padrao = explicador_padrao or cfg["operacao"].get("explicador")
@@ -101,12 +106,13 @@ def construir_modelo_operacao(cfg: dict, base: BaseMarsoch, logger, destino: Pat
         "versao": versao,
         "provisorio": perfil != "full",
         "perfil_config": perfil,
-        "criado_em": datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds"),
+        "config_hash": _hash_config(cfg),
+        "criado_em": datetime.now(UTC).astimezone().isoformat(timespec="seconds"),
         "dados_sha256": base.sha256,
         "semente": semente,
         "variaveis": VARIAVEIS_ENTRADA,
-        "particoes": {"fit": int(len(part.fit)), "temp": int(len(part.temp)),
-                      "cefc": int(len(part.cefc))},
+        "particoes": {"fit": len(part.fit), "temp": len(part.temp),
+                      "cefc": len(part.cefc)},
         "theta": theta,
         "elm": res["elm_meta"],
         "kappa_w_interno": max(r["kappa_w_interno"] for r in tabela),
@@ -120,6 +126,11 @@ def construir_modelo_operacao(cfg: dict, base: BaseMarsoch, logger, destino: Pat
     (destino / "modelo.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     _CACHE.clear()
     return meta
+
+
+def _hash_config(cfg: dict) -> str:
+    from .api import hash_config
+    return hash_config(cfg)
 
 
 def _calibrar_um(res, X_ref, X_cefc, e, cfg, backend, log, ck):

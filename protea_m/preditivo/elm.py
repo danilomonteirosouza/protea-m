@@ -89,7 +89,7 @@ class ELM:
     def oculta(self, X: np.ndarray) -> np.ndarray:
         return ativacao(self.ativ, X @ self.W.T + self.b)
 
-    def fit(self, X: np.ndarray, Y_suave: np.ndarray) -> "ELM":
+    def fit(self, X: np.ndarray, Y_suave: np.ndarray) -> ELM:
         self.W, self.b = sortear_camada(self.L, X.shape[1], self.semente)
         H = self.oculta(X)
         A = H.T @ H + self.lam * np.eye(self.L)
@@ -116,7 +116,7 @@ class EnsembleELM:
     T: float = 1.0
     membros: list[ELM] = field(default_factory=list)
 
-    def fit(self, X: np.ndarray, y: np.ndarray) -> "EnsembleELM":
+    def fit(self, X: np.ndarray, y: np.ndarray) -> EnsembleELM:
         Yt = suavizar(one_hot(y), self.eps)
         self.membros = [
             ELM(self.L, self.ativ, self.lam, semente_estavel("elm", self.semente_base, m)).fit(X, Yt)
@@ -155,7 +155,7 @@ class EnsembleELM:
         }
 
     @classmethod
-    def de_arrays(cls, meta: dict, arrays: dict) -> "EnsembleELM":
+    def de_arrays(cls, meta: dict, arrays: dict) -> EnsembleELM:
         ens = cls(L=int(meta["L"]), ativ=meta["ativ"], lam=float(meta["lam"]), M=int(meta["M"]),
                   eps=float(meta["eps"]), semente_base=int(meta["semente_base"]), T=float(meta["T"]))
         ens.membros = []

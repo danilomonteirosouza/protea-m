@@ -160,7 +160,7 @@ class ResultadosCEFC:
                     "certificado": bool(s["meta_gate_certified"]),
                     "t_estrela": float(s["meta_gate_selection_threshold"]),
                     "motivo": s["meta_gate_rejection_reason"],
-                    "N_e": int(len(R)),
+                    "N_e": len(R),
                     "cobertura": float(A.mean()),
                     "uvefr": float(np.mean(Y * A)),
                     "risco_aceito": float(Y[A].mean()) if A.any() else float("nan"),
@@ -187,7 +187,7 @@ class ResultadosCEFC:
                 "explicador": e, "nome": NOMES_EXPLICADORES[e],
                 "variantes_por_instancia": int(len(R) / (700 * len(self.dobras))) if len(R) % 700 == 0 else
                 float(len(R) / max(1, len(set(zip(R.dobra, R.instance))))),
-                "N_e_total": int(len(R)),
+                "N_e_total": len(R),
                 "m_gate": c.m_gate.mean(), "n": c.n.mean(), "k": c.k.mean(),
                 "t_estrela": cert.t_estrela.mean() if len(cert) else float("nan"),
                 "U": c.U.mean(), "dobras_certificadas": int(c.certificado.sum()),
@@ -359,7 +359,7 @@ class ResultadosCEFC:
         linhas = []
         for c in np.linspace(0.01, 1.0, pontos):
             A = np.zeros(len(R))
-            for k, p in ordens.items():
+            for p in ordens.values():
                 A[p[:max(1, int(np.ceil(c * len(p))))]] = 1.0
             risco = float((Y * A).sum() / A.sum())
             lo, hi = self.bootstrap(R, Y * A, A, B, semente + 3)

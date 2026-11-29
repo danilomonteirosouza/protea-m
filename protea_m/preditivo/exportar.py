@@ -8,7 +8,7 @@ import json
 import platform
 import subprocess
 import sys
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from importlib import metadata
 from pathlib import Path
 
@@ -19,8 +19,14 @@ from scipy import stats
 from .comparadores import NOMES_MODELOS, NOMES_TEX
 from .dados import carregar_marsoch, sha256_arquivo
 from .executar import RAIZ_REPO, caminho_dados, ckpt_preditivo, dir_saida
-from .metricas import (confiabilidade, matriz_confusao, metricas_binarias, metricas_ordinais,
-                       metricas_por_nivel, nll_media)
+from .metricas import (
+    confiabilidade,
+    matriz_confusao,
+    metricas_binarias,
+    metricas_ordinais,
+    metricas_por_nivel,
+    nll_media,
+)
 from .protocolo import ler_pickle
 
 ROMANOS = ["I", "II", "III", "IV", "V", "VI", "VII"]
@@ -65,10 +71,10 @@ def tabular(colspec: str, cabecalho: list[str], linhas: list[list[str]], meio: l
     """Só o corpo da tabela (linhas entre \\midrule e \\bottomrule), conforme o layout do contrato v2;
     o cabeçalho vai como comentário LaTeX, só para conferência."""
     out = ["% colunas: " + " | ".join(cabecalho)]
-    for i, l in enumerate(linhas):
+    for i, linha in enumerate(linhas):
         if meio and i in meio:
             out.append("\\midrule")
-        out.append(" & ".join(l) + " \\\\")
+        out.append(" & ".join(linha) + " \\\\")
     return "\n".join(out) + "\n"
 
 
@@ -189,11 +195,11 @@ def exportar_preditivo(cfg, base, R, V: Valores, out: Path) -> pd.DataFrame:
             P = r["P_teste"]
             ord_rows.append({"modelo": m, "dobra": r["dobra"], **metricas_ordinais(y, P)})
             bin_rows.append({"modelo": m, "dobra": r["dobra"], **metricas_binarias(bb, P[:, 4:7].sum(1))})
-    O = pd.DataFrame(ord_rows)
+    Ord = pd.DataFrame(ord_rows)
     Bn = pd.DataFrame(bin_rows)
-    O.to_csv(out / "csv" / "resultados_ordinal_por_dobra.csv", index=False)
+    Ord.to_csv(out / "csv" / "resultados_ordinal_por_dobra.csv", index=False)
     Bn.to_csv(out / "csv" / "resultados_binaria_por_dobra.csv", index=False)
-    resumo_o = O.groupby("modelo")[MET_ORD].agg(["mean", "std"])
+    resumo_o = Ord.groupby("modelo")[MET_ORD].agg(["mean", "std"])
     resumo_b = Bn.groupby("modelo")[MET_BIN].agg(["mean", "std"])
     resumo_o.to_csv(out / "csv" / "resultados_ordinal.csv")
     resumo_b.to_csv(out / "csv" / "resultados_binaria.csv")
@@ -310,7 +316,7 @@ def exportar_preditivo(cfg, base, R, V: Valores, out: Path) -> pd.DataFrame:
     fig_fronteira_custo(resumo_o, cm_, modelos, out / "figuras" / "fronteira_custo.pdf", V)
 
     # ---------------- testes estatísticos ----------------
-    exportar_testes(O, pred, modelos, V, out)
+    exportar_testes(Ord, pred, modelos, V, out)
     return pred
 
 
@@ -392,13 +398,13 @@ def mcnemar(acerto_a: np.ndarray, acerto_b: np.ndarray) -> tuple[float, float, i
     return chi2, float(stats.chi2.sf(chi2, 1)), n01, n10, "qui-quadrado"
 
 
-def exportar_testes(O, pred, modelos, V, out):
+def exportar_testes(Ord, pred, modelos, V, out):
     comps = [m for m in modelos if m != "elm"]
-    ke = O[O.modelo == "elm"].sort_values("dobra").kappa_w.to_numpy()
+    ke = Ord[Ord.modelo == "elm"].sort_values("dobra").kappa_w.to_numpy()
     ae = (pred[pred.modelo == "elm"].sort_values("idx_base").eval("nivel_previsto == nivel_verdadeiro")).to_numpy()
     rows = []
     for c in comps:
-        kc = O[O.modelo == c].sort_values("dobra").kappa_w.to_numpy()
+        kc = Ord[Ord.modelo == c].sort_values("dobra").kappa_w.to_numpy()
         d = ke - kc
         sd = d.std(ddof=1)
         sw = stats.shapiro(d).pvalue if sd > 0 else float("nan")
@@ -419,7 +425,8 @@ def exportar_testes(O, pred, modelos, V, out):
     lin = []
     for _, r in T.iterrows():
         c = r.comparador
-        lin.append([f"ELM $\\times$ {NOMES_TEX[c]}", br(r.delta_medio_kappa_w, 4), fp(r.shapiro_p) if np.isfinite(r.shapiro_p) else "---",
+        lin.append([f"ELM $\\times$ {NOMES_TEX[c]}", br(r.delta_medio_kappa_w, 4),
+                    fp(r.shapiro_p) if np.isfinite(r.shapiro_p) else "---",
                     br(r.t, 2), fp(r.p_t_holm), br(r.d_z, 2), f"{br(r.mcnemar_chi2, 2)} ({fp(r.mcnemar_p_holm)})"])
         for k in ("delta_medio_kappa_w", "shapiro_p", "t", "p_t", "p_t_holm", "d_z", "mcnemar_chi2",
                   "mcnemar_p", "mcnemar_p_holm"):
@@ -483,8 +490,8 @@ def fig_roc(pred, modelos, caminho, V):
     az.set_ylim(0.85, 1.002)
     az.set_title("(b) Ampliação do canto superior esquerdo", fontsize=9)
     virgula(ax, az)
-    h, l = ax.get_legend_handles_labels()
-    fig.legend(h, l, loc="lower center", ncol=3, frameon=False, fontsize=6.8, bbox_to_anchor=(0.5, -0.10))
+    h, rotulos = ax.get_legend_handles_labels()
+    fig.legend(h, rotulos, loc="lower center", ncol=3, frameon=False, fontsize=6.8, bbox_to_anchor=(0.5, -0.10))
     fig.tight_layout(rect=(0, 0.08, 1, 1))
     fig.savefig(caminho)
     plt.close(fig)
@@ -688,7 +695,8 @@ def exportar_cefc(cfg, base, R, V: Valores, out: Path, rc, pred: pd.DataFrame) -
     c = rc.comparadores(escolhido, B, sem)
     lin = []
     for _, r in c.iterrows():
-        dc = "---" if r.dobras_certificadas is None or pd.isna(r.dobras_certificadas) else f"{int(r.dobras_certificadas)}/{n_dob}"
+        sem_cert = r.dobras_certificadas is None or pd.isna(r.dobras_certificadas)
+        dc = "---" if sem_cert else f"{int(r.dobras_certificadas)}/{n_dob}"
         lin.append([r.rotulo, dc, br(r.cobertura), br(r.uvefr), br(r.risco_aceito), br(r.aurc_e)])
         for k in ("cobertura", "uvefr", "risco_aceito", "aurc_e", "dif_uvefr_ponto_operacao", "dif_ic_inf",
                   "dif_ic_sup", "dif_uvefr_cobertura_pareada", "dif_par_ic_inf", "dif_par_ic_sup"):
@@ -753,7 +761,7 @@ def exportar_cefc(cfg, base, R, V: Valores, out: Path, rc, pred: pd.DataFrame) -
                 linhas.append({"explicador": e, "decisao": dec, "n": 0})
                 continue
             err = np.abs(qq.nivel_previsto - qq.nivel_verdadeiro)
-            linhas.append({"explicador": e, "decisao": dec, "n": int(len(qq)), "proporcao": len(qq) / len(q),
+            linhas.append({"explicador": e, "decisao": dec, "n": len(qq), "proporcao": len(qq) / len(q),
                            "acuracia_nivel": float((err == 0).mean()), "mae": float(err.mean()),
                            "acerto_pm1": float((err <= 1).mean()),
                            "acuracia_binaria": float((qq.pred_binaria == qq.binario_verdadeiro).mean())})
@@ -834,8 +842,8 @@ def fig_risco_cobertura(curvas, tab, alpha, caminho):
         ax.set_xlabel("Cobertura")
     for ax in axs[:, 0]:
         ax.set_ylabel("Risco entre as liberadas")
-    h, l = axs.ravel()[0].get_legend_handles_labels()
-    fig.legend(h, l, loc="lower center", ncol=4, frameon=False, fontsize=7.5, bbox_to_anchor=(0.5, -0.04))
+    h, rotulos = axs.ravel()[0].get_legend_handles_labels()
+    fig.legend(h, rotulos, loc="lower center", ncol=4, frameon=False, fontsize=7.5, bbox_to_anchor=(0.5, -0.04))
     fig.tight_layout(rect=(0, 0.04, 1, 1))
     fig.savefig(caminho)
     plt.close(fig)
@@ -845,7 +853,7 @@ def fig_risco_cobertura(curvas, tab, alpha, caminho):
 def _versao(pkg):
     try:
         return metadata.version(pkg)
-    except Exception:
+    except metadata.PackageNotFoundError:
         return None
 
 
@@ -853,22 +861,22 @@ def escrever_manifesto(cfg, out: Path, comando: str, escolhido):
     import dependable_xai
     try:
         commit = subprocess.run(["git", "-C", str(RAIZ_REPO), "rev-parse", "HEAD"], capture_output=True,
-                                text=True).stdout.strip()
-    except Exception:
+                                text=True, check=False).stdout.strip() or None
+    except OSError:
         commit = None
     gpu = None
     try:
         import torch
         gpu = torch.cuda.get_device_name(0) if torch.cuda.is_available() else None
-    except Exception:
-        pass
+    except ImportError:
+        gpu = None
     tempos = {}
     for sub in ("preditivo", "cefc"):
         d = out / "checkpoints" / sub
         s = 0.0
         for f in d.glob("*.pkl") if d.exists() else []:
             r = ler_pickle(f)
-            s += float(r.get("segundos", 0.0)) + float(r.get("tempo_selecao_s", 0.0)) + float(r.get("tempo_treino_s", 0.0))
+            s += sum(float(r.get(c, 0.0)) for c in ("segundos", "tempo_selecao_s", "tempo_treino_s"))
         tempos[sub + "_soma_segundos"] = s
     op = out / "modelo_operacao" / "modelo.json"
     arquivos = {}
@@ -876,7 +884,7 @@ def escrever_manifesto(cfg, out: Path, comando: str, escolhido):
         if f.is_file() and "checkpoints" not in f.parts and "logs" not in f.parts and f.name != "manifesto.json":
             arquivos[str(f.relative_to(out)).replace("\\", "/")] = hashlib.sha256(f.read_bytes()).hexdigest()
     man = {
-        "gerado_em": datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds"),
+        "gerado_em": datetime.now(UTC).astimezone().isoformat(timespec="seconds"),
         "comando": comando,
         "config": cfg["_arquivo"], "config_sha256": sha256_arquivo(Path(cfg["_arquivo"])),
         "perfil": cfg.get("perfil"), "semente": cfg["semente"],

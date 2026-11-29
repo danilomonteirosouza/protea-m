@@ -15,13 +15,15 @@ import copy
 import time
 
 import numpy as np
-
 from dependable_xai.block_runner import ExplainerBlockRunner
 from dependable_xai.data import DatasetBundle, SplitBundle
 from dependable_xai.evaluation import fit_risk_stack
 from dependable_xai.explainers import build_explainer
-from dependable_xai.observations import (collect_observations, sample_one_variant_per_instance,
-                                         split_calibration_by_instance)
+from dependable_xai.observations import (
+    collect_observations,
+    sample_one_variant_per_instance,
+    split_calibration_by_instance,
+)
 from dependable_xai.rng_utils import stable_rng
 from dependable_xai.strategy import build_scientific_strategy
 
@@ -193,10 +195,10 @@ def calibrar_operacao(*, preditor, X_ref, X_cefc, explicador: str, cfg_cefc: dic
         "k": int(policy.certification_failures),
         "m_gate": int(policy.gate_total),
         "motivo": policy.rejection_reason,
-        "instancias": {"risk_fit": int(len(np.unique(risk_fit.instance_ids))),
-                       "risk_cal": int(len(np.unique(risk_cal.instance_ids))),
-                       "gate_cal": int(len(np.unique(gate.instance_ids)))},
-        "observacoes_calibracao": int(len(batch.failures)),
+        "instancias": {"risk_fit": len(np.unique(risk_fit.instance_ids)),
+                       "risk_cal": len(np.unique(risk_cal.instance_ids)),
+                       "gate_cal": len(np.unique(gate.instance_ids))},
+        "observacoes_calibracao": len(batch.failures),
         "prevalencia_erro_calibracao": float(np.mean(batch.failures)),
         "segundos": time.perf_counter() - t0,
         "parametros_explicador": params,

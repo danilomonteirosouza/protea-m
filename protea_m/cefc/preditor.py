@@ -9,7 +9,13 @@ from __future__ import annotations
 import numpy as np
 from dependable_xai.contracts import Predictor
 
-from protea_m.preditivo.elm import ELU_ALPHA, LEAKY_ALPHA, SELU_ALPHA, SELU_LAMBDA, ativacao
+from protea_m.preditivo.elm import (
+    ELU_ALPHA,
+    LEAKY_ALPHA,
+    SELU_ALPHA,
+    SELU_LAMBDA,
+    ativacao,
+)
 
 
 class PreditorBinarioELM(Predictor):
@@ -32,7 +38,7 @@ class PreditorBinarioELM(Predictor):
             self._Bt = torch.as_tensor(self.B, dtype=torch.float32, device=device)
 
     @classmethod
-    def de_checkpoint(cls, res: dict, **kw) -> "PreditorBinarioELM":
+    def de_checkpoint(cls, res: dict, **kw) -> PreditorBinarioELM:
         a, m = res["elm_arrays"], res["elm_meta"]
         return cls(a["W"], a["b"], a["B"], m["ativ"], m["T"], **kw)
 

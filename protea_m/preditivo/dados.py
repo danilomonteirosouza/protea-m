@@ -8,6 +8,7 @@ sínteses do PROC (3), contexto (8) e perfil sensorial (9).
 from __future__ import annotations
 
 import hashlib
+import os
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -44,7 +45,9 @@ N_NIVEIS = 7
 FAIXAS_PROC = [(0, 20, 1), (21, 40, 2), (41, 60, 3), (61, 80, 4), (81, 100, 5), (101, 120, 6),
                (121, 200, 7)]
 
-CAMINHO_PADRAO = Path(__file__).resolve().parents[3] / "marsoch" / "v2" / "marsoch_v2.csv"
+# Base MARSOCH: variável de ambiente PROTEA_MARSOCH_CSV ou o clone vizinho dados/marsoch.
+CAMINHO_PADRAO = Path(os.environ.get("PROTEA_MARSOCH_CSV") or
+                      Path(__file__).resolve().parents[3] / "marsoch" / "v2" / "marsoch_v2.csv")
 
 
 def nivel_regra_proc(proc_total: np.ndarray) -> np.ndarray:

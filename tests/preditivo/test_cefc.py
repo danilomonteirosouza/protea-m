@@ -2,6 +2,9 @@
 from __future__ import annotations
 
 import numpy as np
+import pytest
+
+pytest.importorskip("dependable_xai")  # pacote do CEFC (não está no PyPI): testes pulados no CI
 
 from protea_m.cefc.blocos import ESTUDOS, EXPLICADORES, experimento
 
