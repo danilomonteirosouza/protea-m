@@ -1,0 +1,143 @@
+# Cenário ω = (e, E, z) — inundação (Metodologia, Seção "Parametrização do cenário e do idioma").
+# Passos e: análise de tarefa da simulação (Tabela tab:analise_tarefa), com base em NFPA
+# (teaEvacuar) e em estudos de ensino de evacuação a crianças com TEA (teaEmergencias1).
+# Estímulos E: sirenes, alertas sonoros, água em movimento e deslocamento em veículos
+# (teaFIRE, teaEmergencies), mais os contatos, luzes e cheiros próprios da situação.
+# z: informações da criança específicas da situação (preenchidas por criança; valores padrão abaixo).
+id: inundacao
+versao: "1.0"
+nome: Inundação
+tema: o que fazer quando a água sobe e é preciso ir para o ponto seguro
+titulo_modelo: "Quando a água sobe, eu vou ao ponto seguro"
+
+passos:
+  - id: 1
+    comportamento: Interromper a atividade ao perceber o alerta.
+    marcadores: [alerta, aviso, sinal, para de brincar, parar de brincar, interromp, pausa]
+    cena: "a criança brinca; um aviso visual calmo (placa com o desenho de água) indica o alerta e a criança para de brincar"
+    frase:
+      narracao: "O alerta avisa da água."
+      palavra: "Alerta"
+      curta: "O alerta avisa da água."
+      simples: "Quando o alerta aparece, as crianças param de brincar."
+  - id: 2
+    comportamento: Ir até o adulto de referência.
+    marcadores: [adulto, mae, pai, responsavel, professor, professora, cuidador, cuidadora, terapeuta, avo, tia, tio]
+    cena: "a criança vai até {pessoa_referencia}, que está perto e sorri com calma"
+    frase:
+      narracao: "As crianças vão ao adulto."
+      palavra: "Adulto"
+      curta: "As crianças vão ao adulto."
+      simples: "As crianças vão até o adulto que cuida delas."
+  - id: 3
+    comportamento: Pegar o objeto de conforto ou a mochila de emergência indicada.
+    marcadores: [mochila, objeto de conforto, objeto, brinquedo, ursinho, kit, bolsa]
+    cena: "a criança pega a mochila de emergência e {objeto_conforto}"
+    frase:
+      narracao: "As crianças pegam a mochila."
+      palavra: "Mochila"
+      curta: "As crianças pegam a mochila."
+      simples: "As crianças pegam a mochila ou o objeto de conforto."
+  - id: 4
+    comportamento: Acompanhar o adulto até o ponto seguro, segurando sua mão.
+    marcadores: [mao, maos, segura, acompanha, caminha, andam, ponto seguro, lugar seguro]
+    cena: "{pessoa_referencia} segura a mão da criança e os dois caminham juntos até o ponto seguro"
+    frase:
+      narracao: "O adulto segura a mão."
+      palavra: "Mão"
+      curta: "O adulto segura a mão."
+      simples: "O adulto segura a mão e leva ao ponto seguro."
+  - id: 5
+    comportamento: Não se aproximar da área marcada como alagada.
+    marcadores: [agua, alagad, longe, area marcada, nao se aproxim, distante]
+    cena: "a área alagada fica longe, marcada com uma faixa; a criança e {pessoa_referencia} passam longe dela"
+    frase:
+      narracao: "A água fica longe."
+      palavra: "Longe"
+      curta: "A água fica longe."
+      simples: "No ponto seguro, a água fica longe das crianças."
+  - id: 6
+    comportamento: Permanecer no ponto seguro com o adulto até o sinal de encerramento.
+    marcadores: [ponto seguro, lugar seguro, permanec, fica, ficam, espera, esperam, encerramento]
+    cena: "a criança fica sentada no ponto seguro, com {pessoa_referencia} ao lado, até o sinal de que acabou"
+    frase:
+      narracao: "O ponto seguro é calmo."
+      palavra: "Seguro"
+      curta: "O ponto seguro é calmo."
+      simples: "As crianças ficam no ponto seguro até o adulto avisar."
+
+# Frase de orientação de referência (reforço de segurança: comportamento seguro e ficar perto do adulto).
+# Uma versão com uma ação e outra com até duas ações; o roteiro de contingência escolhe pela especificação.
+orientacao:
+  cena: "{pessoa_referencia} segura a mão da criança, que fica perto, longe da área alagada"
+  frase:
+    narracao: "Eu fico perto do adulto."
+    palavra: "Perto"
+    curta: "Eu fico perto do adulto."
+    simples: "Eu fico perto do adulto, longe da água."
+
+# Quadro de autorregulação (estratégia de calma), redigido como frase descritiva da estratégia.
+autorregulacao:
+  cena: "no ponto seguro, a criança abraça {objeto_conforto} e respira devagar, com {pessoa_referencia} ao lado"
+  frase:
+    narracao: "Respirar devagar me acalma."
+    palavra: "Calma"
+    curta: "Respirar devagar me acalma."
+    simples: "Respirar devagar e abraçar meu objeto me acalma."
+
+# Estímulos E, por modalidade (as restrições ativas de s_i se aplicam a eles).
+# termos_proibidos: representações vetadas quando a restrição correspondente está ativa (condição viii).
+# alternativa: como o estímulo deve ser mostrado sob a restrição (vai para a instrução Γ).
+# passo/cena_antecipacao: antecipação acrescentada à cena desse passo no roteiro de contingência.
+estimulos:
+  - id: sirene
+    modalidade: auditiva
+    descricao: sirene da defesa civil e alerta sonoro do celular
+    termos_proibidos: [uiu, uiuiu, uiuuu, fiu, fiuu, bip, biip, biiip, trim, trrrim, plim, dlim, ding, dong]
+    alternativa: "mostrar o alerta como um aviso visual calmo (placa ou tela com desenho de água) e antecipar que o som real pode ser alto e que pode usar abafador"
+    passo: 1
+    cena_antecipacao: "o adulto mostra que o som real pode ser alto e oferece o abafador de ouvido"
+  - id: chuva_trovao
+    modalidade: auditiva
+    descricao: chuva forte e trovão
+    termos_proibidos: [cabrum, kabum, bum, buum, tchibum, splash, chua, ploc, plof, glub]
+    alternativa: "não representar o som; mostrar chuva leve vista pela janela"
+  - id: luzes_emergencia
+    modalidade: visual
+    descricao: luzes de veículos de emergência e relâmpagos
+    termos_proibidos: [piscando, pisca, pisca-pisca, piscante, piscam, clarao, claroes, relampago, relampagos, flash, giroflex, estroboscopica, neon]
+    alternativa: "luz contínua e suave; sem relâmpagos nem luzes piscando; paleta suave, fundo limpo, um foco por quadro"
+  - id: cores_intensas
+    modalidade: visual
+    descricao: cores saturadas e cenas com muitos elementos
+    termos_proibidos: [cores saturadas, cores vibrantes, cores fortes, cores berrantes, vermelho intenso, brilho intenso, luz forte]
+    alternativa: "cores suaves e poucos elementos por quadro"
+  - id: agua_movimento
+    modalidade: tatil
+    descricao: roupa ou sapato molhado, ser segurado no colo, colete
+    termos_proibidos: []
+    alternativa: "antecipar que a roupa pode ficar molhada e que o adulto pode segurar no colo; incluir uma estratégia de conforto"
+    passo: 4
+    cena_antecipacao: "o adulto avisa que o sapato pode molhar e que pode pegar a criança no colo"
+  - id: veiculo
+    modalidade: vestibular
+    descricao: deslocamento em veículo ou no colo do adulto
+    termos_proibidos: []
+    alternativa: "antecipar o deslocamento e mostrar onde segurar e quem acompanha"
+    passo: 4
+    cena_antecipacao: "a criança segura firme a mão do adulto, que caminha devagar ao lado dela"
+  - id: cheiros
+    modalidade: oral
+    descricao: cheiro de lama e de água suja; comida diferente no abrigo
+    termos_proibidos: []
+    alternativa: "antecipar os cheiros e incluir uma estratégia de conforto (objeto ou alimento conhecido; afastar-se do cheiro com o adulto)"
+    passo: 6
+    cena_antecipacao: "o lugar pode ter um cheiro diferente; a criança tem o lanche conhecido na mochila"
+
+# z: campos da criança específicos da situação (valores padrão usados quando não informados).
+z:
+  pessoa_referencia: "o adulto"
+  objeto_conforto: "o objeto de conforto"
+  experiencias_anteriores: ""
+  medos_especificos: ""
+  limitacoes_mobilidade: ""
