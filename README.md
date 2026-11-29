@@ -66,7 +66,7 @@ Modelos gratuitos e locais usados na tese:
 |---|---|---|---|
 | texto (principal) | [Ollama](https://ollama.com) | `qwen2.5:14b-instruct` (Q4_K_M) | Apache-2.0 |
 | texto (comparação) | Ollama | `qwen2.5:7b-instruct` (Q4_K_M) | Apache-2.0 |
-| imagem | diffusers | `stabilityai/sdxl-turbo` (fp16) | Stability AI Non-Commercial Research Community (uso de pesquisa) |
+| imagem | diffusers | `stabilityai/sdxl-turbo` (fp16) | Stability AI Community License (ver LICENSE.md do modelo no Hugging Face) |
 
 ```bash
 ollama pull qwen2.5:14b-instruct
