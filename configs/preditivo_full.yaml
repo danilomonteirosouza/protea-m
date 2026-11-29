@@ -1,0 +1,38 @@
+# Rodada completa do módulo preditivo (protocolo da Metodologia da tese + decisões do contrato v1).
+perfil: full
+semente: 20261128
+dados: ../marsoch/v2/marsoch_v2.csv      # relativo à raiz do repositório dados/protea-m
+saida: resultados_tese/preditivo
+k_out: 5
+k_in: 3
+n_jobs: 10
+modelos: [elm, svm_linear, knn, arvore, reg_logistica, random_forest, hist_gb, frank_hall, regra_proc]
+temperatura: {min: 0.01, max: 10.0, passo: 0.01}
+custo: {threads: 1, repeticoes_inferencia: 5}
+grades:
+  elm:
+    L: [128, 256, 512, 1024, 2048]
+    ativ: [relu, leaky_relu, elu, selu, swish]
+    lam: [0.001, 0.01, 0.1, 1.0, 10.0, 100.0]
+    M: [5, 10, 20]
+    eps: [0.0, 0.05, 0.1, 0.2]
+  svm_linear: {C: [0.001, 0.01, 0.1, 1.0, 10.0, 100.0]}
+  knn: {k: [1, 3, 5, 7, 9, 15, 21, 31], metrica: [euclidean, manhattan]}
+  arvore: {max_depth: [3, 5, 7, 10, 15, 20, null], criterio: [gini, entropy]}
+  reg_logistica: {C: [0.001, 0.01, 0.1, 1.0, 10.0, 100.0]}
+  random_forest: {n_estimators: [200, 500], max_depth: [null, 10, 20], max_features: [sqrt, 0.33]}
+  hist_gb: {learning_rate: [0.03, 0.1], max_leaf_nodes: [15, 31], max_iter: [200, 500], l2: [0.0, 1.0]}
+  frank_hall: {C: [0.001, 0.01, 0.1, 1.0, 10.0, 100.0]}
+cefc:
+  explicadores: [occlusion, local_surrogate, permutation_local, finite_difference, lime_official, kernel_shap_official]
+  alpha: 0.15
+  delta: 0.05
+  amostras_explicador: 128
+  max_instancias_cefc: null      # null = todas (448 por dobra)
+  max_instancias_teste: null     # null = todas (700 por dobra)
+  workers: 8
+  backend: torch                 # numpy | torch (GPU float32 só no produto matricial)
+  bootstrap: {B: 2000}
+operacao:
+  explicador: auto               # auto = regra de escolha do explicador adotado (STATUS)
+  explicadores: [occlusion, local_surrogate, permutation_local, finite_difference, lime_official, kernel_shap_official]

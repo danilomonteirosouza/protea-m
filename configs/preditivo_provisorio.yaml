@@ -1,0 +1,27 @@
+# Modelo de operação PROVISÓRIO (para a integração com o módulo generativo).
+# Mesmo procedimento do modelo definitivo, com grade da ELM reduzida e CEFC só com a oclusão.
+# Será substituído pelo modelo definitivo gerado com configs/preditivo_full.yaml.
+perfil: provisorio
+semente: 20261128
+dados: ../marsoch/v2/marsoch_v2.csv
+saida: resultados_tese/preditivo
+k_out: 5
+k_in: 3
+n_jobs: 10
+modelos: [elm]
+temperatura: {min: 0.01, max: 10.0, passo: 0.01}
+custo: {threads: 1, repeticoes_inferencia: 2}
+grades:
+  elm: {L: [256, 512, 1024], ativ: [relu, swish], lam: [0.1, 1.0, 10.0], M: [10], eps: [0.0, 0.1]}
+cefc:
+  explicadores: [occlusion]
+  alpha: 0.15
+  delta: 0.05
+  amostras_explicador: 128
+  max_instancias_cefc: null
+  max_instancias_teste: null
+  workers: 1
+  backend: numpy
+operacao:
+  explicador: occlusion
+  explicadores: [occlusion]
