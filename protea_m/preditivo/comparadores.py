@@ -26,21 +26,21 @@ NOMES_MODELOS = {
     "svm_linear": "SVM linear",
     "knn": "kNN",
     "arvore": "Árvore de decisão",
-    "reg_logistica": "Regressão logística multinomial",
-    "random_forest": "Random forest",
+    "reg_logistica": "Regressão logística",
+    "random_forest": "Floresta aleatória",
     "hist_gb": "HistGradientBoosting",
-    "frank_hall": "Ordinal Frank & Hall (reg. logística)",
-    "regra_proc": "Regra PROC (sem treino)",
+    "frank_hall": "Frank e Hall",
+    "regra_proc": "Regra PROC",
 }
 NOMES_TEX = {
     "elm": r"\textit{Ensemble} de ELMs",
     "svm_linear": "SVM linear",
     "knn": r"$k$NN",
     "arvore": "Árvore de decisão",
-    "reg_logistica": "Regressão logística multinomial",
-    "random_forest": r"\textit{Random forest}",
+    "reg_logistica": "Regressão logística",
+    "random_forest": "Floresta aleatória",
     "hist_gb": r"\textit{HistGradientBoosting}",
-    "frank_hall": r"Ordinal (Frank \& Hall)",
+    "frank_hall": "Frank e Hall",
     "regra_proc": "Regra PROC",
 }
 

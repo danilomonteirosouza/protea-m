@@ -62,12 +62,13 @@ class Valores:
 
 
 def tabular(colspec: str, cabecalho: list[str], linhas: list[list[str]], meio: list[int] | None = None) -> str:
-    out = [f"\\begin{{tabular}}{{{colspec}}}", "\\toprule", " & ".join(cabecalho) + " \\\\", "\\midrule"]
+    """Só o corpo da tabela (linhas entre \\midrule e \\bottomrule), conforme o layout do contrato v2;
+    o cabeçalho vai como comentário LaTeX, só para conferência."""
+    out = ["% colunas: " + " | ".join(cabecalho)]
     for i, l in enumerate(linhas):
         if meio and i in meio:
             out.append("\\midrule")
         out.append(" & ".join(l) + " \\\\")
-    out += ["\\bottomrule", "\\end{tabular}"]
     return "\n".join(out) + "\n"
 
 
@@ -143,8 +144,12 @@ def exportar_tudo(cfg: dict, logger, comando: str = "", so_manifesto: bool = Fal
 
 
 # =============================================================================
+ORDEM_MODELOS = ["elm", "reg_logistica", "random_forest", "hist_gb", "frank_hall", "svm_linear", "knn", "arvore",
+                 "regra_proc"]
+
+
 def exportar_preditivo(cfg, base, R, V: Valores, out: Path) -> pd.DataFrame:
-    modelos = [m for m in cfg["modelos"] if m in R]
+    modelos = [m for m in ORDEM_MODELOS if m in R]
     b = base.b
     # ---------------- predições de teste (formato longo) ----------------
     linhas = []
@@ -200,12 +205,15 @@ def exportar_preditivo(cfg, base, R, V: Valores, out: Path) -> pd.DataFrame:
         for met in MET_BIN:
             V.add(f"binaria.{m}.{met}.media", resumo_b.loc[m, (met, "mean")])
             V.add(f"binaria.{m}.{met}.dp", resumo_b.loc[m, (met, "std")])
-    cab = ["\\textbf{Modelo}", "\\textbf{Acurácia}", "\\textbf{Ac. bal.}", "\\textbf{F1 macro}",
-           "$\\boldsymbol{\\kappa}$", "$\\boldsymbol{\\kappa_w}$", "\\textbf{MAE}", "\\textbf{$\\pm$1 nível}",
-           "\\textbf{Log-loss}", "\\textbf{Brier}", "\\textbf{ECE}"]
-    lin = [[NOMES_TEX[m]] + [pm(resumo_o.loc[m, (k, "mean")], resumo_o.loc[m, (k, "std")]) for k in MET_ORD]
+    cols_d = ["acuracia", "acuracia_balanceada", "f1_macro", "kappa_w", "mae", "acerto_pm1"]
+    lin = [[NOMES_TEX[m]] + [pm(resumo_o.loc[m, (k, "mean")], resumo_o.loc[m, (k, "std")]) for k in cols_d]
            for m in modelos]
-    (out / "tabelas" / "resultados_ordinal.tex").write_text(tabular("l" + "c" * 10, cab, lin), encoding="utf-8")
+    (out / "tabelas" / "resultados_ordinal.tex").write_text(tabular("", [
+        "Modelo", "Acurácia", "Ac. bal.", "F1 macro", "kappa_w", "MAE", "+-1 nível"], lin), encoding="utf-8")
+    lin = [[NOMES_TEX[m]] + [pm(resumo_o.loc[m, (k, "mean")], resumo_o.loc[m, (k, "std")])
+                             for k in ("log_loss", "brier", "ece")] for m in modelos]
+    (out / "tabelas" / "resultados_ordinal_prob.tex").write_text(
+        tabular("", ["Modelo", "NLL", "Brier", "ECE"], lin), encoding="utf-8")
     cab = ["\\textbf{Modelo}", "\\textbf{Acurácia}", "\\textbf{Ac. bal.}", "\\textbf{F1}", "\\textbf{ROC-AUC}",
            "\\textbf{PR-AUC}", "\\textbf{Brier}", "\\textbf{ECE}"]
     lin = [[NOMES_TEX[m]] + [pm(resumo_b.loc[m, (k, "mean")], resumo_b.loc[m, (k, "std")]) for k in MET_BIN]
@@ -288,19 +296,18 @@ def exportar_preditivo(cfg, base, R, V: Valores, out: Path) -> pd.DataFrame:
     cm_.to_csv(out / "csv" / "custo.csv")
     lin = []
     for m in modelos:
-        lin.append([NOMES_TEX[m], pm(cm_.loc[m, ("treino_s", "mean")], cm_.loc[m, ("treino_s", "std")], 3),
+        lin.append([NOMES_TEX[m], "---" if m == "regra_proc" else
+                    pm(cm_.loc[m, ("treino_s", "mean")], cm_.loc[m, ("treino_s", "std")], 3),
                     pm(cm_.loc[m, ("inferencia_ms_por_registro", "mean")],
                        cm_.loc[m, ("inferencia_ms_por_registro", "std")], 4),
-                    br(cm_.loc[m, ("vazao_registros_por_s", "mean")], 0),
-                    br(cm_.loc[m, ("selecao_s", "mean")], 1)])
+                    f"{cm_.loc[m, ('vazao_registros_por_s', 'mean')]:,.0f}".replace(",", ".")])
         V.add(f"custo.{m}.treino_s", cm_.loc[m, ("treino_s", "mean")], 3)
         V.add(f"custo.{m}.inferencia_ms_por_registro", cm_.loc[m, ("inferencia_ms_por_registro", "mean")], 4)
         V.add(f"custo.{m}.vazao_registros_por_s", cm_.loc[m, ("vazao_registros_por_s", "mean")], 0)
         V.add(f"custo.{m}.selecao_s", cm_.loc[m, ("selecao_s", "mean")], 1)
-    (out / "tabelas" / "custo.tex").write_text(tabular("lcccc", [
-        "\\textbf{Modelo}", "\\textbf{Treinamento (s)}", "\\textbf{Teste (ms por registro)}",
-        "\\textbf{Vazão (registros/s)}", "\\textbf{Seleção (s)}"], lin), encoding="utf-8")
-    fig_custo_desempenho(resumo_o, cm_, modelos, out / "figuras" / "custo_desempenho.pdf")
+    (out / "tabelas" / "custo.tex").write_text(tabular("", [
+        "Modelo", "Treinamento (s)", "Inferência (ms por registro)", "Vazão (registros/s)"], lin), encoding="utf-8")
+    fig_fronteira_custo(resumo_o, cm_, modelos, out / "figuras" / "fronteira_custo.pdf", V)
 
     # ---------------- testes estatísticos ----------------
     exportar_testes(O, pred, modelos, V, out)
@@ -319,25 +326,46 @@ def exportar_hiperparametros(cfg, R, modelos, V, out):
                                "kappa_w_interno": max(t["kappa_w_interno"] for t in r["tabela_selecao"])})
         primeiro = True
         for hp, valores in grade.items():
-            sel = [str(r["theta"][hp]) for r in R[m]]
+            sel = [_valor_hp(r["theta"][hp]) for r in R[m]]
             moda = pd.Series(sel).value_counts()
             vmoda, cont = moda.index[0], int(moda.iloc[0])
-            V.add_txt(f"hiperparametros.{m}.{hp}.moda", vmoda.replace(".", ","))
+            V.add_txt(f"hiperparametros.{m}.{hp}.moda", vmoda)
             V.add_int(f"hiperparametros.{m}.{hp}.moda_contagem", cont)
-            espaco = ", ".join("None" if v is None else str(v) for v in valores).replace(".", ",")
-            lin.append([NOMES_TEX[m] if primeiro else "", f"{hp}: \\{{{espaco}\\}}".replace("_", "\\_"),
-                        f"{vmoda.replace('.', ',')} ({cont}/{len(R[m])})".replace("_", "\\_")])
+            espaco = "; ".join(_valor_hp(v) for v in valores)
+            lin.append([NOMES_TEX[m] if primeiro else "", f"{NOMES_HP.get(hp, hp)}: {espaco}",
+                        f"{vmoda} ({cont}/{len(R[m])})"])
             primeiro = False
         if m == "elm":
             g = cfg["temperatura"]
             lin.append(["", f"temperatura $T$: {br(g['min'], 2)} a {br(g['max'], 2)} (passo {br(g['passo'], 2)})",
                         "$T^\\star$ por dobra na Tabela~\\ref{tab:calibracao}"])
     pd.DataFrame(linhas_csv).to_csv(out / "csv" / "hiperparametros_por_dobra.csv", index=False)
-    (out / "tabelas" / "hiperparametros.tex").write_text(tabular(
-        ">{\\raggedright\\arraybackslash}p{0.22\\textwidth} >{\\raggedright\\arraybackslash}p{0.42\\textwidth} "
-        ">{\\raggedright\\arraybackslash}p{0.26\\textwidth}",
-        ["\\textbf{Modelo}", "\\textbf{Hiperparâmetro e espaço de busca}",
-         "\\textbf{Selecionado (moda entre as dobras)}"], lin), encoding="utf-8")
+    (out / "tabelas" / "hiperparametros.tex").write_text(tabular("", [
+        "Modelo", "Hiperparâmetro e espaço de busca", "Selecionado (moda entre as dobras)"], lin), encoding="utf-8")
+
+
+NOMES_HP = {"L": "neurônios ocultos $L$", "ativ": "ativação $g$", "lam": "regularização $\\lambda$",
+            "M": "número de modelos $M$", "eps": "\\textit{label smoothing} $\\varepsilon$", "C": "custo $C$",
+            "k": "vizinhos $k$", "metrica": "distância", "max_depth": "profundidade máxima",
+            "criterio": "critério", "n_estimators": "número de árvores", "max_features": "variáveis por divisão",
+            "learning_rate": "taxa de aprendizado", "max_leaf_nodes": "folhas por árvore",
+            "max_iter": "iterações", "l2": "regularização L2"}
+VALORES_HP = {"relu": "ReLU", "leaky_relu": "\\textit{Leaky} ReLU", "elu": "ELU", "selu": "SELU",
+              "swish": "Swish", "euclidean": "euclidiana", "manhattan": "Manhattan", "gini": "Gini",
+              "entropy": "entropia", "None": "sem limite", "sqrt": "$\\sqrt{d}$"}
+
+
+def _valor_hp(v) -> str:
+    t = "None" if v is None else str(v)
+    if t in VALORES_HP:
+        return VALORES_HP[t]
+    try:
+        x = float(t)
+        if x == 0:
+            return "0"
+        return (f"{x:g}" if abs(x) >= 1e-3 else f"{x:.0e}").replace(".", ",")
+    except ValueError:
+        return t.replace("_", "\\_")
 
 
 def holm(p: np.ndarray) -> np.ndarray:
@@ -434,6 +462,13 @@ def fig_roc(pred, modelos, caminho, V):
         V.add(f"binaria.{m}.roc_auc_agregada", auc)
         ls, mk, cor = ESTILOS[i % len(ESTILOS)]
         rot = f"{NOMES_MODELOS[m]} (AUC = {br(auc, 3)})"
+        if m == "regra_proc":  # distribuição degenerada: um único ponto operacional
+            yb, pb = q.binario_verdadeiro.to_numpy(), (q.f_binaria.to_numpy() >= 0.5)
+            fp_, tp_ = float(np.mean(pb[yb == 0])), float(np.mean(pb[yb == 1]))
+            for a in (ax, az):
+                a.plot([fp_], [tp_], marker="X", markersize=8, color="0.0", linestyle="none",
+                       label=f"Regra PROC (ponto; TFP = {br(fp_, 3)}, TVP = {br(tp_, 3)})")
+            continue
         for a in (ax, az):
             a.plot(fpr, tpr, linestyle=ls, marker=mk, markevery=max(1, len(fpr) // 8), markersize=4,
                    color=cor, linewidth=1.2, label=rot)
@@ -482,21 +517,43 @@ def fig_confiabilidade(base, R_elm, caminho, out):
     plt.close(fig)
 
 
-def fig_custo_desempenho(resumo_o, cm_, modelos, caminho):
+def fig_fronteira_custo(resumo_o, cm_, modelos, caminho, V=None):
+    """Fronteira custo x desempenho: x = treino por dobra (log), y = kappa_w médio +- dp;
+    regra PROC como linha horizontal; linha ligando os modelos não dominados."""
     plt = _plt()
-    fig, ax = plt.subplots(figsize=(5.4, 4.0))
+    fig, ax = plt.subplots(figsize=(5.8, 4.2))
+    pts = []
     for i, m in enumerate(modelos):
         if m == "regra_proc":
             continue
-        x = cm_.loc[m, ("treino_s", "mean")]
-        yv = resumo_o.loc[m, ("kappa_w", "mean")]
+        x = float(cm_.loc[m, ("treino_s", "mean")])
+        yv = float(resumo_o.loc[m, ("kappa_w", "mean")])
+        sd = float(resumo_o.loc[m, ("kappa_w", "std")])
+        pts.append((m, x, yv))
         _, mk, _ = ESTILOS[i % len(ESTILOS)]
-        ax.scatter([x], [yv], marker=mk, color="0.15", s=36, zorder=3)
-        ax.annotate(NOMES_MODELOS[m], (x, yv), textcoords="offset points", xytext=(5, 3), fontsize=7)
+        ax.errorbar([x], [yv], yerr=[sd], fmt=mk, color="0.1", markersize=6, capsize=2, linewidth=0.9,
+                    markerfacecolor="white" if m != "elm" else "0.1", zorder=3)
+    ordem_x = sorted(pts, key=lambda p: p[1])
+    for j, (m, x, yv) in enumerate(ordem_x):
+        ax.annotate(NOMES_MODELOS[m], (x, yv), textcoords="offset points", xytext=(6, 5 if j % 2 == 0 else -12),
+                    fontsize=7)
+    # não dominados: nenhum outro com treino <= e kappa_w >= (com pelo menos uma desigualdade estrita)
+    nd = [p for p in pts if not any((q[1] <= p[1] and q[2] >= p[2]) and (q[1] < p[1] or q[2] > p[2])
+                                    for q in pts)]
+    nd.sort(key=lambda p: p[1])
+    ax.plot([p[1] for p in nd], [p[2] for p in nd], color="0.45", linestyle="--", linewidth=1.0,
+            label="Fronteira (não dominados)", zorder=2)
+    if "regra_proc" in modelos:
+        ax.axhline(float(resumo_o.loc["regra_proc", ("kappa_w", "mean")]), color="0.3", linestyle=":",
+                   linewidth=1.1, label="Regra PROC (sem treino)")
+    if V is not None:
+        V.add_txt("custo.fronteira_nao_dominados", "; ".join(NOMES_MODELOS[p[0]] for p in nd))
     ax.set_xscale("log")
-    ax.set_xlabel("Tempo de treinamento por dobra (s, escala log)")
-    ax.set_ylabel("$\\kappa_w$ quadrático médio (teste)")
+    ax.set_xlabel("Tempo de treinamento por dobra (s, escala logarítmica)")
+    ax.set_ylabel("$\\kappa_w$ quadrático (média $\\pm$ dp nas dobras)")
     virgula(ax)
+    ax.margins(x=0.3)
+    ax.legend(frameon=False, fontsize=7.5, loc="upper center", bbox_to_anchor=(0.5, -0.14), ncol=2)
     fig.savefig(caminho)
     plt.close(fig)
 
@@ -526,8 +583,7 @@ def exportar_cefc(cfg, base, R, V: Valores, out: Path, rc, pred: pd.DataFrame) -
     n_dob = len(rc.dobras)
     lin = []
     for _, r in tab.iterrows():
-        lin.append([r.nome, br(r.m_gate, 1), br(r.n, 1), br(r.k, 1), br(r.t_estrela, 3), br(r.U, 3),
-                    f"{int(r.dobras_certificadas)}/{n_dob}", br(r.cobertura), br(r.uvefr),
+        lin.append([r.nome, f"{int(r.dobras_certificadas)}/{n_dob}", br(r.cobertura), br(r.uvefr),
                     br(r.risco_aceito), br(r.aurc_e)])
         e = r.explicador
         for c in ("m_gate", "n", "k", "t_estrela", "U", "cobertura", "uvefr", "risco_aceito",
@@ -536,10 +592,9 @@ def exportar_cefc(cfg, base, R, V: Valores, out: Path, rc, pred: pd.DataFrame) -
             V.add(f"cefc.{e}.{c}", r[c], 3)
         V.add_int(f"cefc.{e}.dobras_certificadas", r.dobras_certificadas)
         V.add_int(f"cefc.{e}.N_e_total", r.N_e_total)
-    (out / "tabelas" / "resultados_cefc.tex").write_text(tabular("lcccccccccc", [
-        "\\textbf{Explicador}", "$\\boldsymbol{m_{\\text{gate}}}$", "$\\boldsymbol{n}$", "$\\boldsymbol{k}$",
-        "$\\boldsymbol{t^\\star}$", "$\\boldsymbol{U_{1-\\delta}}$", "\\textbf{Dobras cert.}", "\\textbf{Cobertura}",
-        "\\textbf{UVEFR}", "\\textbf{Risco aceito}", "\\textbf{AURC-E}"], lin), encoding="utf-8")
+    (out / "tabelas" / "resultados_cefc.tex").write_text(tabular("", [
+        "Explicador", "Blocos certificados", "Cobertura", "UVEFR", "Risco aceito", "AURC-E"], lin),
+        encoding="utf-8")
     V.add("cefc.uvefr_min", tab.uvefr.min())
     V.add("cefc.uvefr_max", tab.uvefr.max())
     V.add("cefc.cobertura_min", tab.cobertura.min())
@@ -548,13 +603,17 @@ def exportar_cefc(cfg, base, R, V: Valores, out: Path, rc, pred: pd.DataFrame) -
     V.add_int("cefc.explicadores_risco_aceito_abaixo_alpha", int((tab.risco_aceito_agregado <= alpha).sum()))
 
     # certificação por bloco (tabela)
-    lin = [[NOMES_EXPLICADORES[r.explicador], str(int(r.dobra)), str(int(r.m_gate)), str(int(r.n)), str(int(r.k)),
-            br(r.U, 3), "sim" if r.certificado else "não", "sim" if r.abstencao_total else "não",
-            br(r.cobertura), br(r.risco_aceito)] for _, r in cb.iterrows()]
-    (out / "tabelas" / "cefc_certificacao_blocos.tex").write_text(tabular("lccccccccc", [
-        "\\textbf{Explicador}", "\\textbf{Dobra}", "$\\boldsymbol{m_{\\text{gate}}}$", "$\\boldsymbol{n}$",
-        "$\\boldsymbol{k}$", "$\\boldsymbol{U_{1-\\delta}}$", "\\textbf{Certificado}", "\\textbf{Abstenção total}",
-        "\\textbf{Cobertura}", "\\textbf{Risco aceito}"], lin), encoding="utf-8")
+    lin, meio, ant = [], [], None
+    for _, r in cb.iterrows():
+        if ant is not None and r.explicador != ant:
+            meio.append(len(lin))
+        ant = r.explicador
+        lin.append([NOMES_EXPLICADORES[r.explicador], str(int(r.dobra)), str(int(r.m_gate)), str(int(r.n)),
+                    str(int(r.k)), br(r.t_estrela, 3) if r.t_estrela >= 0 else "---", br(r.U, 3),
+                    "sim" if r.certificado else "não"])
+    (out / "tabelas" / "cefc_blocos.tex").write_text(tabular("", [
+        "Explicador", "Dobra", "m_gate", "n", "k", "t*", "U_{1-delta}", "Certificado"], lin, meio=meio),
+        encoding="utf-8")
 
     # por falha (explicador adotado) + CSV para todos
     todas = []
@@ -581,13 +640,9 @@ def exportar_cefc(cfg, base, R, V: Valores, out: Path, rc, pred: pd.DataFrame) -
             else:
                 cel += ["---", "---"]
         lin.append([ROTULOS_FALHA[f]] + cel)
-    (out / "tabelas" / "cefc_por_falha.tex").write_text(
-        "\\begin{tabular}{l c c c c c c}\n\\toprule\n & \\multicolumn{2}{c}{$\\boldsymbol{\\gamma=0{,}10}$} & "
-        "\\multicolumn{2}{c}{$\\boldsymbol{\\gamma=0{,}20}$} & \\multicolumn{2}{c}{$\\boldsymbol{\\gamma=0{,}35}$} \\\\\n"
-        "\\cmidrule(lr){2-3}\\cmidrule(lr){4-5}\\cmidrule(lr){6-7}\n"
-        "\\textbf{Falha} & \\textbf{Cob.} & \\textbf{UVEFR} & \\textbf{Cob.} & \\textbf{UVEFR} & \\textbf{Cob.} & "
-        "\\textbf{UVEFR} \\\\\n\\midrule\n" + "\n".join(" & ".join(l) + " \\\\" for l in lin)
-        + "\n\\bottomrule\n\\end{tabular}\n", encoding="utf-8")
+    (out / "tabelas" / "cefc_por_falha.tex").write_text(tabular("", [
+        "Falha", "Cob. 0,10", "UVEFR 0,10", "Cob. 0,20", "UVEFR 0,20", "Cob. 0,35", "UVEFR 0,35"], lin),
+        encoding="utf-8")
 
     # curva risco x cobertura
     curvas = pd.concat([rc.curva_risco_cobertura(e, min(B, 1000), sem) for e in rc.explicadores])
@@ -706,16 +761,41 @@ def exportar_cefc(cfg, base, R, V: Valores, out: Path, rc, pred: pd.DataFrame) -
     Ed = pd.DataFrame(linhas)
     Ed.to_csv(out / "csv" / "erro_por_decisao.csv", index=False)
     lin = []
-    for _, r in Ed[Ed.explicador == escolhido].iterrows():
-        lin.append(["\\textsc{" + r.decisao.capitalize() + "}", str(int(r.n)), br(r.get("proporcao", np.nan) * 100, 1),
-                    br(r.get("acuracia_nivel", np.nan)), br(r.get("mae", np.nan)), br(r.get("acerto_pm1", np.nan)),
-                    br(r.get("acuracia_binaria", np.nan))])
-        for k in ("n", "proporcao", "acuracia_nivel", "mae", "acerto_pm1", "acuracia_binaria"):
-            if k in r and pd.notna(r[k]):
-                V.add(f"erro_por_decisao.{r.decisao}.{k}", r[k], 0 if k == "n" else 3)
-    (out / "tabelas" / "erro_por_decisao.tex").write_text(tabular("lcccccc", [
-        "\\textbf{Decisão}", "$\\boldsymbol{n}$", "\\textbf{\\%}", "\\textbf{Acurácia (nível)}", "\\textbf{MAE}",
-        "\\textbf{$\\pm$1 nível}", "\\textbf{Acurácia binária}"], lin), encoding="utf-8")
+    for e in rc.explicadores:
+        cel = [NOMES_EXPLICADORES[e]]
+        for dec in ("EXPLICAR", "ABSTER"):
+            r = Ed[(Ed.explicador == e) & (Ed.decisao == dec)].iloc[0]
+            cel += [str(int(r.n)), br(r.get("acuracia_nivel", np.nan)), br(r.get("mae", np.nan)),
+                    br(r.get("acerto_pm1", np.nan))]
+            for k in ("n", "proporcao", "acuracia_nivel", "mae", "acerto_pm1", "acuracia_binaria"):
+                if k in r and pd.notna(r[k]):
+                    V.add(f"erro_por_decisao.{e}.{dec}.{k}", r[k], 0 if k == "n" else 3)
+        lin.append(cel)
+        # IC 95% bootstrap (registros, estratificado por dobra) da diferença EXPLICAR - ABSTER
+        d = rc.decisao_registros(e)
+        q = pe.loc[d.idx_base]
+        ok = (q.nivel_previsto.to_numpy() == q.nivel_verdadeiro.to_numpy()).astype(float)
+        err = np.abs(q.nivel_previsto.to_numpy() - q.nivel_verdadeiro.to_numpy()).astype(float)
+        A = d.aceito.to_numpy()
+        if A.any() and (~A).any():
+            rng = np.random.default_rng(int(cfg["semente"]))
+            dob = d.dobra.to_numpy()
+            difs_acc, difs_mae = [], []
+            for _ in range(B):
+                idx = np.concatenate([rng.choice(np.flatnonzero(dob == k), (dob == k).sum()) for k in np.unique(dob)])
+                a, o, m_ = A[idx], ok[idx], err[idx]
+                if a.any() and (~a).any():
+                    difs_acc.append(o[a].mean() - o[~a].mean())
+                    difs_mae.append(m_[a].mean() - m_[~a].mean())
+            V.add(f"erro_por_decisao.{e}.dif_acuracia", ok[A].mean() - ok[~A].mean())
+            V.add(f"erro_por_decisao.{e}.dif_acuracia_ic_inf", np.percentile(difs_acc, 2.5))
+            V.add(f"erro_por_decisao.{e}.dif_acuracia_ic_sup", np.percentile(difs_acc, 97.5))
+            V.add(f"erro_por_decisao.{e}.dif_mae", err[A].mean() - err[~A].mean())
+            V.add(f"erro_por_decisao.{e}.dif_mae_ic_inf", np.percentile(difs_mae, 2.5))
+            V.add(f"erro_por_decisao.{e}.dif_mae_ic_sup", np.percentile(difs_mae, 97.5))
+    (out / "tabelas" / "erro_por_decisao.tex").write_text(tabular("", [
+        "Explicador", "n", "Acurácia", "MAE", "+-1 (EXPLICAR)", "n", "Acurácia", "MAE", "+-1 (ABSTER)"], lin),
+        encoding="utf-8")
     d = rc.decisao_registros(escolhido)
     q = pe.loc[d.idx_base].copy()
     q["aceito"] = d.aceito.to_numpy()
