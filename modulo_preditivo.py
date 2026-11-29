@@ -363,24 +363,45 @@ def plot_reliability_diagram(y_true_int, proba, out_path, n_bins=15, title="Reli
     pred = np.argmax(proba, axis=1)
     correct = (pred == y_true_int).astype(float)
     bins = np.linspace(0.0, 1.0, n_bins + 1)
+
     xs, ys = [], []
+    bin_stats = []  # coleta para o resumo_agregado.txt
+
     for i in range(n_bins):
         m = (conf > bins[i]) & (conf <= bins[i + 1] if i < n_bins - 1 else conf <= bins[i + 1])
         if np.any(m):
-            xs.append(np.mean(conf[m]))
-            ys.append(np.mean(correct[m]))
+            # >>> ALTERAÇÃO AQUI <<<
+            median_conf = float(np.median(conf[m]))
+            median_acc = float(np.median(correct[m]))
+            count = int(np.sum(m))
+
+            xs.append(median_conf)
+            ys.append(median_acc)
+
+            bin_stats.append({
+                "bin_left": float(bins[i]),
+                "bin_right": float(bins[i + 1]),
+                "count": count,
+                "median_conf": median_conf,
+                "median_acc": median_acc,
+            })
+
     plt.figure()
     plt.plot([0, 1], [0, 1], linestyle="--")
     if len(xs) > 0:
         plt.scatter(xs, ys)
         plt.plot(xs, ys)
-    plt.xlabel("Confiança média (bin)")
-    plt.ylabel("Acurácia média (bin)")
+    plt.xlabel("Confiança mediana (bin)")
+    plt.ylabel("Acurácia mediana (bin)")
     plt.title(title)
     plt.tight_layout()
     plt.savefig(out_path, bbox_inches="tight")
     plt.close()
 
+    return {
+        "n_bins": n_bins,
+        "bins": bin_stats
+    }
 
 def _roc_pr_micro_macro(y_true_int, y_prob, out_png_roc, out_png_pr, title_prefix, n_classes=None):
     """
@@ -1184,6 +1205,8 @@ def run_pipeline(args):
     # Novos coletores: tempos por fold
     train_times, test_times = [], []
     infer_samples_per_sec = []
+    train_sizes_by_fold = []
+    test_sizes_by_fold = []
 
     # Brier/ECE por fold (treino e teste) e para diagramas
     fold_brier_train, fold_brier_test = [], []
@@ -1290,6 +1313,9 @@ def run_pipeline(args):
         else:
             X_tr_full, X_te = X_tr_all, X_te_all
             pca_info = {"use_pca": False, "dim": 0}
+
+        train_sizes_by_fold.append(int(X_tr_full.shape[0]))
+        test_sizes_by_fold.append(int(X_te.shape[0]))
 
         # Soft targets
         Y_tr_soft = make_soft_targets(y_tr, n_classes, eps=LABEL_SMOOTH_EPS)
@@ -2378,6 +2404,7 @@ def run_pipeline(args):
     df_methods_full.to_csv(os.path.join(methods_dir, "outer_folds_metrics_methods_full.csv"),
                            sep=";", index=False, encoding="utf-8-sig")
 
+
     # === Resumo por método (médias ± dp) para leitura rápida (inclui DT) ===
     agg_rows = []
     cols_to_summarize = [
@@ -2390,7 +2417,8 @@ def run_pipeline(args):
     for meth in methods_all:
         sub = df_methods_full[df_methods_full["method"] == meth]
         for col in cols_to_summarize:
-            mu = float(np.mean(sub[col])) if not sub.empty else np.nan
+            mu = (float(np.median(sub[col])) if (not sub.empty and col in ["top1","top3"])
+                  else (float(np.mean(sub[col])) if not sub.empty else np.nan))
             sd = float(np.std(sub[col], ddof=1)) if len(sub) > 1 else np.nan
             agg_rows.append({"method": meth, "metric": col, "mean": mu, "std": sd})
     pd.DataFrame(agg_rows).to_csv(os.path.join(methods_dir, "methods_metric_summary.csv"),
@@ -2420,24 +2448,11 @@ def run_pipeline(args):
 
     # Boxplot de acurácia por método (Test)
     plt.figure()
-
-    data = [df_methods[k].astype(float).values for k in methods_keys]
-    means = [float(np.mean(d)) for d in data]
-
-    bp = plt.boxplot(
-        data,
-        labels=labels_methods,  # se seu matplotlib for antigo, troque por plt.xticks depois
-        showfliers=True
-    )
-
-    # Troca a linha central (mediana) pela média
-    for i, med_line in enumerate(bp["medians"]):
-        m = means[i]
-        med_line.set_ydata([m, m])  # desenha a "mediana" na altura da média
-
-    plt.title("Boxplot — Acurácia por método (Test) — Linha central Média")
+    plt.boxplot([df_methods[k] for k in methods_keys])
+    plt.xticks(np.arange(1, len(labels_methods) + 1), labels_methods)
+    plt.title("Boxplot — Acurácia por método (Test)");
     plt.tight_layout()
-    plt.savefig(os.path.join(methods_dir, "boxplot_acc_by_method.png"), bbox_inches="tight")
+    plt.savefig(os.path.join(methods_dir, "boxplot_acc_by_method.png"), bbox_inches="tight");
     plt.close()
 
     # -------- NOVO: boxplots de TEMPOS por método --------
@@ -2550,10 +2565,6 @@ def run_pipeline(args):
             print(f"[AGG][ERRO] Falhou ao salvar matriz minimalista: {e}")
             raise
 
-        # Reliability
-        plot_reliability_diagram(y_test_all, P_test_all,
-                                 os.path.join(agg_dir, "reliability_diagram_test.png"),
-                                 n_bins=15, title="Reliability Diagram — Test (Top-1)")
 
         # ROC micro/macro
         try:
@@ -2573,6 +2584,7 @@ def run_pipeline(args):
         except Exception:
             pass
 
+
         # PR micro/macro
         try:
             precision_micro, recall_micro, _ = precision_recall_curve(y_test_bin.ravel(), P_test_all.ravel())
@@ -2590,12 +2602,184 @@ def run_pipeline(args):
         except Exception:
             pass
 
+
+    if len(all_test_probs) > 0:
+        P_test_all = np.vstack(all_test_probs)
+        y_test_all = np.concatenate(all_test_true)
+
+        rel_test_stats = plot_reliability_diagram(
+            y_test_all, P_test_all,
+            os.path.join(agg_dir, "reliability_diagram_test.png"),
+            n_bins=15, title="Reliability Diagram — Test (Top-1)"
+        )
+
     if len(all_train_probs) > 0:
         P_train_all = np.vstack(all_train_probs)
         y_train_all = np.concatenate(all_train_true)
-        plot_reliability_diagram(y_train_all, P_train_all,
-                                 os.path.join(agg_dir, "reliability_diagram_train.png"),
-                                 n_bins=15, title="Reliability Diagram — Train (Top-1)")
+
+        rel_train_stats = plot_reliability_diagram(
+            y_train_all, P_train_all,
+            os.path.join(agg_dir, "reliability_diagram_train.png"),
+            n_bins=15, title="Reliability Diagram — Train (Top-1)"
+        )
+
+
+    def _box_precision_triple_same_plot(split, out_png):
+        # split: "train" ou "test"
+        src = fold_metrics_train_by_method if split == "train" else fold_metrics_test_by_method
+
+        metrics = ["precision_macro", "precision_micro", "precision_weighted"]
+        metric_labels = ["macro", "micro", "weighted"]
+
+        # dados na ordem: para cada método, 3 listas (macro, micro, weighted)
+        data = []
+        for meth in labels_methods:
+            for mk in metrics:
+                data.append([float(m[mk]) for m in src[meth]])
+
+        # posições: 3 caixas por método, com um gap entre métodos
+        n_methods = len(labels_methods)
+        gap = 1.0
+        within = 0.8  # espaçamento dentro do grupo
+        positions = []
+        x = 1.0
+        for _ in range(n_methods):
+            positions.extend([x, x + within, x + 2 * within])
+            x = x + 3 * within + gap
+
+        plt.figure(figsize=(max(10, 2 * n_methods + 6), 6))
+        plt.boxplot(data, positions=positions, widths=0.6, showfliers=True)
+
+        # ticks no centro de cada grupo
+        centers = []
+        x = 1.0
+        for _ in range(n_methods):
+            centers.append(x + within)  # centro entre as 3 caixas
+            x = x + 3 * within + gap
+
+        plt.xticks(centers, labels_methods)
+        plt.xlabel("Método")
+        plt.ylabel("Precision")
+        plt.title(f"Boxplot — Precision (macro, micro, weighted) por método ({split})")
+
+        # legenda simples via texto no topo (sem depender de patches)
+        # ordem fixa: macro, micro, weighted
+        plt.text(0.01, 0.99, "Caixas por método: macro | micro | weighted",
+                 transform=plt.gca().transAxes, va="top")
+
+        plt.tight_layout()
+        plt.savefig(out_png, bbox_inches="tight")
+        plt.close()
+
+    # ---------- NOVO: BOXPLOTS TRIPLOS (micro/macro/weighted) POR MÉTODO ----------
+    def _box_recall_triple_same_plot(split, out_png):
+        # split: "train" ou "test"
+        src = fold_metrics_train_by_method if split == "train" else fold_metrics_test_by_method
+
+        metrics = ["recall_macro", "recall_micro", "recall_weighted"]
+        metric_labels = ["macro", "micro", "weighted"]
+
+        data = []
+        for meth in labels_methods:
+            for mk in metrics:
+                data.append([float(m[mk]) for m in src[meth]])
+
+        n_methods = len(labels_methods)
+        gap = 1.0
+        within = 0.8
+        positions = []
+        x = 1.0
+        for _ in range(n_methods):
+            positions.extend([x, x + within, x + 2 * within])
+            x = x + 3 * within + gap
+
+        plt.figure(figsize=(max(10, 2 * n_methods + 6), 6))
+        plt.boxplot(data, positions=positions, widths=0.6, showfliers=True)
+
+        centers = []
+        x = 1.0
+        for _ in range(n_methods):
+            centers.append(x + within)
+            x = x + 3 * within + gap
+
+        plt.xticks(centers, labels_methods)
+        plt.xlabel("Método")
+        plt.ylabel("Recall")
+        plt.title(f"Boxplot — Recall (macro, micro, weighted) por método ({split})")
+        plt.text(0.01, 0.99, "Caixas por método: macro | micro | weighted",
+                 transform=plt.gca().transAxes, va="top")
+
+        plt.tight_layout()
+        plt.savefig(out_png, bbox_inches="tight")
+        plt.close()
+
+    def _box_f1_triple_same_plot(split, out_png):
+        # split: "train" ou "test"
+        src = fold_metrics_train_by_method if split == "train" else fold_metrics_test_by_method
+
+        metrics = ["f1_macro", "f1_micro", "f1_weighted"]
+        metric_labels = ["macro", "micro", "weighted"]
+
+        data = []
+        for meth in labels_methods:
+            for mk in metrics:
+                data.append([float(m[mk]) for m in src[meth]])
+
+        n_methods = len(labels_methods)
+        gap = 1.0
+        within = 0.8
+        positions = []
+        x = 1.0
+        for _ in range(n_methods):
+            positions.extend([x, x + within, x + 2 * within])
+            x = x + 3 * within + gap
+
+        plt.figure(figsize=(max(10, 2 * n_methods + 6), 6))
+        plt.boxplot(data, positions=positions, widths=0.6, showfliers=True)
+
+        centers = []
+        x = 1.0
+        for _ in range(n_methods):
+            centers.append(x + within)
+            x = x + 3 * within + gap
+
+        plt.xticks(centers, labels_methods)
+        plt.xlabel("Método")
+        plt.ylabel("F1")
+        plt.title(f"Boxplot — F1 (macro, micro, weighted) por método ({split})")
+        plt.text(0.01, 0.99, "Caixas por método: macro | micro | weighted",
+                 transform=plt.gca().transAxes, va="top")
+
+        plt.tight_layout()
+        plt.savefig(out_png, bbox_inches="tight")
+        plt.close()
+
+    _box_precision_triple_same_plot(
+        split="test",
+        out_png=os.path.join(methods_dir, "boxplot_precision_micro_macro_weighted_by_method_test.png")
+    )
+    _box_precision_triple_same_plot(
+        split="train",
+        out_png=os.path.join(methods_dir, "boxplot_precision_micro_macro_weighted_by_method_train.png")
+    )
+
+    _box_recall_triple_same_plot(
+        "test",
+        os.path.join(methods_dir, "boxplot_recall_macro_micro_weighted_by_method_test.png")
+    )
+    _box_recall_triple_same_plot(
+        "train",
+        os.path.join(methods_dir, "boxplot_recall_macro_micro_weighted_by_method_train.png")
+    )
+
+    _box_f1_triple_same_plot(
+        "test",
+        os.path.join(methods_dir, "boxplot_f1_macro_micro_weighted_by_method_test.png")
+    )
+    _box_f1_triple_same_plot(
+        "train",
+        os.path.join(methods_dir, "boxplot_f1_macro_micro_weighted_by_method_train.png")
+    )
 
     # Boxplots adicionais de métricas (Test por fold)
     def _box_triple(keys, title, out_png):
@@ -2681,6 +2865,28 @@ def run_pipeline(args):
             os.path.join(agg_dir, f"mcnemar_agregado_final_vs_{meth.lower()}.csv")
         )
 
+    # ===== Reliability stats (calcular antes do resumo_agregado.txt) =====
+    rel_train_stats = None
+    rel_test_stats = None
+
+    if len(all_test_probs) > 0:
+        P_test_all = np.vstack(all_test_probs)
+        y_test_all = np.concatenate(all_test_true)
+        rel_test_stats = plot_reliability_diagram(
+            y_test_all, P_test_all,
+            os.path.join(agg_dir, "reliability_diagram_test.png"),
+            n_bins=15, title="Reliability Diagram — Test (Top-1)"
+        )
+
+    if len(all_train_probs) > 0:
+        P_train_all = np.vstack(all_train_probs)
+        y_train_all = np.concatenate(all_train_true)
+        rel_train_stats = plot_reliability_diagram(
+            y_train_all, P_train_all,
+            os.path.join(agg_dir, "reliability_diagram_train.png"),
+            n_bins=15, title="Reliability Diagram — Train (Top-1)"
+        )
+
     # resumo agregado
     t_total = time.time() - t0_all
     with open(os.path.join(agg_dir, "resumo_agregado.txt"), "w", encoding="utf-8") as f:
@@ -2710,6 +2916,49 @@ def run_pipeline(args):
         mean_te = np.mean(outer_test_accs_final);
         std_te = np.std(outer_test_accs_final)
 
+
+        # ===== NOVO: Precisão (micro/macro/weighted) no resumo_agregado.txt =====
+        df_fold_extra_train = pd.DataFrame(fold_metrics_train)
+        df_fold_extra_test  = pd.DataFrame(fold_metrics_test)
+
+        def _mu_sd(df, col):
+            s = df[col].astype(float)
+            mu = float(np.mean(s))
+            sd = float(np.std(s, ddof=1)) if len(s) > 1 else float("nan")
+            return mu, sd
+
+
+        f.write("\nRELIABILITY DIAGRAM (valores por bin):\n")
+
+        # Train
+        f.write("  Train — reliability_diagram_train.png\n")
+        f.write("    bin_left;bin_right;count;median_conf;median_acc\n")
+        if rel_train_stats is not None:
+            for b in rel_train_stats.get("bins", []):
+                f.write(
+                    "    {l:.4f};{r:.4f};{c:d};{mc:.6f};{ma:.6f}\n".format(
+                        l=b["bin_left"], r=b["bin_right"], c=int(b["count"]),
+                        mc=b["median_conf"], ma=b["median_acc"]
+                    )
+                )
+        else:
+            f.write("    (estatísticas indisponíveis)\n")
+
+        # Test
+        f.write("  Test  — reliability_diagram_test.png\n")
+        f.write("    bin_left;bin_right;count;median_conf;median_acc\n")
+        if rel_test_stats is not None:
+            for b in rel_test_stats.get("bins", []):
+                f.write(
+                    "    {l:.4f};{r:.4f};{c:d};{mc:.6f};{ma:.6f}\n".format(
+                        l=b["bin_left"], r=b["bin_right"], c=int(b["count"]),
+                        mc=b["median_conf"], ma=b["median_acc"]
+                    )
+                )
+        else:
+            f.write("    (estatísticas indisponíveis)\n")
+
+
         f.write("ACURÁCIA (médias ± dp):\n")
         f.write(f"  Train (FINAL): {mean_tr:.4f} ± {std_tr:.4f}\n")
         f.write(f"  Test  (FINAL): {mean_te:.4f} ± {std_te:.4f}\n\n")
@@ -2719,6 +2968,51 @@ def run_pipeline(args):
         f.write(f"  Teste : mean={np.mean(test_times):.4f} ± {np.std(test_times):.4f}\n")
         f.write(
             f"  Samples/s (Test): mean={np.mean(infer_samples_per_sec):.2f} ± {np.std(infer_samples_per_sec):.2f}\n\n")
+
+        # ===== NOVO: tempos por método (mediana e IQR) =====
+        def _median_iqr_list(vals):
+            arr = np.asarray(vals, dtype=float)
+            if arr.size == 0:
+                return float("nan"), float("nan")
+            med = float(np.median(arr))
+            q1 = float(np.percentile(arr, 25))
+            q3 = float(np.percentile(arr, 75))
+            return med, (q3 - q1)
+
+        f.write("TEMPOS por método (mediana e IQR, s):\n")
+        _order_methods = methods_all if "methods_all" in locals() else list(train_times_by_method.keys())
+        for _m in _order_methods:
+            tr_times = train_times_by_method.get(_m, [])
+            te_times = test_times_by_method.get(_m, [])
+
+            tr_med, tr_iqr = _median_iqr_list(tr_times)
+            te_med, te_iqr = _median_iqr_list(te_times)
+
+            # Throughput por fold: Samples/s = n_amostras / tempo
+            tr_sps = []
+            te_sps = []
+
+            for i in range(min(len(tr_times), len(train_sizes_by_fold))):
+                t = float(tr_times[i])
+                n = float(train_sizes_by_fold[i])
+                tr_sps.append(n / t if t > 0 else float("inf"))
+
+            for i in range(min(len(te_times), len(test_sizes_by_fold))):
+                t = float(te_times[i])
+                n = float(test_sizes_by_fold[i])
+                te_sps.append(n / t if t > 0 else float("inf"))
+
+            s_tr_med, s_tr_iqr = _median_iqr_list(tr_sps)
+            s_te_med, s_te_iqr = _median_iqr_list(te_sps)
+
+            f.write(f"  {_m}:\n")
+            f.write(f"    Treino: mediana={tr_med:.4f} | IQR={tr_iqr:.4f}\n")
+            f.write(f"    Teste : mediana={te_med:.4f} | IQR={te_iqr:.4f}\n")
+            f.write(f"    Samples/s (Treino): mediana={s_tr_med:.2f} | IQR={s_tr_iqr:.2f}\n")
+            f.write(f"    Samples/s (Teste) : mediana={s_te_med:.2f} | IQR={s_te_iqr:.2f}\n")
+        f.write("\n")
+
+        # =============================================================
 
         f.write("CALIBRAÇÃO (Brier / ECE, com Temperature Scaling pós-hoc):\n")
         f.write(
@@ -2796,10 +3090,47 @@ def run_pipeline(args):
             f"  b(total)={b_sum}, c(total)={c_sum} | método={mcn_agg['method']} | estatística={mcn_agg['stat']} | p-valor={fmt_p(mcn_agg['pvalue'])}\n")
         f.write(f"  Decisão: {decisao_m} a α={alfa:.2f}. Interpretação: {direc_agg} (diferença refletida em c−b).\n")
 
+
         # ===== NOVO: Médias por método (ACC no Test) =====
         f.write("\nMédias de acurácia por método (Test) ± DP:\n")
         for label, key in zip(labels_methods, methods_keys):
             f.write(f"  {label}: {np.mean(df_methods[key]):.4f} ± {np.std(df_methods[key], ddof=1):.4f}\n")
+
+        # ===== NOVO: Mediana e IQR por método (métricas que têm boxplot) =====
+        f.write("\nMedianas e IQR por método (Test) — métricas com boxplot:\n")
+
+        def _median_iqr(col: str, s: pd.Series):
+            med = float(s[col].median())
+            q1 = float(s[col].quantile(0.25))
+            q3 = float(s[col].quantile(0.75))
+            iqr = q3 - q1
+            return med, iqr
+
+        metrics_boxplot = [
+            ("accuracy", "ACC"),
+            ("balanced_accuracy", "BACC"),
+            ("kappa", "Kappa"),
+            ("precision_micro", "Prec micro"),
+            ("precision_macro", "Prec macro"),
+            ("precision_weighted", "Prec weighted"),
+            ("recall_micro", "Rec micro"),
+            ("recall_macro", "Rec macro"),
+            ("recall_weighted", "Rec weighted"),
+            ("f1_micro", "F1 micro"),
+            ("f1_macro", "F1 macro"),
+            ("f1_weighted", "F1 weighted"),
+        ]
+
+        for meth in labels_methods:
+            sub = df_methods_full[df_methods_full["method"] == meth]
+            if sub.empty:
+                continue
+            f.write(f"\n  {meth}:\n")
+            for col, label in metrics_boxplot:
+                if col not in sub.columns:
+                    continue
+                med, iqr = _median_iqr(col, sub)
+                f.write(f"    {label}: mediana={med:.4f} | IQR={iqr:.4f}\n")
 
         f.write("\nResumos específicos por método:\n")
 
@@ -2817,20 +3148,65 @@ def run_pipeline(args):
             bacc = sub["balanced_accuracy"].mean()
             f1_macro = sub["f1_macro"].mean()
             kappa = sub["kappa"].mean()
-            top1 = sub["top1"].mean()
-            top3 = sub["top3"].mean()
+            top1 = sub["top1"].median()
+            top3 = sub["top3"].median()
             auc_micro = sub["roc_auc_micro"].mean()
             auc_macro = sub["roc_auc_macro"].mean()
             ap_micro = sub["ap_micro"].mean()
             ap_macro = sub["ap_macro"].mean()
             brier = sub["brier"].mean()
+            brier_sd = sub["brier"].std(ddof=1) if len(sub) > 1 else float("nan")
             ece = sub["ece"].mean()
+            ece_sd = sub["ece"].std(ddof=1) if len(sub) > 1 else float("nan")
+
+            # ---------- NOVO: Precision/Recall/F1 (macro, micro, weighted) por método ----------
+            n_sub = int(len(sub))
+
+            def _mean_sd(col: str):
+                m = float(sub[col].mean())
+                sd = float(sub[col].std(ddof=1)) if n_sub > 1 else float("nan")
+                return m, sd
+
+            # Precision
+            p_macro, p_macro_sd = _mean_sd("precision_macro")
+            p_micro, p_micro_sd = _mean_sd("precision_micro")
+            p_weight, p_weight_sd = _mean_sd("precision_weighted")
+
+            # Recall
+            r_macro, r_macro_sd = _mean_sd("recall_macro")
+            r_micro, r_micro_sd = _mean_sd("recall_micro")
+            r_weight, r_weight_sd = _mean_sd("recall_weighted")
+
+            # F1
+            f_macro, f_macro_sd = _mean_sd("f1_macro")
+            f_micro, f_micro_sd = _mean_sd("f1_micro")
+            f_weight, f_weight_sd = _mean_sd("f1_weighted")
+
+            f.write(
+                "  Precision (macro/micro/weighted) = "
+                f"{p_macro:.4f} ± {p_macro_sd:.4f} | "
+                f"{p_micro:.4f} ± {p_micro_sd:.4f} | "
+                f"{p_weight:.4f} ± {p_weight_sd:.4f}\n"
+            )
+            f.write(
+                "  Recall    (macro/micro/weighted) = "
+                f"{r_macro:.4f} ± {r_macro_sd:.4f} | "
+                f"{r_micro:.4f} ± {r_micro_sd:.4f} | "
+                f"{r_weight:.4f} ± {r_weight_sd:.4f}\n"
+            )
+            f.write(
+                "  F1        (macro/micro/weighted) = "
+                f"{f_macro:.4f} ± {f_macro_sd:.4f} | "
+                f"{f_micro:.4f} ± {f_micro_sd:.4f} | "
+                f"{f_weight:.4f} ± {f_weight_sd:.4f}\n"
+            )
+            # -------------------------------------------------------------------------------
 
             f.write(f"  ACC={acc:.4f} | BACC={bacc:.4f} | Macro-F1={f1_macro:.4f} | Kappa={kappa:.4f}\n")
             f.write(f"  Top-1={top1:.4f} | Top-3={top3:.4f}\n")
             f.write(
                 f"  AUC micro/macro={auc_micro:.4f}/{auc_macro:.4f} | AP micro/macro={ap_micro:.4f}/{ap_macro:.4f}\n")
-            f.write(f"  Calibração: Brier={brier:.4f} | ECE={ece:.4f}\n")
+            f.write(f"  Calibração: Brier={brier:.4f} ± {brier_sd:.4f} | ECE={ece:.4f} ± {ece_sd:.4f}\n")
 
             # caminho da matriz de confusão agregada para cada método
             cm_png = f"comparacao_metodos/{meth.lower()}_test_aggregate_confusion_matrix.png"
