@@ -26,7 +26,7 @@ cefc:
   max_instancias_cefc: 40
   max_instancias_teste: 20
   workers: 8
-  backend: numpy
+  backend: torch
   bootstrap: {B: 200}
 operacao:
   explicador: occlusion

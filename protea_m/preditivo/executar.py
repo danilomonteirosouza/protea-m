@@ -146,7 +146,8 @@ def etapa_cefc(cfg: dict, logger) -> None:
 def etapa_operacao(cfg: dict, logger, explicador_padrao: str | None = None) -> dict:
     from .operacao import construir_modelo_operacao
     base = carregar_marsoch(caminho_dados(cfg))
-    return construir_modelo_operacao(cfg, base, logger, explicador_padrao=explicador_padrao)
+    return construir_modelo_operacao(cfg, base, logger, destino=dir_saida(cfg) / "modelo_operacao",
+                                     explicador_padrao=explicador_padrao)
 
 
 def logger_principal(cfg: dict):
