@@ -103,7 +103,6 @@ def executar(config, *, etapas=ETAPAS, logger=None, explicador: str | None = Non
     lg = logger or logger_principal(cfg)
     feitas = dict(st["etapas"]) if st["mesmo_hash"] else {}
     comando = " ".join(sys.argv)
-    escolhido = None
     if "preditivo" in etapas:
         etapa_preditiva(cfg, lg)
         feitas["preditivo"] = True
@@ -114,18 +113,17 @@ def executar(config, *, etapas=ETAPAS, logger=None, explicador: str | None = Non
         _registrar(cfg, h, feitas, False)
     if "exportar" in etapas:
         from .exportar import exportar_tudo
-        escolhido = exportar_tudo(cfg, lg, comando=comando)
+        exportar_tudo(cfg, lg, comando=comando)
         feitas["exportar"] = True
         _registrar(cfg, h, feitas, False)
     if "operacao" in etapas:
-        if escolhido is None:
-            adot = dir_saida(cfg) / "cefc_explicador_adotado.json"
-            if adot.exists():
-                escolhido = json.loads(adot.read_text(encoding="utf-8"))["explicador"]
+        # O explicador do modelo de operação segue a regra reaplicada aos certificados na calibração de
+        # operação (operacao.escolher_explicador_operacao); só um ``explicador`` explícito a substitui.
         modelo = dir_saida(cfg) / "modelo_operacao" / "modelo.json"
         meta = json.loads(modelo.read_text(encoding="utf-8")) if modelo.exists() else {}
-        if meta.get("config_hash") != h or (explicador or escolhido) not in (None, meta.get("explicador_padrao")):
-            etapa_operacao(cfg, lg, explicador or escolhido)
+        if (meta.get("config_hash") != h or "regra_explicador" not in meta
+                or explicador not in (None, "auto", meta.get("explicador_padrao"))):
+            etapa_operacao(cfg, lg, explicador)
         if "exportar" in etapas:
             from .exportar import exportar_tudo
             exportar_tudo(cfg, lg, comando=comando, so_manifesto=True)

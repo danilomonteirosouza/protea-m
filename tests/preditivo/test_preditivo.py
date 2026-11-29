@@ -181,3 +181,24 @@ def test_preditor_binario_f():
     P = ens.predict_proba(X)
     assert np.allclose(pred.proba7(X), P)
     assert np.allclose(pred.predict_proba(X)[:, 1], P[:, 4:].sum(1))
+
+
+def test_explicador_operacao_reaplica_regra_aos_certificados(tmp_path):
+    import json
+
+    from protea_m.preditivo.operacao import escolher_explicador_operacao
+    meta = {"finite_difference": {"certificado": False, "n": 0, "U": 1.0},
+            "lime_official": {"certificado": True, "n": 57, "U": 0.08},
+            "occlusion": {"certificado": True, "n": 57, "U": 0.05},
+            "kernel_shap_official": {"certificado": True, "n": 20, "U": 0.01}}
+    adot = tmp_path / "cefc_explicador_adotado.json"
+    adot.write_text(json.dumps({"explicador": "finite_difference"}), encoding="utf-8")
+    # maior cobertura (n) entre os certificados; empate -> menor U
+    assert escolher_explicador_operacao(meta, "auto", adot)[0] == "occlusion"
+    assert escolher_explicador_operacao(meta, None, adot)[0] == "occlusion"
+    # explicador explícito prevalece
+    assert escolher_explicador_operacao(meta, "lime_official", adot) == ("lime_official", "informado explicitamente")
+    # nenhum certificado: mantém o adotado na validação cruzada (CEFC retém todas as explicações)
+    sem = {e: {**m, "certificado": False} for e, m in meta.items()}
+    e, regra = escolher_explicador_operacao(sem, "auto", adot)
+    assert e == "finite_difference" and "nenhum" in regra

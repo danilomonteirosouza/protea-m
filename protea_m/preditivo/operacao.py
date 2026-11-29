@@ -35,6 +35,29 @@ def _sha(caminho: Path) -> str:
     return hashlib.sha256(caminho.read_bytes()).hexdigest()
 
 
+def escolher_explicador_operacao(cefc_meta: dict, pedido: str | None,
+                                 arquivo_adotado: Path | None = None) -> tuple[str, str]:
+    """Explicador do modelo de operação.
+
+    Com ``pedido`` explícito (diferente de ``auto``), usa-o. Com ``auto``, reaplica a regra pré-definida
+    da Metodologia aos explicadores certificados na calibração do modelo de operação: maior cobertura
+    (aceitos na calibração de certificação, ``n``) e, no empate, menor limite superior ``U``. Sem nenhum
+    certificado, mantém o explicador adotado na validação cruzada, e o CEFC retém todas as explicações.
+    """
+    if pedido not in (None, "auto"):
+        return pedido, "informado explicitamente"
+    certificados = sorted((e for e, m in cefc_meta.items() if m.get("certificado")),
+                          key=lambda e: (-int(cefc_meta[e]["n"]), float(cefc_meta[e]["U"]), e))
+    if certificados:
+        return certificados[0], ("regra reaplicada na calibração de operação: maior cobertura entre os "
+                                 "certificados; empate -> menor U")
+    adotado = None
+    if arquivo_adotado is not None and Path(arquivo_adotado).exists():
+        adotado = json.loads(Path(arquivo_adotado).read_text(encoding="utf-8"))["explicador"]
+    escolhido = adotado or sorted(cefc_meta)[0]
+    return escolhido, "nenhum explicador certificado na operação: CEFC retém todas as explicações"
+
+
 def construir_modelo_operacao(cfg: dict, base: BaseMarsoch, logger, destino: Path | None = None,
                               explicadores: list[str] | None = None,
                               explicador_padrao: str | None = None) -> dict:
@@ -99,18 +122,12 @@ def construir_modelo_operacao(cfg: dict, base: BaseMarsoch, logger, destino: Pat
                                   for e in sorted(cefc_meta)}}, sort_keys=True, default=str).encode())
     perfil = str(cfg.get("perfil", ""))
     versao = ("protea-m-preditivo-" + ("provisorio-" if perfil != "full" else "") + h.hexdigest()[:12])
-    padrao = explicador_padrao or cfg["operacao"].get("explicador")
-    if padrao in (None, "auto"):
-        # regra de escolha do explicador adotado (Metodologia): resultado gravado pela exportação
-        adotado = destino.parent / "cefc_explicador_adotado.json"
-        if adotado.exists():
-            padrao = json.loads(adotado.read_text(encoding="utf-8"))["explicador"]
-        else:
-            padrao = explicadores[0]
-            logger.warning(f"[operacao] {adotado.name} ausente: explicador padrão provisório = {padrao}; "
-                           "rode a exportação e reconstrua o modelo de operação")
-        if padrao not in explicadores:
-            raise ValueError(f"explicador adotado {padrao} não está entre os calibrados: {explicadores}")
+    padrao, regra_explicador = escolher_explicador_operacao(
+        cefc_meta, explicador_padrao or cfg["operacao"].get("explicador"),
+        destino.parent / "cefc_explicador_adotado.json")
+    if padrao not in explicadores:
+        raise ValueError(f"explicador {padrao} não está entre os calibrados: {explicadores}")
+    logger.info(f"[operacao] explicador do modelo de operação: {padrao} ({regra_explicador})")
     meta = {
         "versao": versao,
         "provisorio": perfil != "full",
@@ -126,6 +143,7 @@ def construir_modelo_operacao(cfg: dict, base: BaseMarsoch, logger, destino: Pat
         "elm": res["elm_meta"],
         "kappa_w_interno": max(r["kappa_w_interno"] for r in tabela),
         "explicador_padrao": padrao,
+        "regra_explicador": regra_explicador,
         "cefc": cefc_meta,
         "alpha": float(cfg["cefc"].get("alpha", 0.15)),
         "delta": float(cfg["cefc"].get("delta", 0.05)),
