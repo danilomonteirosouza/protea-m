@@ -17,6 +17,7 @@ import base64
 import io
 import time
 from dataclasses import dataclass, field
+from pathlib import Path
 
 import requests
 from PIL import Image
@@ -152,6 +153,12 @@ class Diffusers(ProvedorImagem):
                 import diffusers
                 import torch
                 self._ver = f"diffusers={diffusers.__version__};torch={torch.__version__}"
+                try:
+                    from huggingface_hub import snapshot_download
+                    rev = Path(snapshot_download(self.modelo, local_files_only=True)).name
+                    self._ver += f";revisao={rev[:12]}"
+                except Exception:
+                    pass
             except Exception:
                 self._ver = "indisponível"
         return self._ver

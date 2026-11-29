@@ -139,6 +139,39 @@ def ece_binario(f, y, n_bins: int = 15) -> float:
     return float(e)
 
 
+def ece_topo(P, y, n_bins: int = 15) -> float:
+    """ECE da tarefa ordinal pela confiança do nível previsto (top-label), B = 15."""
+    P = np.asarray(P, float)
+    y = np.asarray(y, int)
+    pred = P.argmax(1) + 1
+    conf = P.max(1)
+    acerto = (pred == y).astype(float)
+    bordas = np.linspace(0, 1, n_bins + 1)
+    e = 0.0
+    for lo, hi in zip(bordas[:-1], bordas[1:]):
+        m = (conf > lo) & (conf <= hi)
+        if m.any():
+            e += m.mean() * abs(acerto[m].mean() - conf[m].mean())
+    return float(e)
+
+
+def curva_confiabilidade(conf, acerto, n_bins: int = 10) -> list[dict]:
+    conf, acerto = np.asarray(conf, float), np.asarray(acerto, float)
+    out = []
+    bordas = np.linspace(0, 1, n_bins + 1)
+    for lo, hi in zip(bordas[:-1], bordas[1:]):
+        m = (conf > lo) & (conf <= hi)
+        if m.any():
+            out.append({"lo": float(lo), "hi": float(hi), "n": int(m.sum()), "conf": float(conf[m].mean()),
+                        "freq": float(acerto[m].mean())})
+    return out
+
+
+def bootstrap_diferenca(f: Callable, ref, a, b, **kw) -> tuple[float, float, float]:
+    """Diferença pareada f(ref, b) − f(ref, a), com IC por bootstrap sobre as unidades."""
+    return bootstrap_ic(lambda r, x, y: f(r, y) - f(r, x), ref, a, b, **kw)
+
+
 # ----------------------------------------------------------------- descritivas
 def mediana_iiq(x) -> tuple[float, float, float]:
     x = np.asarray([v for v in x if v == v], float)
@@ -147,12 +180,14 @@ def mediana_iiq(x) -> tuple[float, float, float]:
     return float(np.median(x)), float(np.quantile(x, 0.25)), float(np.quantile(x, 0.75))
 
 
-def wilcoxon_pareado(a, b) -> dict:
+def wilcoxon_pareado(a, b, alternativa: str = "two-sided") -> dict:
+    """Postos sinalizados de Wilcoxon sobre d = a − b; mediana [IIQ] e IC bootstrap da mediana de d."""
     a, b = np.asarray(a, float), np.asarray(b, float)
     d = a - b
-    out = {"n": int(d.size), "mediana_diferenca": float(np.median(d)) if d.size else float("nan")}
+    out = {"n": int(d.size), "mediana_diferenca": float(np.median(d)) if d.size else float("nan"),
+           "iiq_diferenca": list(mediana_iiq(d)[1:]), "alternativa": alternativa}
     if d.size >= 2 and np.any(d != 0):
-        r = stats.wilcoxon(a, b)
+        r = stats.wilcoxon(a, b, alternative=alternativa)
         out.update(estatistica=float(r.statistic), p=float(r.pvalue))
     else:
         out.update(estatistica=float("nan"), p=float("nan"))

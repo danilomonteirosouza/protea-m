@@ -32,16 +32,29 @@ FORMULARIOS: dict[str, list[tuple[str, str]]] = {
                             ("especialista_referencia", "outro especialista (nível de referência)")],
     "consenso_etapa1a.csv": [("codigo_crianca", "pseudônimo"),
                              ("nivel_consenso", "nível de consenso (1 a 7), com terceiro especialista se preciso")],
-    "tempos_etapa1a.csv": [("codigo_crianca", "pseudônimo"), ("especialista", "código"),
-                           ("tempo_manual_min", "tempo para chegar ao nível e à História Social sem o sistema"),
-                           ("tempo_protea_min", "tempo com formulário + PROTEA-M + revisão")],
+    # tempo de trabalho: um especialista por fluxo e por criança (papéis sorteados) e correções por categoria
+    "tempos_etapa1a.csv": [("codigo_crianca", "pseudônimo"),
+                           ("especialista_manual", "especialista do fluxo manual"),
+                           ("tempo_manual_min", "da pontuação da gravação até a História Social manual pronta"),
+                           ("especialista_assistido", "especialista do fluxo assistido (formulário + PROTEA-M + revisão)"),
+                           ("tempo_assistido_min", "da pontuação até a história gerada revisada, com o tempo do sistema"),
+                           ("correcoes_formato", "nº de correções de formato na história gerada"),
+                           ("correcoes_texto", "nº de correções de texto"), ("correcoes_imagem", "nº de correções de imagem"),
+                           ("correcoes_passos", "nº de correções dos passos de segurança"),
+                           ("correcoes_restricoes", "nº de correções das restrições sensoriais")],
     "especialistas.csv": [("especialista", "código"), ("formacao", "Fonoaudiologia | Psicologia | TO | Pedagogia"),
-                          ("anos_experiencia", "anos de experiência com TEA")],
+                          ("anos_experiencia", "anos de experiência com TEA"),
+                          ("etapa1d", "1 = participa da Etapa 1d"), ("validou_base", "1 = participou da validação da MARSOCH")],
+    # Etapa 1d — teste cego sobre registros sintéticos (amostra gerada por amostra_etapa1d)
     "teste_cego_base.csv": [("especialista", "código"), ("id_registro", "id do registro sintético da MARSOCH"),
-                            ("nivel_atribuido", "nível atribuído às cegas (1 a 7)")],
-    # Etapa 1b — explicações (Tabela tab:form_avaliacao_clinica); controles às cegas
+                            ("nivel_atribuido", "nível atribuído às cegas (1 a 7)"),
+                            ("plausivel", "o registro poderia descrever uma criança real? sim | nao")],
+    # Etapa 1b — chave das explicações A/B (gerada por sortear_explicacoes; guardada pelo coordenador do estudo)
+    "chave_explicacoes_etapa1b.csv": [("codigo_crianca", "pseudônimo"), ("explicacao", "A | B"),
+                                      ("origem", "liberada | controle"), ("variaveis", "três variáveis (JSON)")],
+    # Etapa 1b — explicações (Tabela tab:form_avaliacao_clinica), uma linha por explicação avaliada
     "avaliacao_etapa1b.csv": [("codigo_crianca", "pseudônimo"), ("especialista", "código"),
-                              ("explicacao_controle", "1 = explicação-controle apresentada às cegas; 0 = real"),
+                              ("explicacao", "A | B (vazio quando a decisão é ABSTER)"),
                               ("justificam", "as variáveis justificam a predição (1 a 5)"),
                               ("compreensivel", "a explicação é compreensível (1 a 5)"),
                               ("confianca", "aumentaria a confiança na predição (1 a 5)"),
@@ -57,14 +70,16 @@ FORMULARIOS: dict[str, list[tuple[str, str]]] = {
                            ("fase", "A | B | M (manutenção) | G (generalização)"),
                            ("kappa_historia", "chave κ (fase B)"),
                            ("observador", "principal | segundo (concordância interobservadores)")]
-    + [(p, "I = correto e independente; A = correto com ajuda; N = não executado") for p in PASSOS]
+    + [(p, "I = correto e independente; com ajuda: V = dica verbal, G = dica gestual, M = modelação, "
+           "F = ajuda física; N = não executado") for p in PASSOS]
     + [("latencia_s", "segundos do alerta até o início do passo 2"),
        ("sobrecarga_n", "nº de sinais de sobrecarga sensorial"), ("sobrecarga_tipos", "ex.: tapar os ouvidos; choro"),
        ("quadros_engajamento", "quadros com atenção ou resposta"), ("quadros_total", "quadros da história"),
        ("duracao_min", "duração da sessão"), ("observacoes", "texto livre")],
     "fidelidade_etapa2.csv": [("participante", "P1..P4"), ("sessao", "número")]
     + [(c, "1 = sim; 0 = não (Tabela tab:checklist_fidelidade)") for c in CRITERIOS_FIDELIDADE],
-    "ordem_etapa2.csv": [("participante", "P1..P4"), ("ordem", "ordem sorteada de introdução da intervenção")],
+    "ordem_etapa2.csv": [("participante", "P1..P4"), ("codigo_crianca", "pseudônimo da Etapa 1"),
+                         ("ordem", "ordem sorteada de introdução da intervenção")],
     # Validade social (Tabela tab:form_intervencao)
     "validade_social.csv": [("respondente", "código"), ("grupo", "responsavel | especialista")]
     + [(a, "1 a 5") for a in AFIRMACOES_VS] + [("comentarios", "texto livre")],

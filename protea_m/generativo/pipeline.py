@@ -52,6 +52,7 @@ class ResultadoHistoria:
     kappa: dict
     arquivos: dict = field(default_factory=dict)
     meta_imagem: dict = field(default_factory=dict)
+    instrucao: dict = field(default_factory=dict)
 
     @property
     def valido_primeira(self) -> bool:
@@ -126,8 +127,9 @@ class Gerador:
         return obj["cenas"], None
 
     # --- história completa -----------------------------------------------------------------
-    def gerar(self, saida: SaidaPreditiva, registro: Mapping[str, Any], dir_saida: str | Path | None = None,
-              z: Mapping[str, Any] | None = None, gerar_imagem: bool = True) -> ResultadoHistoria:
+    def roteirizar(self, saida: SaidaPreditiva, registro: Mapping[str, Any],
+                   z: Mapping[str, Any] | None = None) -> ResultadoHistoria:
+        """Etapas de texto: ỹ, s_i, Γ, tentativas/V, contingência, ψ, κ e tradução das cenas (se preciso)."""
         z = dict(z or {k: registro.get(k) for k in CAMPOS_Z if registro.get(k)})
         omega = self.cenario.com_z(z)
         s = especificacao_para(saida.nivel_previsto, saida.decisao_cefc, registro)
@@ -138,23 +140,52 @@ class Gerador:
             saida.id, s.para_dict(), {"id": omega.id, "versao": omega.versao, "hash": omega.hash()},
             self.idioma.codigo, self.ptxt.descricao(), self.pimg.descricao(), self.cfg.semente, semente,
             saida.versao_modelo, instr["hash"], hash_objeto(h))
-        t_img, erro_img, img, meta_img = 0.0, None, None, {}
-        if gerar_imagem:
-            t0 = time.perf_counter()
-            trad, erro_trad = self._traduzir_cenas(pv.cenas, semente)
-            rodape = f"PROTEA-M | {kappa['kappa']} | mediação: {s.descricao()['mediacao_adulto']}"
-            resp = self.pimg.gerar(pv, semente, rodape=rodape, cenas_traduzidas=trad)
-            t_img = time.perf_counter() - t0
-            img, erro_img, meta_img = resp.imagem, resp.erro, dict(resp.meta)
-            if erro_trad:
-                meta_img["erro_traducao"] = erro_trad
-            if trad:
-                meta_img["cenas_traduzidas"] = trad
         res = ResultadoHistoria(saida.id, saida.para_dict(), s.para_dict(), h, contingencia, tentativas, t_rot,
-                                t_img, erro_img, pv.para_dict(), kappa, meta_imagem=meta_img)
-        if dir_saida is not None:
-            res.arquivos = salvar(res, img, Path(dir_saida), instr, s)
+                                0.0, None, pv.para_dict(), kappa)
+        res.instrucao = instr
+        t0 = time.perf_counter()
+        trad, erro_trad = self._traduzir_cenas(pv.cenas, semente)
+        res.meta_imagem["tempo_traducao_s"] = time.perf_counter() - t0
+        if erro_trad:
+            res.meta_imagem["erro_traducao"] = erro_trad
+        if trad:
+            res.meta_imagem["cenas_traduzidas"] = trad
         return res
+
+    def ilustrar(self, res: ResultadoHistoria, dir_saida: str | Path | None = None):
+        """img_i = P_img(ψ(H_i, s_i)); grava os arquivos quando ``dir_saida`` é dado."""
+        from .visual import PromptVisual
+        s = Especificacao.de_dict(res.especificacao)
+        pv = PromptVisual(**res.prompt_visual)
+        rodape = f"PROTEA-M | {res.kappa['kappa']} | mediação: {s.descricao()['mediacao_adulto']}"
+        t0 = time.perf_counter()
+        resp = self.pimg.gerar(pv, res.kappa["componentes"]["semente"], rodape=rodape,
+                               cenas_traduzidas=res.meta_imagem.get("cenas_traduzidas"))
+        res.tempo_imagem_s = time.perf_counter() - t0 + res.meta_imagem.get("tempo_traducao_s", 0.0)
+        res.erro_imagem = resp.erro
+        res.meta_imagem.update(resp.meta)
+        if dir_saida is not None:
+            res.arquivos = salvar(res, resp.imagem, Path(dir_saida), res.instrucao, s)
+        return resp.imagem
+
+    def gerar(self, saida: SaidaPreditiva, registro: Mapping[str, Any], dir_saida: str | Path | None = None,
+              z: Mapping[str, Any] | None = None, gerar_imagem: bool = True) -> ResultadoHistoria:
+        res = self.roteirizar(saida, registro, z)
+        if gerar_imagem:
+            self.ilustrar(res, dir_saida)
+        elif dir_saida is not None:
+            res.arquivos = salvar(res, None, Path(dir_saida), res.instrucao, Especificacao.de_dict(res.especificacao))
+        return res
+
+    def liberar_texto(self) -> None:
+        """Descarrega o modelo do Ollama da GPU (antes de gerar imagens localmente)."""
+        if self.ptxt.nome == "ollama":
+            import requests
+            try:
+                requests.post(f"{self.cfg.texto.base_url}/api/generate",
+                              json={"model": self.ptxt.modelo, "keep_alive": 0}, timeout=30)
+            except Exception:
+                pass
 
 
 def salvar(res: ResultadoHistoria, img, pasta: Path, instrucao: dict, s: Especificacao) -> dict:

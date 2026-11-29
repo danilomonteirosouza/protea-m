@@ -43,7 +43,11 @@ class Saida:
         self.valores[chave] = {"valor": num, "texto": texto if texto is not None else fmt(v, casas, pct)}
 
     def tabela(self, nome: str, linhas: list[list[str]]):
-        self.tabelas[nome] = "\n".join(" & ".join(map(str, l)) + r" \\" for l in linhas) + "\n"
+        def lin(l):
+            if len(l) == 1 and str(l[0]).lstrip().startswith(("\\midrule", "\\cmidrule", "\\hline")):
+                return str(l[0])  # regra horizontal: sem "\\" ao final
+            return " & ".join(map(str, l)) + r" \\"
+        self.tabelas[nome] = "\n".join(lin(l) for l in linhas) + "\n"
 
     def caminho_figura(self, nome: str) -> Path:
         d = self.destino / "figuras"
@@ -64,3 +68,10 @@ class Saida:
             (self.destino / MARCA_FICTICIO).write_text("DADOS FICTÍCIOS DE TESTE — NUNCA USAR NA TESE\n",
                                                        encoding="utf-8")
         return p
+
+
+def fmt_p(p) -> str:
+    """p-valor com 3 casas; abaixo de 0,001 como '$<$ 0,001'."""
+    if p is None or (isinstance(p, float) and math.isnan(p)):
+        return "---"
+    return "$<$ 0,001" if p < 0.001 else fmt(p, 3)

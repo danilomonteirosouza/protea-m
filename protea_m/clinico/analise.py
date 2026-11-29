@@ -1,8 +1,8 @@
-"""Análises da validação clínica: Etapas 1a, 1b, 1c, 2 e validade social.
+"""Análises da validação clínica: Etapas 1a, 1b, 1c, 1d, 2 e validade social (contrato v2).
 
 Entrada: uma pasta com os formulários preenchidos (nomes dos modelos em ``modelos/``) e
-``predicoes_protea.csv`` (gerado por ``python -m protea_m prever``). Saída: ``valores.json``,
-``tabelas/*.tex`` (corpos das tabelas da tese) e ``figuras/*.pdf``.
+``predicoes_protea.csv`` (``python -m protea_m prever``). Saída: ``valores.json``, ``tabelas/*.tex``
+(corpos das tabelas, no layout de Resultados.tex) e ``figuras/*.pdf``.
 
 Uso: ``python -m protea_m clinico analisar --dados <pasta> --saida <pasta>``.
 """
@@ -16,86 +16,133 @@ import pandas as pd
 
 from . import estatistica as st
 from .formularios import AFIRMACOES_VS, CRITERIOS_FIDELIDADE, ITENS_IVC, PASSOS
-from .saida import MARCA_FICTICIO, Saida, fmt, fmt_ic, fmt_miq
+from .saida import MARCA_FICTICIO, Saida, fmt, fmt_ic, fmt_miq, fmt_p
 
 ROMANO = {1: "I", 2: "II", 3: "III", 4: "IV", 5: "V", 6: "VI", 7: "VII"}
+AJUDA = {"I": 0, "V": 1, "G": 2, "M": 3, "F": 4, "N": 4}   # grau de ajuda a_{k,s}
+CATEGORIAS_CORRECAO = ["formato", "texto", "imagem", "passos", "restricoes"]
+MIN_SESSOES_A, MIN_SESSOES_B = 6, 5  # WWC 5.0 (padrões sem ressalvas)
 
 
 def _ler(pasta: Path, nome: str) -> pd.DataFrame | None:
     p = pasta / nome
     if not p.exists():
         return None
-    df = pd.read_csv(p, dtype={"codigo_crianca": str, "especialista": str, "participante": str})
+    df = pd.read_csv(p, dtype={"codigo_crianca": str, "especialista": str, "participante": str, "explicacao": str})
     return df if len(df) else None
 
 
-# ------------------------------------------------------------------------------ Etapa 1a
-def etapa1a(pasta: Path, out: Saida, marsoch: Path | None = None) -> dict:
-    col, sor, pred = _ler(pasta, "coleta_etapa1a.csv"), _ler(pasta, "sorteio_etapa1a.csv"), \
-        _ler(pasta, "predicoes_protea.csv")
+def _niveis(pasta: Path) -> pd.DataFrame | None:
+    """Uma linha por criança: predição, nível de referência, do especialista de entrada e da regra PROC."""
+    col, sor, pred = (_ler(pasta, n) for n in ("coleta_etapa1a.csv", "sorteio_etapa1a.csv", "predicoes_protea.csv"))
     if col is None or sor is None or pred is None:
-        return {"executada": False}
-    niv = col.set_index(["codigo_crianca", "especialista"])["nivel_atribuido"]
+        return None
+    from .preparo import nivel_regra_proc
+    idx = col.set_index(["codigo_crianca", "especialista"])
     d = sor.merge(pred, on="codigo_crianca")
-    d["y_ref"] = [int(niv[(c, e)]) for c, e in zip(d.codigo_crianca, d.especialista_referencia)]
-    d["y_ent"] = [int(niv[(c, e)]) for c, e in zip(d.codigo_crianca, d.especialista_entrada)]
-    yhat, yref, yent = d.nivel_previsto.to_numpy(int), d.y_ref.to_numpy(int), d.y_ent.to_numpy(int)
-    metricas = [("kappa", "Kappa ponderado quadrático", st.kappa_ponderado, 2, False),
-                ("mae", "Erro absoluto médio (níveis)", st.mae, 2, False),
-                ("acerto1", r"Acerto em até um nível (\%)", st.acerto_1, 1, True),
-                ("acuracia", r"Acurácia (\%)", st.acuracia, 1, True),
-                ("acuracia_bin", r"Acurácia binária (\%)", st.acuracia_binaria, 1, True)]
-    linhas, res = [], {"n": int(len(d))}
-    for chave, rot, f, casas, pct in metricas:
-        e1 = st.bootstrap_ic(f, yref, yhat)
-        e2 = st.bootstrap_ic(f, yref, yent)
-        res[chave] = {"sistema": e1, "especialistas": e2}
-        out.valor(f"etapa1a_{chave}_sistema", e1[0], casas, pct, fmt_ic(*e1, casas, pct))
-        out.valor(f"etapa1a_{chave}_especialistas", e2[0], casas, pct, fmt_ic(*e2, casas, pct))
-        rot_tex = rot.replace("Kappa", r"\textit{Kappa}")
-        linhas.append([rot_tex, fmt_ic(*e1, casas, pct), fmt_ic(*e2, casas, pct)])
-    out.tabela("tab_etapa1a", linhas)
+    d["y_ref"] = [int(idx.loc[(c, e), "nivel_atribuido"]) for c, e in zip(d.codigo_crianca, d.especialista_referencia)]
+    d["y_ent"] = [int(idx.loc[(c, e), "nivel_atribuido"]) for c, e in zip(d.codigo_crianca, d.especialista_entrada)]
+    d["y_proc"] = [nivel_regra_proc(idx.loc[(c, e)].to_dict()) for c, e in zip(d.codigo_crianca, d.especialista_entrada)]
+    return d
+
+
+# ------------------------------------------------------------------------------ Etapa 1a
+METRICAS_1A = [("kappa", r"\textit{Kappa} ponderado quadrático", st.kappa_ponderado, 2, False),
+               ("mae", "Erro absoluto médio (níveis)", st.mae, 2, False),
+               ("acerto1", r"Acerto em até um nível (\%)", st.acerto_1, 1, True),
+               ("acuracia", r"Acurácia (\%)", st.acuracia, 1, True),
+               ("acuracia_bin", r"Acurácia binária (\%)", st.acuracia_binaria, 1, True)]
+
+
+def etapa1a(pasta: Path, out: Saida) -> dict:
+    d = _niveis(pasta)
+    if d is None:
+        return {"executada": False}
+    yref = d.y_ref.to_numpy(int)
+    comps = {"sistema": d.nivel_previsto.to_numpy(int), "proc": d.y_proc.to_numpy(int), "especialistas": d.y_ent.to_numpy(int)}
+    res, linhas = {"n": int(len(d))}, []
+    for chave, rot, f, casas, pct in METRICAS_1A:
+        lin = [rot]
+        for nome, y in comps.items():
+            e = st.bootstrap_ic(f, yref, y)
+            res.setdefault(chave, {})[nome] = e
+            out.valor(f"etapa1a_{chave}_{nome}", e[0], casas, pct, fmt_ic(*e, casas, pct))
+            lin.append(fmt_ic(*e, casas, pct))
+        linhas.append(lin)
+    dk = st.bootstrap_diferenca(st.kappa_ponderado, yref, comps["sistema"], comps["proc"])
+    res["diferenca_kappa_proc"] = dk
+    out.valor("etapa1a_diferenca_kappa_proc", dk[0], 2, texto=fmt_ic(*dk))
+    linhas.append([r"Diferença de $\kappa_w$ em relação ao \textsc{PROTEA-M}", "---", fmt_ic(*dk), "---"])
     h1 = st.regra_h1(res["kappa"]["sistema"][1], res["kappa"]["sistema"][2])
     res["h1"] = h1
     out.valor("etapa1a_h1", None, texto=h1)
+    # calibração nos dados reais
+    P = d[[f"p{k}" for k in range(1, 8)]].to_numpy(float)
+    ybin = st.binario(yref)
+    cal = {"brier_7": st.brier_multiclasse(P, yref), "ece_7": st.ece_topo(P, yref),
+           "brier_bin": st.brier_binario(d.f_binaria, ybin), "ece_bin": st.ece_binario(d.f_binaria, ybin)}
+    res["calibracao"] = cal
+    rot_cal = [("brier_7", r"\textit{Brier score} (tarefa ordinal)"), ("ece_7", "ECE (tarefa ordinal)"),
+               ("brier_bin", r"\textit{Brier score} (tarefa binária)"), ("ece_bin", "ECE (tarefa binária)")]
+    linhas.append([r"\midrule"])
+    for k, rot in rot_cal:
+        out.valor(f"etapa1a_{k}", cal[k], 3)
+        linhas.append([rot, fmt(cal[k], 3), "---", "---"])
+    out.tabela("tab_etapa1a", linhas)
     # consenso (análise complementar)
     cons = _ler(pasta, "consenso_etapa1a.csv")
     if cons is not None:
         dc = d.merge(cons, on="codigo_crianca")
-        res["consenso"] = {k: st.bootstrap_ic(f, dc.nivel_consenso.to_numpy(int), dc.nivel_previsto.to_numpy(int))
-                           for k, _, f, _, _ in metricas}
-        for k, _, _, casas, pct in metricas:
-            out.valor(f"etapa1a_{k}_consenso", res["consenso"][k][0], casas, pct, fmt_ic(*res["consenso"][k], casas, pct))
-    # calibração nos dados reais
-    P = d[[f"p{k}" for k in range(1, 8)]].to_numpy(float)
-    ybin = st.binario(yref)
-    res["calibracao"] = {"brier_bin": st.brier_binario(d.f_binaria, ybin), "ece_bin": st.ece_binario(d.f_binaria, ybin),
-                         "brier_7": st.brier_multiclasse(P, yref)}
-    for k, v in res["calibracao"].items():
-        out.valor(f"etapa1a_{k}", v, 3)
-    # matriz de confusão
-    M = st.matriz_confusao(yref, yhat)
+        res["consenso"] = {}
+        for k, _r, f, casas, pct in METRICAS_1A:
+            e = st.bootstrap_ic(f, dc.nivel_consenso.to_numpy(int), dc.nivel_previsto.to_numpy(int))
+            res["consenso"][k] = e
+            out.valor(f"etapa1a_{k}_consenso", e[0], casas, pct, fmt_ic(*e, casas, pct))
+    M = st.matriz_confusao(yref, comps["sistema"])
     res["matriz_confusao"] = M.tolist()
     _figura_confusao(M, out.caminho_figura("confusao_clinica.pdf"))
-    # desfecho de tempo (decisão 6 da rodada)
-    tem = _ler(pasta, "tempos_etapa1a.csv")
-    if tem is not None:
-        w = st.wilcoxon_pareado(tem.tempo_manual_min, tem.tempo_protea_min)
-        res["tempo"] = {"manual": st.mediana_iiq(tem.tempo_manual_min), "protea": st.mediana_iiq(tem.tempo_protea_min),
-                        "wilcoxon": w}
-        out.valor("etapa1a_tempo_manual", res["tempo"]["manual"][0], 1, texto=fmt_miq(*res["tempo"]["manual"]))
-        out.valor("etapa1a_tempo_protea", res["tempo"]["protea"][0], 1, texto=fmt_miq(*res["tempo"]["protea"]))
-        out.valor("etapa1a_tempo_diferenca", w["mediana_diferenca"], 1,
-                  texto=fmt_ic(w["mediana_diferenca"], *w["ic95"], 1))
-        out.valor("etapa1a_tempo_p", w["p"], 3)
-    # teste cego dos especialistas sobre registros sintéticos (validade da base)
-    tc = _ler(pasta, "teste_cego_base.csv")
-    if tc is not None and marsoch is not None and Path(marsoch).exists():
-        base = pd.read_csv(marsoch, usecols=["id", "nivel_matriz"]).rename(columns={"id": "id_registro"})
-        t = tc.merge(base, on="id_registro")
-        k = st.bootstrap_ic(st.kappa_ponderado, t.nivel_matriz.to_numpy(int), t.nivel_atribuido.to_numpy(int))
-        res["teste_cego_base"] = {"n": int(len(t)), "kappa": k}
-        out.valor("teste_cego_base_kappa", k[0], 2, texto=fmt_ic(*k))
+    acerto_topo = (P.argmax(1) + 1 == yref).astype(float)
+    pf = np.asarray(d.f_binaria, float)
+    conf_bin = np.where(pf >= 0.5, pf, 1 - pf)
+    acerto_bin = ((pf >= 0.5).astype(int) == ybin).astype(float)
+    res["confiabilidade"] = {"ordinal": st.curva_confiabilidade(P.max(1), acerto_topo),
+                             "binaria": st.curva_confiabilidade(conf_bin, acerto_bin)}
+    _figura_confiabilidade(res["confiabilidade"], out.caminho_figura("confiabilidade_clinica.pdf"))
+    res["tempo"] = _tempo(pasta, out)
+    return res
+
+
+def _tempo(pasta: Path, out: Saida) -> dict:
+    t = _ler(pasta, "tempos_etapa1a.csv")
+    if t is None:
+        return {"executada": False}
+    w = st.wilcoxon_pareado(t.tempo_manual_min, t.tempo_assistido_min)
+    man, ass = st.mediana_iiq(t.tempo_manual_min), st.mediana_iiq(t.tempo_assistido_min)
+    cols = [f"correcoes_{c}" for c in CATEGORIAS_CORRECAO]
+    total = t[cols].fillna(0).sum(1)
+    cor = st.mediana_iiq(total)
+    sem = float(np.mean(total == 0))
+    por_cat = {c: int(t[f"correcoes_{c}"].fillna(0).sum()) for c in CATEGORIAS_CORRECAO}
+    res = {"manual": man, "assistido": ass, "wilcoxon": w, "correcoes": cor, "sem_correcao": sem, "por_categoria": por_cat}
+    out.valor("etapa1a_tempo_manual", man[0], 1, texto=fmt_miq(*man))
+    out.valor("etapa1a_tempo_assistido", ass[0], 1, texto=fmt_miq(*ass))
+    out.valor("etapa1a_tempo_diferenca", w["mediana_diferenca"], 1,
+              texto=fmt_miq(w["mediana_diferenca"], *w["iiq_diferenca"]))
+    out.valor("etapa1a_tempo_diferenca_ic", w["mediana_diferenca"], 1, texto=fmt_ic(w["mediana_diferenca"], *w["ic95"], 1))
+    out.valor("etapa1a_tempo_p", w["p"], 3)
+    out.valor("etapa1a_correcoes", cor[0], 1, texto=fmt_miq(*cor))
+    out.valor("etapa1a_sem_correcao", sem, 1, True)
+    out.tabela("tab_etapa1a_tempo", [
+        ["Tempo no fluxo manual (min, mediana [IIQ])", fmt_miq(*man)],
+        ["Tempo no fluxo assistido (min, mediana [IIQ])", fmt_miq(*ass)],
+        ["Diferença pareada, manual menos assistido (min, mediana [IIQ])",
+         fmt_miq(w["mediana_diferenca"], *w["iiq_diferenca"])],
+        [r"Teste dos postos sinalizados de Wilcoxon ($p$)", fmt_p(w["p"])],
+        ["Correções por história (mediana [IIQ])", fmt_miq(*cor)],
+        [r"Histórias usadas sem correção (\%)", fmt(sem, 1, True)],
+        ["Correções por categoria: formato; texto; imagem; passos; restrições sensoriais (n)",
+         "; ".join(str(por_cat[c]) for c in CATEGORIAS_CORRECAO)],
+    ])
     return res
 
 
@@ -104,7 +151,7 @@ def _figura_confusao(M: np.ndarray, caminho: Path) -> None:
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     fig, ax = plt.subplots(figsize=(5.2, 4.6))
-    ax.imshow(M, cmap="Blues")
+    ax.imshow(M, cmap="Greys")
     for i in range(M.shape[0]):
         for j in range(M.shape[1]):
             ax.text(j, i, str(M[i, j]), ha="center", va="center", color="white" if M[i, j] > M.max() / 2 else "black")
@@ -117,27 +164,45 @@ def _figura_confusao(M: np.ndarray, caminho: Path) -> None:
     plt.close(fig)
 
 
+def _figura_confiabilidade(curvas: dict, caminho: Path) -> None:
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    fig, axs = plt.subplots(1, 2, figsize=(8, 3.8))
+    for ax, (nome, titulo) in zip(axs, (("ordinal", "Tarefa ordinal (nível previsto)"), ("binaria", "Tarefa binária"))):
+        c = curvas[nome]
+        ax.plot([0, 1], [0, 1], ls="--", color="gray", lw=1)
+        ax.plot([b["conf"] for b in c], [b["freq"] for b in c], marker="o", color="black")
+        for b in c:
+            ax.annotate(str(b["n"]), (b["conf"], b["freq"]), textcoords="offset points", xytext=(4, 4), fontsize=7)
+        ax.set_xlim(0, 1)
+        ax.set_ylim(0, 1)
+        ax.set_xlabel("Confiança média")
+        ax.set_ylabel("Frequência de acerto")
+        ax.set_title(titulo, fontsize=9)
+    fig.tight_layout()
+    fig.savefig(caminho)
+    plt.close(fig)
+
+
+# ------------------------------------------------------------------------------ participantes
 def participantes(pasta: Path, out: Saida) -> dict:
-    col, sor = _ler(pasta, "coleta_etapa1a.csv"), _ler(pasta, "sorteio_etapa1a.csv")
-    ses, esp = _ler(pasta, "sessoes_etapa2.csv"), _ler(pasta, "especialistas.csv")
+    col, sor, esp, ordem = (_ler(pasta, n) for n in ("coleta_etapa1a.csv", "sorteio_etapa1a.csv",
+                                                       "especialistas.csv", "ordem_etapa2.csv"))
     if col is None or sor is None:
         return {}
-    ref = sor.merge(col, left_on=["codigo_crianca", "especialista_referencia"],
-                    right_on=["codigo_crianca", "especialista"])
+    ref = sor.merge(col, left_on=["codigo_crianca", "especialista_referencia"], right_on=["codigo_crianca", "especialista"])
     grupos = {"etapa1": ref}
-    if ses is not None:
-        grupos["etapa2"] = ref[ref.codigo_crianca.isin(set(ses.participante))] if "participante" in ses else ref.iloc[:0]
-        # na Etapa 2 o código do participante (P1..) é ligado à criança por 'ordem_etapa2.csv' quando houver
-        ordem = _ler(pasta, "ordem_etapa2.csv")
-        if ordem is not None and "codigo_crianca" in ordem:
-            grupos["etapa2"] = ref[ref.codigo_crianca.isin(set(ordem.codigo_crianca))]
-    res, linhas = {}, []
+    if ordem is not None:
+        grupos["etapa2"] = ref[ref.codigo_crianca.isin(set(ordem.codigo_crianca))]
+    res = {}
     for g, df in grupos.items():
-        res[g] = {"n": int(len(df)), "idade": (float(df.idade_meses.mean()), float(df.idade_meses.std(ddof=1)))
-                  if len(df) > 1 else (float("nan"), float("nan")),
+        res[g] = {"n": int(len(df)),
+                  "idade": (float(df.idade_meses.mean()), float(df.idade_meses.std(ddof=1)) if len(df) > 1 else float("nan")),
                   "masculino": int((df.sexo_f == 0).sum()),
                   "niveis": {int(k): int(v) for k, v in df.nivel_atribuido.value_counts().sort_index().items()},
                   "hiper_auditiva": int((df.reat_auditiva == 2).sum())}
+
     def cel(g, campo):
         if g not in res:
             return "---"
@@ -156,72 +221,104 @@ def participantes(pasta: Path, out: Saida) -> dict:
         a = esp.anos_experiencia.astype(float)
         linhas.append([r"Especialistas (n; anos de experiência, média $\pm$ DP)",
                        f"{len(esp)}; {fmt(a.mean(), 1)} $\\pm$ {fmt(a.std(ddof=1), 1)}", "---"])
-        res["especialistas"] = {"n": int(len(esp)), "anos": (float(a.mean()), float(a.std(ddof=1)))}
+        n1d = int(esp.etapa1d.fillna(0).astype(int).sum()) if "etapa1d" in esp else 0
+        linhas.append(["Especialistas na Etapa 1d (n)", str(n1d), "---"])
+        res["especialistas"] = {"n": int(len(esp)), "anos": (float(a.mean()), float(a.std(ddof=1))), "etapa1d": n1d}
     out.tabela("tab_participantes", linhas)
     return res
 
 
 # ------------------------------------------------------------------------------ Etapa 1b
 def etapa1b(pasta: Path, out: Saida) -> dict:
-    av, pred, sor, col = (_ler(pasta, n) for n in ("avaliacao_etapa1b.csv", "predicoes_protea.csv",
-                                                     "sorteio_etapa1a.csv", "coleta_etapa1a.csv"))
+    av, chave, pred = (_ler(pasta, n) for n in ("avaliacao_etapa1b.csv", "chave_explicacoes_etapa1b.csv",
+                                                  "predicoes_protea.csv"))
     if av is None or pred is None:
         return {"executada": False}
-    res = {}
-    n = len(pred)
-    n_exp = int((pred.decisao_cefc == "EXPLICAR").sum())
+    res, linhas = {}, []
+    n, n_exp = len(pred), int((pred.decisao_cefc == "EXPLICAR").sum())
     res["explicar"] = (n_exp, n_exp / n if n else float("nan"))
-    linhas = [[r"Crianças com decisão \textsc{Explicar} (n, \%)", f"{n_exp} ({fmt(res['explicar'][1], 1, True)}\\%)"]]
-    out.valor("etapa1b_n_explicar", n_exp, texto=str(n_exp))
-    if sor is not None and col is not None:
-        niv = col.set_index(["codigo_crianca", "especialista"])["nivel_atribuido"]
-        d = sor.merge(pred, on="codigo_crianca")
-        d["yb"] = st.binario([int(niv[(c, e)]) for c, e in zip(d.codigo_crianca, d.especialista_referencia)])
-        for dec, rot in (("EXPLICAR", r"\textsc{Explicar}"), ("ABSTER", r"\textsc{Abster}")):
-            m = d.decisao_cefc == dec
-            acc = st.acuracia(d.pred_binaria[m], d.yb[m]) if m.any() else float("nan")
-            res[f"acuracia_bin_{dec.lower()}"] = acc
-            out.valor(f"etapa1b_acuracia_bin_{dec.lower()}", acc, 1, True)
-            linhas.append([f"Acurácia binária com decisão {rot} (\\%)", fmt(acc, 1, True)])
+    out.valor("etapa1b_n_explicar", n_exp, texto=f"{n_exp} ({fmt(res['explicar'][1], 1, True)}\\%)")
+    linhas.append([r"Crianças com decisão \textsc{Explicar} (n, \%)", f"{n_exp} ({fmt(res['explicar'][1], 1, True)}\\%)"])
     a = av.merge(pred[["codigo_crianca", "decisao_cefc"]], on="codigo_crianca")
-    reais = a[(a.decisao_cefc == "EXPLICAR") & (a.explicacao_controle == 0)]
-    for campo, rot in (("justificam", "Plausibilidade das explicações (mediana [IIQ])"),
-                       ("compreensivel", "Compreensibilidade das explicações (mediana [IIQ])")):
-        miq = st.mediana_iiq(reais[campo])
-        res[campo] = miq
-        out.valor(f"etapa1b_{campo}", miq[0], 1, texto=fmt_miq(*miq))
-        linhas.append([rot, fmt_miq(*miq)])
-        if campo == "justificam":
-            p45 = float(np.mean(reais[campo] >= 4)) if len(reais) else float("nan")
-            res["plausibilidade_4_5"] = p45
-            out.valor("etapa1b_plausibilidade_4_5", p45, 1, True)
-            linhas.append([r"Explicações com nota 4 ou 5 em plausibilidade (\%)", fmt(p45, 1, True)])
-    ab = a[a.decisao_cefc == "ABSTER"]
-    fr = float(np.mean(ab.caso_fronteira.astype(str).str.lower().str.startswith("s"))) if len(ab) else float("nan")
-    res["fronteira"] = fr
-    out.valor("etapa1b_fronteira", fr, 1, True)
-    linhas.append([r"Abstenções julgadas casos de fronteira (\%)", fmt(fr, 1, True)])
-    # κ ponderado entre especialistas (pares de especialistas que avaliaram a mesma criança)
-    piv = reais.pivot_table(index="codigo_crianca", columns="especialista", values="justificam", aggfunc="first")
+    exp = a[a.decisao_cefc == "EXPLICAR"]
+    if chave is not None:
+        exp = exp.merge(chave[["codigo_crianca", "explicacao", "origem"]], on=["codigo_crianca", "explicacao"])
+    else:
+        exp = exp.assign(origem=np.nan)
+    # nota de cada explicação = média dos especialistas; diferença pareada por criança
+    media = exp.groupby(["codigo_crianca", "origem"])[["justificam", "compreensivel"]].mean().reset_index()
+    piv = media.pivot(index="codigo_crianca", columns="origem", values="justificam")
+    lib = piv["liberada"] if "liberada" in piv else pd.Series(dtype=float)
+    ctl = piv["controle"] if "controle" in piv else pd.Series(dtype=float)
+    par = pd.concat([lib, ctl], axis=1, keys=["l", "c"]).dropna()
+    w = st.wilcoxon_pareado(par.l, par.c, alternativa="greater") if len(par) else {
+        "mediana_diferenca": float("nan"), "iiq_diferenca": [float("nan")] * 2, "p": float("nan")}
+    h2 = "aceita" if (w["mediana_diferenca"] > 0 and w["p"] < 0.05) else "não aceita"
+    res.update({"plaus_liberada": st.mediana_iiq(lib), "plaus_controle": st.mediana_iiq(ctl), "wilcoxon_h2": w, "h2": h2})
+    ind = exp.groupby(["codigo_crianca", "origem", "especialista"])["justificam"].first().reset_index()
+    p45 = {o: float(np.mean(ind[ind.origem == o].justificam >= 4)) if (ind.origem == o).any() else float("nan")
+           for o in ("liberada", "controle")}
+    comp = st.mediana_iiq(media[media.origem == "liberada"].compreensivel)
+    abst = a[a.decisao_cefc == "ABSTER"]
+    fr = float(np.mean(abst.caso_fronteira.astype(str).str.lower().str.startswith("s"))) if len(abst) else float("nan")
+    lib_ind = ind[ind.origem == "liberada"].pivot_table(index="codigo_crianca", columns="especialista",
+                                                         values="justificam", aggfunc="first")
     kap = float("nan")
-    if piv.shape[1] >= 2:
-        c1, c2 = piv.columns[:2]
-        par = piv[[c1, c2]].dropna()
-        if len(par) >= 2:
-            kap = st.kappa_ponderado(par[c1].astype(int), par[c2].astype(int), k=5)
-    res["kappa_plausibilidade"] = kap
+    if lib_ind.shape[1] >= 2:
+        c1, c2 = lib_ind.columns[:2]
+        pp = lib_ind[[c1, c2]].dropna()
+        if len(pp) >= 2:
+            kap = st.kappa_ponderado(pp[c1].astype(int), pp[c2].astype(int), k=5)
+    res.update({"p45": p45, "compreensibilidade": comp, "fronteira": fr, "kappa_plausibilidade": kap})
+    for k, v in (("plaus_liberada", res["plaus_liberada"]), ("plaus_controle", res["plaus_controle"]),
+                 ("compreensibilidade", comp)):
+        out.valor(f"etapa1b_{k}", v[0], 1, texto=fmt_miq(*v))
+    out.valor("etapa1b_diferenca", w["mediana_diferenca"], 1, texto=fmt_miq(w["mediana_diferenca"], *w["iiq_diferenca"]))
+    out.valor("etapa1b_wilcoxon_p", w["p"], 3)
+    out.valor("etapa1b_h2", None, texto=h2)
+    out.valor("etapa1b_p45_liberada", p45["liberada"], 1, True)
+    out.valor("etapa1b_p45_controle", p45["controle"], 1, True)
+    out.valor("etapa1b_fronteira", fr, 1, True)
     out.valor("etapa1b_kappa_plausibilidade", kap, 2)
-    linhas.append([r"\textit{Kappa} ponderado entre especialistas na plausibilidade", fmt(kap, 2)])
-    # explicações-controle às cegas (decisão 6): reais × controles
-    ctl = a[a.explicacao_controle == 1]
-    if len(ctl) and len(reais):
-        from scipy import stats as sps
-        u = sps.mannwhitneyu(reais.justificam, ctl.justificam, alternative="greater")
-        res["controle"] = {"mediana_reais": st.mediana_iiq(reais.justificam), "mediana_controles": st.mediana_iiq(ctl.justificam),
-                           "U": float(u.statistic), "p": float(u.pvalue)}
-        out.valor("etapa1b_controle_mediana", res["controle"]["mediana_controles"][0], 1,
-                  texto=fmt_miq(*res["controle"]["mediana_controles"]))
-        out.valor("etapa1b_controle_p", float(u.pvalue), 3)
+    linhas += [["Plausibilidade das explicações liberadas (mediana [IIQ])", fmt_miq(*res["plaus_liberada"])],
+               ["Plausibilidade das explicações-controle (mediana [IIQ])", fmt_miq(*res["plaus_controle"])],
+               ["Diferença pareada, liberada menos controle (mediana [IIQ])",
+                fmt_miq(w["mediana_diferenca"], *w["iiq_diferenca"])],
+               [r"Teste dos postos sinalizados de Wilcoxon, unilateral ($p$; H2)", fmt_p(w["p"])],
+               [r"Explicações liberadas com nota 4 ou 5 em plausibilidade (\%)", fmt(p45["liberada"], 1, True)],
+               [r"Explicações-controle com nota 4 ou 5 em plausibilidade (\%)", fmt(p45["controle"], 1, True)],
+               ["Compreensibilidade das explicações liberadas (mediana [IIQ])", fmt_miq(*comp)],
+               [r"Abstenções julgadas casos de fronteira (\%)", fmt(fr, 1, True)],
+               [r"\textit{Kappa} ponderado entre especialistas na plausibilidade", fmt(kap, 2)],
+               [r"\midrule"]]
+    # análise secundária: erro do nível por decisão do CEFC
+    d = _niveis(pasta)
+    if d is not None:
+        sec = {}
+        for k, rot, f, casas, pct in (("acuracia", "Acurácia do nível", st.acuracia, 1, True),
+                                      ("mae", "Erro absoluto médio", st.mae, 2, False),
+                                      ("acerto1", "Acerto em até um nível", st.acerto_1, 1, True),
+                                      ("acuracia_bin", "Acurácia binária", st.acuracia_binaria, 1, True)):
+            vals = {}
+            for dec in ("EXPLICAR", "ABSTER"):
+                m = d.decisao_cefc == dec
+                vals[dec] = f(d.y_ref[m].to_numpy(int), d.nivel_previsto[m].to_numpy(int)) if m.any() else float("nan")
+                out.valor(f"etapa1b_{k}_{dec.lower()}", vals[dec], casas, pct)
+            sec[k] = vals
+            unid = r"(\%)" if pct else "(níveis)"
+            linhas.append([f"{rot} com decisão \\textsc{{Explicar}} / \\textsc{{Abster}} {unid}",
+                           f"{fmt(vals['EXPLICAR'], casas, pct)} / {fmt(vals['ABSTER'], casas, pct)}"])
+        ind_e = (d.decisao_cefc == "EXPLICAR").to_numpy()
+        if ind_e.any() and (~ind_e).any():
+            def dif(yr, yp, e):
+                e = e.astype(bool)
+                if e.all() or (~e).all():
+                    return float("nan")
+                return st.mae(yr[~e], yp[~e]) - st.mae(yr[e], yp[e])
+            dd = st.bootstrap_ic(dif, d.y_ref.to_numpy(int), d.nivel_previsto.to_numpy(int), ind_e.astype(int))
+            sec["diferenca_mae_abster_menos_explicar"] = dd
+            out.valor("etapa1b_diferenca_mae", dd[0], 2, texto=fmt_ic(*dd))
+        res["erro_por_decisao"] = sec
     out.tabela("tab_etapa1b", linhas)
     return res
 
@@ -231,7 +328,6 @@ def etapa1c(pasta: Path, out: Saida) -> dict:
     iv = _ler(pasta, "ivc_etapa1c.csv")
     if iv is None:
         return {"executada": False}
-    res = {}
     por_rodada = {}
     for rod, df in iv.groupby("rodada"):
         hist = {}
@@ -240,8 +336,8 @@ def etapa1c(pasta: Path, out: Saida) -> dict:
             ivcs = {i: st.ivc_item(dh[i]) for i in ITENS_IVC}
             kap = {i: st.kappa_modificado(v, N) for i, v in ivcs.items()}
             media = float(np.mean(list(ivcs.values())))
-            atende = all(v >= 0.78 for v in ivcs.values()) and media >= 0.90
-            hist[h] = {"n_especialistas": int(N), "ivc": ivcs, "kappa_mod": kap, "ivc_media": media, "h3": atende}
+            hist[h] = {"n_especialistas": int(N), "ivc": ivcs, "kappa_mod": kap, "ivc_media": media,
+                       "h3": all(v >= 0.78 for v in ivcs.values()) and media >= 0.90}
         resumo = {}
         for i in ITENS_IVC:
             hmin = min(hist, key=lambda h: hist[h]["ivc"][i])
@@ -249,7 +345,6 @@ def etapa1c(pasta: Path, out: Saida) -> dict:
         por_rodada[int(rod)] = {"historias": hist, "min_por_item": resumo,
                                 "ivc_media_min": min(h["ivc_media"] for h in hist.values()),
                                 "prop_h3": float(np.mean([h["h3"] for h in hist.values()]))}
-    res["rodadas"] = por_rodada
     linhas = []
     for j, i in enumerate(ITENS_IVC, 1):
         lin = [str(j)]
@@ -265,7 +360,34 @@ def etapa1c(pasta: Path, out: Saida) -> dict:
         if r:
             out.valor(f"etapa1c_r{rod}_ivc_media_min", r["ivc_media_min"], 2)
             out.valor(f"etapa1c_r{rod}_prop_h3", r["prop_h3"], 1, True)
-    out.tabela("tab_etapa1c", linhas + [["\\midrule"]] + [lin_m, lin_h])
+    out.tabela("tab_etapa1c", linhas + [[r"\midrule"], lin_m, lin_h])
+    return {"rodadas": por_rodada}
+
+
+# ------------------------------------------------------------------------------ Etapa 1d
+def etapa1d(pasta: Path, out: Saida, marsoch: Path | None) -> dict:
+    tc = _ler(pasta, "teste_cego_base.csv")
+    if tc is None or marsoch is None or not Path(marsoch).exists():
+        return {"executada": False}
+    base = pd.read_csv(marsoch, usecols=["id", "nivel_matriz"]).rename(columns={"id": "id_registro"})
+    t = tc.merge(base, on="id_registro")
+    t["plaus"] = t.plausivel.astype(str).str.lower().str.startswith("s")
+    res, linhas = {"n_registros": int(t.id_registro.nunique())}, []
+    grupos = [(e, t[t.especialista == e]) for e in sorted(t.especialista.unique())] + [("Todos", t)]
+    for nome, g in grupos:
+        k = st.bootstrap_ic(st.kappa_ponderado, g.nivel_matriz.to_numpy(int), g.nivel_atribuido.to_numpy(int))
+        a1 = st.acerto_1(g.nivel_matriz, g.nivel_atribuido)
+        pl = float(g.plaus.mean())
+        res[nome] = {"kappa": k, "acerto1": a1, "plausiveis": pl, "n": int(len(g))}
+        chave = "todos" if nome == "Todos" else nome
+        out.valor(f"etapa1d_kappa_{chave}", k[0], 2, texto=fmt_ic(*k))
+        out.valor(f"etapa1d_acerto1_{chave}", a1, 1, True)
+        out.valor(f"etapa1d_plausiveis_{chave}", pl, 1, True)
+        if nome == "Todos":
+            linhas.append([r"\midrule"])
+        linhas.append([nome, fmt_ic(*k), fmt(a1, 1, True), fmt(pl, 1, True)])
+    out.valor("etapa1d_n_registros", res["n_registros"], texto=str(res["n_registros"]))
+    out.tabela("tab_etapa1d", linhas)
     return res
 
 
@@ -275,68 +397,96 @@ def ppc(linha) -> float:
     return 100 * sum(str(linha[p]).strip().upper() == "I" for p in PASSOS) / len(PASSOS)
 
 
+def grau_ajuda(linha) -> float:
+    """GA_s = (1/6) Σ a_{k,s}: 0 independente; 1 verbal; 2 gestual; 3 modelação; 4 física ou não executado."""
+    return float(np.mean([AJUDA.get(str(linha[p]).strip().upper(), 4) for p in PASSOS]))
+
+
 def etapa2(pasta: Path, out: Saida) -> dict:
     ses = _ler(pasta, "sessoes_etapa2.csv")
     if ses is None:
         return {"executada": False}
     ses["ppc"] = ses.apply(ppc, axis=1)
+    ses["ga"] = ses.apply(grau_ajuda, axis=1)
     prin = ses[ses.observador.str.lower() == "principal"].sort_values(["participante", "sessao"])
+    ordem = _ler(pasta, "ordem_etapa2.csv")
     fid = _ler(pasta, "fidelidade_etapa2.csv")
-    res, linhas, linhas2 = {}, [], []
+    niveis = {}
+    d1 = _niveis(pasta)
+    if ordem is not None and d1 is not None:
+        mapa = dict(zip(d1.codigo_crianca, d1.y_ref))
+        niveis = {p: mapa.get(c) for p, c in zip(ordem.participante, ordem.codigo_crianca)}
+    res, linhas, linhas2, alertas = {}, [], [], []
     for part, d in prin.groupby("participante"):
         A, B = d[d.fase == "A"].ppc.to_numpy(), d[d.fase == "B"].ppc.to_numpy()
         M, G = d[d.fase == "M"].ppc.to_numpy(), d[d.fase == "G"].ppc.to_numpy()
+        if A.size < MIN_SESSOES_A or B.size < MIN_SESSOES_B:
+            alertas.append(f"{part}: {A.size} sessões A e {B.size} B (WWC exige ≥ {MIN_SESSOES_A}/{MIN_SESSOES_B})")
         tu = st.tau_u(A, B)
-        r = {"n_A": int(A.size), "n_B": int(B.size), "ppc": {f: float(np.mean(x)) if x.size else float("nan")
-                                                              for f, x in (("A", A), ("B", B), ("M", M), ("G", G))},
+        r = {"nivel": niveis.get(part), "n_A": int(A.size), "n_B": int(B.size),
+             "ppc": {f: float(np.mean(x)) if x.size else float("nan") for f, x in (("A", A), ("B", B), ("M", M), ("G", G))},
              "nap": st.nap(A, B), "tau_u": tu, "pnd": st.pnd(A, B)}
-        # concordância interobservadores (passo a passo) e kappa
         seg = ses[(ses.participante == part) & (ses.observador.str.lower() == "segundo")]
         par = d.merge(seg, on="sessao", suffixes=("", "_2"))
         if len(par):
             a1 = [str(x).upper() for p in PASSOS for x in par[p]]
             a2 = [str(x).upper() for p in PASSOS for x in par[p + "_2"]]
-            r["ioa"] = float(np.mean([x == y for x, y in zip(a1, a2)]))
-            r["ioa_kappa"] = st.kappa_cohen(a1, a2)
-            r["ioa_prop_sessoes"] = float(len(par) / len(d))
+            r.update(ioa=float(np.mean([x == y for x, y in zip(a1, a2)])), ioa_kappa=st.kappa_cohen(a1, a2),
+                     ioa_prop_sessoes=float(len(par) / len(d)))
         else:
-            r["ioa"] = r["ioa_kappa"] = float("nan")
+            r.update(ioa=float("nan"), ioa_kappa=float("nan"), ioa_prop_sessoes=0.0)
         for f in ("A", "B"):
             df = d[d.fase == f]
-            r[f"latencia_{f}"] = float(df.latencia_s.mean()) if len(df) else float("nan")
-            r[f"sobrecarga_{f}"] = float(df.sobrecarga_n.mean()) if len(df) else float("nan")
-        if fid is not None:
-            fp = fid[fid.participante == part]
-            r["fidelidade"] = float(fp[CRITERIOS_FIDELIDADE].to_numpy(float).mean()) if len(fp) else float("nan")
-        else:
-            r["fidelidade"] = float("nan")
+            for campo, col in (("ga", "ga"), ("latencia", "latencia_s"), ("sobrecarga", "sobrecarga_n")):
+                r[f"{campo}_{f}"] = float(df[col].mean()) if len(df) else float("nan")
+        fp = fid[fid.participante == part] if fid is not None else None
+        r["fidelidade"] = float(fp[CRITERIOS_FIDELIDADE].to_numpy(float).mean()) if fp is not None and len(fp) else float("nan")
         res[part] = r
-        p_txt = fmt(tu["p"], 3) + ("*" if tu["corrigido"] else "")
-        linhas.append([part, f"{r['n_A']}/{r['n_B']}", fmt(r["ppc"]["A"], 1), fmt(r["ppc"]["B"], 1),
-                       fmt(r["ppc"]["M"], 1), fmt(r["ppc"]["G"], 1), fmt(r["nap"], 2),
+        p_txt = fmt_p(tu["p"]) + ("*" if tu["corrigido"] else "")
+        linhas.append([part, ROMANO.get(r["nivel"], "---"), f"{r['n_A']}/{r['n_B']}", fmt(r["ppc"]["A"], 1),
+                       fmt(r["ppc"]["B"], 1), fmt(r["ppc"]["M"], 1), fmt(r["ppc"]["G"], 1), fmt(r["nap"], 2),
                        f"{fmt(tu['tau_u'], 2)} ({p_txt})", fmt(r["pnd"], 1), fmt(r["ioa"], 1, True)])
-        linhas2.append([part, fmt(r["latencia_A"], 1), fmt(r["latencia_B"], 1), fmt(r["sobrecarga_A"], 1),
-                        fmt(r["sobrecarga_B"], 1), fmt(r["fidelidade"], 1, True)])
-        for k in ("nap", "pnd"):
-            out.valor(f"etapa2_{part}_{k}", r[k], 2 if k == "nap" else 1)
+        linhas2.append([part, fmt(r["ga_A"], 2), fmt(r["ga_B"], 2), fmt(r["latencia_A"], 1), fmt(r["latencia_B"], 1),
+                        fmt(r["sobrecarga_A"], 1), fmt(r["sobrecarga_B"], 1), fmt(r["fidelidade"], 1, True)])
+        out.valor(f"etapa2_{part}_nap", r["nap"], 2)
+        out.valor(f"etapa2_{part}_pnd", r["pnd"], 1)
         out.valor(f"etapa2_{part}_tau_u", tu["tau_u"], 2)
-    out.tabela("tab_etapa2", linhas)
-    out.tabela("tab_etapa2_secundarios", linhas2)
     dados = [{"participante": p, "sessao": s, "fase": f, "ppc": v}
              for p, s, f, v in zip(prin.participante, prin.sessao, prin.fase, prin.ppc)]
-    res["bc_smd"] = st.bc_smd(dados)
-    if res["bc_smd"].get("bc_smd") == res["bc_smd"].get("bc_smd"):
-        out.valor("etapa2_bc_smd", res["bc_smd"]["bc_smd"], 2)
-    _exportar_scdhlm(prin, out.destino / "etapa2_scdhlm.csv")
+    dces = st.bc_smd(dados)
+    res["d_ces"] = dces
+    if dces.get("bc_smd") == dces.get("bc_smd"):
+        out.valor("etapa2_d_ces", dces["bc_smd"], 2)
+    linhas.append([r"\midrule"])
+    linhas.append([r"\multicolumn{11}{l}{D-CES entre participantes: " + fmt(dces.get("bc_smd"), 2)
+                   + r" (IC 95\%: --- a ---; estimativa final por \texttt{scdhlm})}"])
+    res["alertas_wwc"] = alertas
+    out.tabela("tab_etapa2", linhas)
+    out.tabela("tab_etapa2_secundarios", linhas2)
+    _exportar_scdhlm(prin, out.destino)
     _figura_linhas_base(prin, out.caminho_figura("linhas_base.pdf"))
     return res
 
 
-def _exportar_scdhlm(prin: pd.DataFrame, caminho: Path) -> None:
-    caminho.parent.mkdir(parents=True, exist_ok=True)
+SCRIPT_R = """# D-CES (Pustejovsky, Hedges e Shadish, 2014) para o delineamento de múltiplas linhas de base.
+# Requer o pacote scdhlm: install.packages("scdhlm")
+library(scdhlm)
+d <- read.csv("etapa2_scdhlm.csv")
+d$trt <- as.integer(d$phase == "B")
+d$session_c <- d$session - max(d$session[d$phase == "A"])
+res <- g_mlm(lme(outcome ~ trt, random = ~ 1 | case, data = d, method = "REML"), p_const = c(0, 1),
+             r_const = c(1, 0, 1), infotime = 1)
+print(summary(res))
+CI_g(res)
+"""
+
+
+def _exportar_scdhlm(prin: pd.DataFrame, destino: Path) -> None:
+    destino.mkdir(parents=True, exist_ok=True)
     d = prin[prin.fase.isin(["A", "B"])][["participante", "sessao", "fase", "ppc"]].rename(
         columns={"participante": "case", "sessao": "session", "fase": "phase", "ppc": "outcome"})
-    d.to_csv(caminho, index=False)
+    d.to_csv(destino / "etapa2_scdhlm.csv", index=False)
+    (destino / "etapa2_dces.R").write_text("library(nlme)\n" + SCRIPT_R, encoding="utf-8")
 
 
 def _figura_linhas_base(prin: pd.DataFrame, caminho: Path) -> None:
@@ -347,9 +497,10 @@ def _figura_linhas_base(prin: pd.DataFrame, caminho: Path) -> None:
     fig, axs = plt.subplots(len(parts), 1, figsize=(7, 2.1 * len(parts)), sharex=True, squeeze=False)
     for ax, p in zip(axs[:, 0], parts):
         d = prin[prin.participante == p].sort_values("sessao")
-        for fase, mk in (("A", "o"), ("B", "o"), ("M", "s")):
+        for fase in ("A", "B", "M"):
             df = d[d.fase == fase]
-            ax.plot(df.sessao, df.ppc, marker=mk, color="black", lw=1, mfc="white" if fase == "M" else "black")
+            ax.plot(df.sessao, df.ppc, marker="o" if fase != "M" else "s", color="black", lw=1,
+                    mfc="white" if fase == "M" else "black")
         g = d[d.fase == "G"]
         ax.plot(g.sessao, g.ppc, marker="^", ls="none", color="black", mfc="white")
         for f_ant, f_pos in (("A", "B"), ("B", "M")):
@@ -386,11 +537,10 @@ def validade_social(pasta: Path, out: Saida) -> dict:
 
 def analisar(pasta_dados: str | Path, pasta_saida: str | Path, marsoch: str | Path | None = None) -> Path:
     pasta = Path(pasta_dados)
-    ficticio = (pasta / MARCA_FICTICIO).exists()
-    out = Saida(pasta_saida, ficticio)
-    res = {"participantes": participantes(pasta, out), "etapa1a": etapa1a(pasta, out, Path(marsoch) if marsoch else None),
-           "etapa1b": etapa1b(pasta, out), "etapa1c": etapa1c(pasta, out), "etapa2": etapa2(pasta, out),
-           "validade_social": validade_social(pasta, out)}
+    out = Saida(pasta_saida, (pasta / MARCA_FICTICIO).exists())
+    res = {"participantes": participantes(pasta, out), "etapa1a": etapa1a(pasta, out), "etapa1b": etapa1b(pasta, out),
+           "etapa1c": etapa1c(pasta, out), "etapa1d": etapa1d(pasta, out, Path(marsoch) if marsoch else None),
+           "etapa2": etapa2(pasta, out), "validade_social": validade_social(pasta, out)}
     caminho = out.gravar({"resultados": res})
     (Path(pasta_saida) / "resultados_detalhados.json").write_text(
         json.dumps(res, ensure_ascii=False, indent=2, default=str), encoding="utf-8")

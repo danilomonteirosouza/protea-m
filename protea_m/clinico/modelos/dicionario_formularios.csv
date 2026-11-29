@@ -98,18 +98,31 @@ sorteio_etapa1a.csv,especialista_referencia,outro especialista (nível de refer�
 consenso_etapa1a.csv,codigo_crianca,pseudônimo
 consenso_etapa1a.csv,nivel_consenso,"nível de consenso (1 a 7), com terceiro especialista se preciso"
 tempos_etapa1a.csv,codigo_crianca,pseudônimo
-tempos_etapa1a.csv,especialista,código
-tempos_etapa1a.csv,tempo_manual_min,tempo para chegar ao nível e à História Social sem o sistema
-tempos_etapa1a.csv,tempo_protea_min,tempo com formulário + PROTEA-M + revisão
+tempos_etapa1a.csv,especialista_manual,especialista do fluxo manual
+tempos_etapa1a.csv,tempo_manual_min,da pontuação da gravação até a História Social manual pronta
+tempos_etapa1a.csv,especialista_assistido,especialista do fluxo assistido (formulário + PROTEA-M + revisão)
+tempos_etapa1a.csv,tempo_assistido_min,"da pontuação até a história gerada revisada, com o tempo do sistema"
+tempos_etapa1a.csv,correcoes_formato,nº de correções de formato na história gerada
+tempos_etapa1a.csv,correcoes_texto,nº de correções de texto
+tempos_etapa1a.csv,correcoes_imagem,nº de correções de imagem
+tempos_etapa1a.csv,correcoes_passos,nº de correções dos passos de segurança
+tempos_etapa1a.csv,correcoes_restricoes,nº de correções das restrições sensoriais
 especialistas.csv,especialista,código
 especialistas.csv,formacao,Fonoaudiologia | Psicologia | TO | Pedagogia
 especialistas.csv,anos_experiencia,anos de experiência com TEA
+especialistas.csv,etapa1d,1 = participa da Etapa 1d
+especialistas.csv,validou_base,1 = participou da validação da MARSOCH
 teste_cego_base.csv,especialista,código
 teste_cego_base.csv,id_registro,id do registro sintético da MARSOCH
 teste_cego_base.csv,nivel_atribuido,nível atribuído às cegas (1 a 7)
+teste_cego_base.csv,plausivel,o registro poderia descrever uma criança real? sim | nao
+chave_explicacoes_etapa1b.csv,codigo_crianca,pseudônimo
+chave_explicacoes_etapa1b.csv,explicacao,A | B
+chave_explicacoes_etapa1b.csv,origem,liberada | controle
+chave_explicacoes_etapa1b.csv,variaveis,três variáveis (JSON)
 avaliacao_etapa1b.csv,codigo_crianca,pseudônimo
 avaliacao_etapa1b.csv,especialista,código
-avaliacao_etapa1b.csv,explicacao_controle,1 = explicação-controle apresentada às cegas; 0 = real
+avaliacao_etapa1b.csv,explicacao,A | B (vazio quando a decisão é ABSTER)
 avaliacao_etapa1b.csv,justificam,as variáveis justificam a predição (1 a 5)
 avaliacao_etapa1b.csv,compreensivel,a explicação é compreensível (1 a 5)
 avaliacao_etapa1b.csv,confianca,aumentaria a confiança na predição (1 a 5)
@@ -136,12 +149,12 @@ sessoes_etapa2.csv,data,AAAA-MM-DD
 sessoes_etapa2.csv,fase,A | B | M (manutenção) | G (generalização)
 sessoes_etapa2.csv,kappa_historia,chave κ (fase B)
 sessoes_etapa2.csv,observador,principal | segundo (concordância interobservadores)
-sessoes_etapa2.csv,passo_1,I = correto e independente; A = correto com ajuda; N = não executado
-sessoes_etapa2.csv,passo_2,I = correto e independente; A = correto com ajuda; N = não executado
-sessoes_etapa2.csv,passo_3,I = correto e independente; A = correto com ajuda; N = não executado
-sessoes_etapa2.csv,passo_4,I = correto e independente; A = correto com ajuda; N = não executado
-sessoes_etapa2.csv,passo_5,I = correto e independente; A = correto com ajuda; N = não executado
-sessoes_etapa2.csv,passo_6,I = correto e independente; A = correto com ajuda; N = não executado
+sessoes_etapa2.csv,passo_1,"I = correto e independente; com ajuda: V = dica verbal, G = dica gestual, M = modelação, F = ajuda física; N = não executado"
+sessoes_etapa2.csv,passo_2,"I = correto e independente; com ajuda: V = dica verbal, G = dica gestual, M = modelação, F = ajuda física; N = não executado"
+sessoes_etapa2.csv,passo_3,"I = correto e independente; com ajuda: V = dica verbal, G = dica gestual, M = modelação, F = ajuda física; N = não executado"
+sessoes_etapa2.csv,passo_4,"I = correto e independente; com ajuda: V = dica verbal, G = dica gestual, M = modelação, F = ajuda física; N = não executado"
+sessoes_etapa2.csv,passo_5,"I = correto e independente; com ajuda: V = dica verbal, G = dica gestual, M = modelação, F = ajuda física; N = não executado"
+sessoes_etapa2.csv,passo_6,"I = correto e independente; com ajuda: V = dica verbal, G = dica gestual, M = modelação, F = ajuda física; N = não executado"
 sessoes_etapa2.csv,latencia_s,segundos do alerta até o início do passo 2
 sessoes_etapa2.csv,sobrecarga_n,nº de sinais de sobrecarga sensorial
 sessoes_etapa2.csv,sobrecarga_tipos,ex.: tapar os ouvidos; choro
@@ -161,6 +174,7 @@ fidelidade_etapa2.csv,criterio_7,1 = sim; 0 = não (Tabela tab:checklist_fidelid
 fidelidade_etapa2.csv,criterio_8,1 = sim; 0 = não (Tabela tab:checklist_fidelidade)
 fidelidade_etapa2.csv,criterio_9,1 = sim; 0 = não (Tabela tab:checklist_fidelidade)
 ordem_etapa2.csv,participante,P1..P4
+ordem_etapa2.csv,codigo_crianca,pseudônimo da Etapa 1
 ordem_etapa2.csv,ordem,ordem sorteada de introdução da intervenção
 validade_social.csv,respondente,código
 validade_social.csv,grupo,responsavel | especialista

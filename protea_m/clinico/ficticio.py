@@ -36,8 +36,10 @@ def gerar(destino: str | Path, marsoch: str | Path, n_criancas: int = 24, n_esp:
             lin.update({v: int(r[v]) for v in VARIAVEIS_ENTRADA})
             lin["nivel_atribuido"] = int(np.clip(r.nivel_matriz + rng.choice([-1, 0, 0, 0, 1]), 1, 7))
             col.append(lin)
-            tem.append({"codigo_crianca": c, "especialista": e, "tempo_manual_min": float(rng.normal(55, 10)),
-                        "tempo_protea_min": float(rng.normal(25, 6))})
+        tem.append({"codigo_crianca": c, "especialista_manual": e2, "tempo_manual_min": float(rng.normal(55, 10)),
+                    "especialista_assistido": e1, "tempo_assistido_min": float(rng.normal(25, 6)),
+                    **{f"correcoes_{k}": int(rng.poisson(0.4)) for k in ("formato", "texto", "imagem", "passos",
+                                                                          "restricoes")}})
         y = int(np.clip(r.nivel_matriz + rng.choice([-1, 0, 0, 1]), 1, 7))
         p = rng.dirichlet(np.ones(7) * 0.3)
         p = 0.4 * p + 0.6 * np.eye(7)[y - 1]
@@ -54,17 +56,22 @@ def gerar(destino: str | Path, marsoch: str | Path, n_criancas: int = 24, n_esp:
     pd.DataFrame(pred).to_csv(d / "predicoes_protea.csv", index=False)
     pd.DataFrame({"codigo_crianca": cods, "nivel_consenso": [int(x) for x in amostra.nivel_matriz]}).to_csv(
         d / "consenso_etapa1a.csv", index=False)
-    pd.DataFrame({"especialista": esp, "formacao": "Fonoaudiologia",
-                  "anos_experiencia": rng.integers(2, 15, n_esp)}).to_csv(d / "especialistas.csv", index=False)
-    tc = base.sample(30, random_state=semente + 1)
-    pd.DataFrame([{"especialista": e, "id_registro": i, "nivel_atribuido": int(np.clip(n + rng.choice([-1, 0, 1]), 1, 7))}
+    pd.DataFrame({"especialista": esp, "formacao": "Fonoaudiologia", "anos_experiencia": rng.integers(2, 15, n_esp),
+                  "etapa1d": [1, 1] + [0] * (n_esp - 2), "validou_base": 0}).to_csv(d / "especialistas.csv", index=False)
+    tc = base.groupby("nivel_matriz", group_keys=False).sample(4, random_state=semente + 1)
+    pd.DataFrame([{"especialista": e, "id_registro": i, "nivel_atribuido": int(np.clip(n + rng.choice([-1, 0, 1]), 1, 7)),
+                   "plausivel": "sim" if rng.random() < 0.85 else "nao"}
                   for e in esp[:2] for i, n in zip(tc.id, tc.nivel_matriz)]).to_csv(d / "teste_cego_base.csv", index=False)
+    from .preparo import sortear_explicacoes
+    chave = pd.read_csv(sortear_explicacoes(d / "predicoes_protea.csv", d / "chave_explicacoes_etapa1b.csv", semente),
+                        dtype=str)
+    origem = {(c, x): o for c, x, o in zip(chave.codigo_crianca, chave.explicacao, chave.origem)}
     av = []
     for c, pr in zip(cods, pred):
         for e in esp[:2]:
-            for ctl in (0, 1) if pr["decisao_cefc"] == "EXPLICAR" else (0,):
-                base_nota = 4 if ctl == 0 else 2.5
-                av.append({"codigo_crianca": c, "especialista": e, "explicacao_controle": ctl,
+            for x in ("A", "B") if pr["decisao_cefc"] == "EXPLICAR" else ("",):
+                base_nota = 4 if origem.get((c, x)) == "liberada" else 2.5
+                av.append({"codigo_crianca": c, "especialista": e, "explicacao": x,
                            **{k: int(np.clip(round(rng.normal(base_nota, 0.8)), 1, 5))
                               for k in ("justificam", "compreensivel", "confianca")},
                            "caso_fronteira": ("sim" if rng.random() < 0.6 else "nao") if pr["decisao_cefc"] == "ABSTER" else ""})
@@ -78,12 +85,12 @@ def gerar(destino: str | Path, marsoch: str | Path, n_criancas: int = 24, n_esp:
     pd.DataFrame(iv).to_csv(d / "ivc_etapa1c.csv", index=False)
     ses, fid = [], []
     for k, part in enumerate(["P1", "P2", "P3", "P4"]):
-        nA, nB = 5 + 3 * k, 6
+        nA, nB = 6 + 3 * k, 6
         s = 0
         for fase, n, prob in (("A", nA, 0.25), ("B", nB, 0.8), ("M", 2, 0.75), ("G", 1, 0.7)):
             for _ in range(n):
                 s += 1
-                passos = {p: ("I" if rng.random() < prob else rng.choice(["A", "N"])) for p in PASSOS}
+                passos = {p: ("I" if rng.random() < prob else rng.choice(["V", "G", "M", "F", "N"])) for p in PASSOS}
                 lin = {"participante": part, "sessao": s, "data": "2027-02-01", "fase": fase, "kappa_historia": "",
                        "observador": "principal", **passos, "latencia_s": float(rng.normal(30 if fase == "A" else 12, 4)),
                        "sobrecarga_n": int(rng.poisson(2 if fase == "A" else 0.7)), "sobrecarga_tipos": "",
@@ -91,11 +98,13 @@ def gerar(destino: str | Path, marsoch: str | Path, n_criancas: int = 24, n_esp:
                 ses.append(lin)
                 if rng.random() < 0.3:
                     seg = dict(lin, observador="segundo")
-                    seg.update({p: (v if rng.random() < 0.9 else "A") for p, v in passos.items()})
+                    seg.update({p: (v if rng.random() < 0.9 else "V") for p, v in passos.items()})
                     ses.append(seg)
                 fid.append({"participante": part, "sessao": s, **{c: int(rng.random() < 0.95) for c in CRITERIOS_FIDELIDADE}})
     pd.DataFrame(ses).to_csv(d / "sessoes_etapa2.csv", index=False)
     pd.DataFrame(fid).to_csv(d / "fidelidade_etapa2.csv", index=False)
+    pd.DataFrame({"participante": ["P1", "P2", "P3", "P4"], "codigo_crianca": cods[:4], "ordem": [1, 2, 3, 4]}).to_csv(
+        d / "ordem_etapa2.csv", index=False)
     vs = [{"respondente": f"R{k}", "grupo": g, **{a: int(rng.integers(3, 6)) for a in AFIRMACOES_VS}}
           for k, g in enumerate(["responsavel"] * 4 + ["especialista"] * n_esp)]
     pd.DataFrame(vs).to_csv(d / "validade_social.csv", index=False)
