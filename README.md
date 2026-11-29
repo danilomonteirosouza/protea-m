@@ -128,7 +128,6 @@ when the configuration hash matches, so the CEFC package and a GPU are **not** n
 git clone https://github.com/danilomonteirosouza/protea-m.git
 git clone https://github.com/danilomonteirosouza/marsoch.git
 cd protea-m
-git checkout tese-v2            # branch with the thesis version of the code
 
 # 2. virtual environment (Python 3.11)
 python3.11 -m venv .venv
@@ -159,7 +158,6 @@ pytest -q
 git clone https://github.com/danilomonteirosouza/protea-m.git
 git clone https://github.com/danilomonteirosouza/marsoch.git
 cd protea-m
-git checkout tese-v2
 
 # 2. virtual environment (Python 3.11 from python.org; "py" is the Python launcher)
 py -3.11 -m venv .venv
@@ -383,9 +381,9 @@ and an environment script (`codeocean/postInstall`).
 
 **Step by step**
 
-1. **Create the capsule.** *New Capsule → Clone from Git*, URL `https://github.com/danilomonteirosouza/protea-m.git`,
-   then select the `tese-v2` branch. Alternatively, upload the repository files to `/code`. The `run` file must
-   stay at the root of `/code`.
+1. **Create the capsule.** *New Capsule → Clone from Git*, URL `https://github.com/danilomonteirosouza/protea-m.git`
+   (branch `main`). Alternatively, upload the repository files to `/code`. The `run` file must stay at the root
+   of `/code`.
 2. **Add the dataset.**
    - Upload `marsoch_v2.csv` from <https://github.com/danilomonteirosouza/marsoch> (`v2/marsoch_v2.csv`) to `/data`.
    - `run` looks for `/data/marsoch_v2.csv`, `/data/marsoch/v2/marsoch_v2.csv` or `/data/v2/marsoch_v2.csv`.
