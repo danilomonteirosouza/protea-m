@@ -11,9 +11,9 @@ import json
 from dataclasses import dataclass
 
 from .cenario import Cenario
+from .contingencia import plano_quadros
 from .especificacao import Especificacao
 from .idioma import Idioma, carregar_idioma
-from .contingencia import plano_quadros
 from .validacao import LIMITE_PALAVRAS
 
 VERSAO_GAMMA = "1.1"

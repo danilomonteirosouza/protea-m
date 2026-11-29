@@ -44,14 +44,20 @@ Python 3.11. Em Windows com proxy/antivírus que intercepta HTTPS, use os certif
 
 ```bash
 uv venv -p 3.11 .venv
-# núcleo (preditivo + generativo sem modelos locais de imagem + clínico)
-uv pip install numpy==2.3.5 pandas==2.2.3 scikit-learn==1.8.0 scipy==1.17.0 matplotlib pyyaml pillow \
-               requests statsmodels joblib lime==0.2.0.1 shap==0.50.0 pytest
-# CEFC: o pacote dependable_xai (código do artigo) é importado de ../../modulo_preditivo/src
-# (arquivo .pth no venv ou PYTHONPATH)
+uv pip install -e ".[anthropic,dev]"     # núcleo + Claude + testes/lint (sem GPU)
+uv pip install -e ".[cefc]"              # LIME/SHAP do CEFC; o pacote dependable_xai (código do artigo,
+                                         # fora do PyPI) é importado de ../../modulo_preditivo/src (.pth ou PYTHONPATH)
 # imagem local gratuita (opcional; GPU NVIDIA): torch com CUDA + diffusers
 uv pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
-uv pip install diffusers transformers accelerate safetensors
+uv pip install -e ".[imagem]"
+```
+
+Testes e lint (o mesmo que o CI em `.github/workflows/ci.yml`; sem rede, sem chave e sem GPU — os
+testes que dependem do dependable_xai ou do torch são pulados quando eles não estão instalados):
+
+```bash
+ruff check protea_m tests
+pytest -q
 ```
 
 Modelos gratuitos e locais usados na tese:
@@ -75,7 +81,7 @@ Copie `.env.example` para `.env` e ajuste. As chaves nunca vão para κ, para o 
 
 | Variável | Valores |
 |---|---|
-| `PROTEA_LLM_PROVIDER` | `ollama` \| `openai` \| `openai_compatible` \| `offline` |
+| `PROTEA_LLM_PROVIDER` | `ollama` \| `openai` \| `anthropic` \| `openai_compatible` \| `offline` |
 | `PROTEA_LLM_MODEL`, `PROTEA_LLM_BASE_URL`, `PROTEA_LLM_API_KEY` | modelo, URL e chave do provedor de texto |
 | `PROTEA_IMG_PROVIDER` | `openai` \| `openai_compatible` \| `diffusers` \| `offline` |
 | `PROTEA_IMG_MODEL`, `PROTEA_IMG_BASE_URL`, `PROTEA_IMG_API_KEY` | modelo, URL e chave do provedor de imagem |
@@ -95,7 +101,9 @@ PROTEA_LLM_BASE_URL=http://localhost:1234/v1      # LM Studio
 PROTEA_LLM_MODEL=<modelo carregado>
 ```
 
-**Pago** — basta provedor, modelo, URL e chave:
+**Pago** — basta provedor, modelo, URL e chave (Claude: `PROTEA_LLM_PROVIDER=anthropic`,
+`PROTEA_LLM_MODEL=claude-sonnet-5-5`, `PROTEA_LLM_API_KEY=...`; semente e temperatura não são suportadas pela
+API e ficam registradas como limitação; `PROTEA_LLM_EFFORT` ajusta o esforço):
 
 ```bash
 PROTEA_LLM_PROVIDER=openai   PROTEA_LLM_MODEL=gpt-5        PROTEA_LLM_BASE_URL=https://api.openai.com/v1   PROTEA_LLM_API_KEY=sk-...
@@ -137,25 +145,63 @@ python -m protea_m clinico analisar --dados <pasta com os CSV> --saida <pasta>
 python -m protea_m clinico ficticio --saida /tmp/ficticio    # dados FICTÍCIOS para teste (nunca na tese)
 ```
 
-## Reprodução dos resultados da tese
+## Reprodução dos resultados da tese (um comando)
 
-1. Módulo preditivo: `python -m protea_m.preditivo executar --config configs/preditivo_full.yaml`
-   → `resultados_tese/preditivo/` (tabelas, figuras, `valores.json`, `manifesto.json`,
-   `predicoes_teste.csv`, `modelo_operacao/`).
-2. Módulo generativo (amostra estratificada por nível previsto × decisão do CEFC; semente fixa):
+Um único comando, com dois parâmetros (provedor e chave), executa o experimento inteiro:
 
-   ```bash
-   python -m protea_m experimento --predicoes resultados_tese/preditivo/predicoes_teste.csv \
-          --provedores-texto ollama:qwen2.5:14b-instruct ollama:qwen2.5:7b-instruct
-   ```
+```bash
+# OpenAI (texto gpt-4o; imagem gpt-image-1)
+python -m protea_m reproduzir --provedor openai --api-key "$OPENAI_API_KEY"
 
-   → `resultados_tese/generativo/`: `tabelas/tab_resultados_generativo.tex` (uma coluna por provedor),
-   `tabelas/tab_violacoes_validacao.tex`, `figuras/hs_{presimbolica,simbolica,conservadora}.png`,
-   `exemplos/` (JSON do roteiro, especificação s_i e κ_i), `historias/`, `valores.json` e `manifesto.json`
-   (versões, provedores, modelos, sementes, hash da base e das predições, comando e tempo).
-   O explicador do CEFC é lido de `cefc_explicador_adotado.json` (ou `--explicador`).
-3. Testes: `python -m pytest tests` (inclui o teste obrigatório: Φ(y, u, σ, A=1) reproduz as colunas
-   `hs_*` dos 3.500 registros da MARSOCH).
+# Claude / Anthropic (texto claude-sonnet-5-5; a Anthropic não gera imagens: usa diffusers local
+# com SDXL-Turbo quando há GPU CUDA, senão o renderizador offline — a escolha fica no manifesto)
+python -m protea_m reproduzir --provedor anthropic --api-key "$ANTHROPIC_API_KEY"
+
+# modelo aberto local (Ollama qwen2.5:14b-instruct + diffusers SDXL-Turbo; sem chave)
+python -m protea_m reproduzir --provedor ollama
+
+# qualquer servidor compatível com a API da OpenAI (LM Studio, vLLM, OpenRouter, Groq...)
+python -m protea_m reproduzir --provedor openai_compatible --api-key KEY --base-url URL --modelo MODELO
+
+# sem modelos (teste do fluxo): roteiros de contingência e páginas desenhadas com PIL
+python -m protea_m reproduzir --provedor offline
+```
+
+A chave também pode vir de `PROTEA_LLM_API_KEY` (ou `OPENAI_API_KEY`/`ANTHROPIC_API_KEY`). Ela nunca é
+gravada: o comando registrado nos manifestos aparece com `--api-key ***`. Opções: `--modelo`, `--base-url`,
+`--provedor-imagem`, `--modelo-imagem`, `--n-por-estrato` (3), `--semente-amostra` (20261128),
+`--config-preditivo` (`configs/preditivo_full.yaml`), `--refazer-preditivo`, `--saida`, `--mapa`,
+`--ignorar-trava`; as variáveis `PROTEA_*` continuam valendo (ex.: `PROTEA_SEED`, `PROTEA_MAX_TENTATIVAS`).
+
+Ordem de execução:
+
+1. **Preditivo** (`protea_m.preditivo.api`): se `resultados_tese/preditivo/` já está concluído com o mesmo
+   hash da configuração, é reutilizado; senão a rodada é executada ou retomada pelos checkpoints e exportada
+   (tabelas, figuras, `valores.json`, `manifesto.json`, `predicoes_teste.csv`, modelo de operação).
+   `--refazer-preditivo` move os resultados existentes para `preditivo_backup_<data>` e refaz tudo. Se outra
+   rodada parece estar em andamento (logs/checkpoints alterados há menos de 10 min), o comando para.
+2. **Generativo**: amostra estratificada por nível previsto × decisão do CEFC (explicador adotado), roteiros e
+   páginas com o provedor escolhido → `resultados_tese/generativo/` (`tabelas/`, `figuras/hs_*.png`,
+   `exemplos/`, `historias/`, `valores.json`, `manifesto.json`).
+3. **Conferência automática** das saídas exigidas (preditivo e generativo).
+4. **`resultados_tese/RELATORIO_PLACEHOLDERS.md`**: para cada marcador `[valor]` da tese listado em
+   `coordenacao/MAPA_PLACEHOLDERS.yaml`, arquivo:linha, contexto, chave do `valores.json` e valor obtido.
+   O relatório só ajuda a substituição MANUAL: nenhum arquivo da tese é alterado.
+5. **`resultados_tese/manifesto.json`** consolidado: versões (código, commit, Python), provedores e modelos,
+   escolha da imagem, sementes, R, hash da configuração preditiva, hashes dos manifestos e das predições,
+   tempos de cada etapa e resultado da conferência.
+
+Código de saída: 0 = tudo gerado e conferido; 1 = falta alguma saída exigida (listada no fim); 2 = erro.
+
+Execução por partes (equivalente):
+
+```bash
+python -m protea_m.preditivo executar --config configs/preditivo_full.yaml
+python -m protea_m experimento --predicoes resultados_tese/preditivo/predicoes_teste.csv        --provedores-texto ollama:qwen2.5:14b-instruct ollama:qwen2.5:7b-instruct
+```
+
+O segundo comando gera uma coluna por provedor em `tab_resultados_generativo.tex` (o primeiro é o principal:
+exemplos e violações).
 
 ## Ética e privacidade
 

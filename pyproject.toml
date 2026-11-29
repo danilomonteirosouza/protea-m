@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "protea-m"
+dynamic = ["version"]
+description = "PROTEA-M: framework preditivo-generativo de Histórias Sociais para crianças com TEA (código da tese)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Uso acadêmico restrito" }
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scikit-learn>=1.6",
+    "scipy>=1.13",
+    "matplotlib>=3.8",
+    "pyyaml>=6.0",
+    "pillow>=10.0",
+    "requests>=2.31",
+    "statsmodels>=0.14",
+    "joblib>=1.3",
+]
+
+[project.optional-dependencies]
+# Claude (Anthropic) como provedor de texto
+anthropic = ["anthropic>=2.0"]
+# imagens locais gratuitas (GPU NVIDIA); instale o torch com CUDA pelo índice do PyTorch
+imagem = ["torch>=2.6", "diffusers>=0.30", "transformers>=4.40", "accelerate>=0.30", "safetensors>=0.4"]
+# CEFC: o pacote dependable_xai (código do artigo) não está no PyPI; é importado de ../../modulo_preditivo/src
+cefc = ["lime==0.2.0.1", "shap==0.50.0"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+protea-m = "protea_m.__main__:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "protea_m.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["protea_m*"]
+
+[tool.setuptools.package-data]
+"protea_m.generativo" = ["recursos/*.yaml"]
+"protea_m.clinico" = ["modelos/*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::statsmodels.tools.sm_exceptions.ConvergenceWarning"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["legado", "resultados_tese"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501", "E731", "E741", "E702"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["E402"]

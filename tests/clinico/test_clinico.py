@@ -90,7 +90,7 @@ def test_analise_completa_ficticia(tmp_path):
     assert (saida / "figuras" / "confiabilidade_clinica.pdf").exists()
     assert (saida / "etapa2_dces.R").exists() and (saida / "etapa2_scdhlm.csv").exists()
     assert v["valores"]["etapa1b_h2"]["texto"] in ("aceita", "não aceita")
-    assert "\midrule \\\\" not in (saida / "tabelas" / "tab_etapa1a.tex").read_text(encoding="utf-8")
+    assert "\\midrule \\\\" not in (saida / "tabelas" / "tab_etapa1a.tex").read_text(encoding="utf-8")
     n_col = {"tab_etapa1a": 4, "tab_etapa1b": 2, "tab_etapa1d": 4, "tab_etapa2_secundarios": 8, "tab_etapa1a_tempo": 2}
     for t, k in n_col.items():
         for l in (saida / "tabelas" / f"{t}.tex").read_text(encoding="utf-8").splitlines():
@@ -110,6 +110,7 @@ def test_regra_proc_reproduz_marsoch():
     if not MARSOCH.exists():
         pytest.skip("MARSOCH ausente")
     import pandas as pd
+
     from protea_m.clinico.preparo import pontuar_proc
     d = pd.read_csv(MARSOCH).head(300)
     assert all(pontuar_proc(r) == r["proc_total"] for r in d.to_dict("records"))
@@ -119,6 +120,7 @@ def test_preparo_etapa1d_e_explicacoes(tmp_path):
     if not MARSOCH.exists():
         pytest.skip("MARSOCH ausente")
     import pandas as pd
+
     from protea_m.clinico.preparo import amostra_etapa1d, sortear_explicacoes
     a = pd.read_csv(amostra_etapa1d(tmp_path / "a.csv", 2, marsoch=MARSOCH))
     assert len(a) == 14 and "Nível da Matriz" not in a.columns and not any(c.startswith("HS:") for c in a.columns)

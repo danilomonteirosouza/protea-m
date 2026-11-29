@@ -1,10 +1,10 @@
 """Cada condição (i)–(viii) de V é exercitada isoladamente a partir de um roteiro válido."""
 import csv
+from copy import deepcopy as clonar
 from pathlib import Path
 
 import pytest
 
-from copy import deepcopy as clonar
 from protea_m.contratos import ABSTER, EXPLICAR
 from protea_m.generativo.contingencia import roteiro_contingencia
 from protea_m.generativo.especificacao import especificacao_para

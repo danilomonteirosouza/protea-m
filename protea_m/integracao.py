@@ -12,7 +12,7 @@ import csv
 import hashlib
 import json
 from pathlib import Path
-from typing import Any, Iterable
+from typing import Iterable
 
 from .contratos import ABSTER, EXPLICAR, N_NIVEIS, SaidaPreditiva
 
@@ -159,3 +159,240 @@ def gerar_historias(registros: list[dict], preditor, destino: str | Path, gerado
             res.arquivos = salvar(res, None, pasta, res.instrucao, Especificacao.de_dict(res.especificacao))
         out.append(res.resumo() | {"pasta": str(pasta)})
     return out
+
+
+# =====================================================================================================
+# Reprodução completa da tese com um comando (python -m protea_m reproduzir --provedor X --api-key K)
+# =====================================================================================================
+PADROES_REPRODUCAO = {
+    # provedor de texto -> (modelo de texto, provedor de imagem, modelo de imagem)
+    "openai": ("gpt-4o", "openai", "gpt-image-1"),
+    "anthropic": ("claude-sonnet-5-5", "local", None),   # a Anthropic não gera imagens
+    "ollama": ("qwen2.5:14b-instruct", "local", None),
+    "openai_compatible": (None, "local", None),
+    "offline": ("contingencia", "offline", None),
+}
+
+
+def mascarar(texto: str, segredos: Iterable[str]) -> str:
+    out = str(texto)
+    for s in segredos:
+        if s and len(s) >= 4:
+            out = out.replace(s, "***")
+    return out
+
+
+def argv_mascarado(argv: list[str], segredos: Iterable[str]) -> list[str]:
+    out, esconder = [], False
+    for a in argv:
+        if esconder:
+            out.append("***")
+            esconder = False
+            continue
+        if a in ("--api-key", "--chave"):
+            esconder = True
+        elif a.startswith("--api-key="):
+            a = "--api-key=***"
+        out.append(mascarar(a, segredos))
+    return out
+
+
+def imagem_local_disponivel() -> tuple[bool, str]:
+    """diffusers + GPU CUDA disponíveis? (senão, o renderizador offline é usado)."""
+    try:
+        import importlib.util
+        if importlib.util.find_spec("diffusers") is None:
+            return False, "diffusers não instalado"
+        import torch
+        if not torch.cuda.is_available():
+            return False, "sem GPU CUDA"
+        return True, "diffusers com GPU CUDA"
+    except Exception as e:  # pragma: no cover - ambiente sem torch
+        return False, f"torch indisponível ({type(e).__name__})"
+
+
+def escolher_provedores(provedor: str, api_key: str | None, modelo: str | None = None, base_url: str | None = None,
+                        provedor_imagem: str | None = None, modelo_imagem: str | None = None) -> tuple[dict, str]:
+    """Variáveis PROTEA_* para o provedor escolhido e o motivo da escolha da imagem."""
+    if provedor not in PADROES_REPRODUCAO:
+        raise ValueError(f"--provedor inválido: {provedor}; use {sorted(PADROES_REPRODUCAO)}")
+    mod_txt, prov_img, mod_img = PADROES_REPRODUCAO[provedor]
+    sob = {"PROTEA_LLM_PROVIDER": provedor, "PROTEA_LLM_MODEL": modelo or mod_txt,
+           "PROTEA_LLM_BASE_URL": base_url, "PROTEA_LLM_API_KEY": api_key}
+    if provedor == "openai_compatible" and not (base_url and (modelo or mod_txt)):
+        raise ValueError("openai_compatible exige --base-url e --modelo")
+    motivo = ""
+    if provedor_imagem:
+        prov_img, motivo = provedor_imagem, "escolhido em --provedor-imagem"
+        mod_img = None if provedor_imagem != PADROES_REPRODUCAO[provedor][1] else mod_img
+    if prov_img == "local":
+        ok, por = imagem_local_disponivel()
+        prov_img = "diffusers" if ok else "offline"
+        prefixo = f"{provedor} sem geração de imagem própria: " if provedor == "anthropic" else ""
+        motivo = prefixo + (f"imagem local ({por})" if ok else f"renderizador offline ({por})")
+    elif not motivo:
+        motivo = f"imagem pelo provedor {prov_img}"
+    sob["PROTEA_IMG_PROVIDER"] = prov_img
+    if modelo_imagem or mod_img:
+        sob["PROTEA_IMG_MODEL"] = modelo_imagem or mod_img
+    if prov_img in ("openai", "openai_compatible"):
+        sob["PROTEA_IMG_API_KEY"] = api_key
+        if prov_img == "openai_compatible" or base_url:
+            sob["PROTEA_IMG_BASE_URL"] = base_url
+    return {k: v for k, v in sob.items() if v not in (None, "")}, motivo
+
+
+def _sha_arquivo(p: Path) -> str | None:
+    import hashlib
+    return hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else None
+
+
+def _commit_git(raiz: Path) -> str | None:
+    import subprocess
+    try:
+        r = subprocess.run(["git", "rev-parse", "HEAD"], cwd=raiz, capture_output=True, text=True, timeout=10)
+        return r.stdout.strip() or None
+    except Exception:
+        return None
+
+
+def _rodada_em_andamento(diretorio: Path, minutos: float = 10.0) -> bool:
+    """Heurística: logs/checkpoints alterados há menos de ``minutos`` indicam outra rodada ativa."""
+    import time as _t
+    if not diretorio.exists():
+        return False
+    recentes = [p for sub in ("logs", "checkpoints") for p in (diretorio / sub).rglob("*") if p.is_file()]
+    return any(_t.time() - p.stat().st_mtime < minutos * 60 for p in recentes)
+
+
+def etapa_preditiva_reproducao(config: str | Path, refazer: bool = False, ignorar_trava: bool = False,
+                               log=print) -> dict:
+    """Roda (ou reutiliza) a rodada preditiva pela API do módulo preditivo (retomável por checkpoints)."""
+    import shutil
+    from datetime import datetime
+
+    from .preditivo import api as papi
+    from .preditivo.executar import ler_config
+    st = papi.estado(config)
+    out = Path(st["caminhos"]["diretorio"])
+    reutilizado = False
+    if refazer and out.exists():
+        bkp = out.with_name(f"{out.name}_backup_{datetime.now():%Y%m%d_%H%M%S}")
+        log(f"[preditivo] --refazer-preditivo: resultados anteriores movidos para {bkp}")
+        shutil.move(str(out), str(bkp))
+        st = papi.estado(config)
+    if st["concluida"] and not refazer:
+        reutilizado = True
+        log(f"[preditivo] concluído com o mesmo config_hash ({st['config_hash'][:12]}): resultados reutilizados")
+    else:
+        if not ignorar_trava and _rodada_em_andamento(out):
+            raise RuntimeError(f"rodada preditiva parece em andamento em {out} (arquivos alterados há < 10 min); "
+                               "aguarde o término ou use --ignorar-trava")
+        log("[preditivo] executando/retomando a rodada (checkpoints) e a exportação")
+        papi.executar(config)
+        st = papi.estado(config)
+    return {"estado": st, "reutilizado": reutilizado, "perfil": ler_config(config).get("perfil"),
+            "diretorio": str(out)}
+
+
+def reproduzir(provedor: str, api_key: str | None = None, *, modelo: str | None = None, base_url: str | None = None,
+               provedor_imagem: str | None = None, modelo_imagem: str | None = None,
+               config_preditivo: str | Path = "configs/preditivo_full.yaml", refazer_preditivo: bool = False,
+               n_por_estrato: int = 3, semente_amostra: int = 20261128, saida: str | Path | None = None,
+               mapa: str | Path | None = None, ignorar_trava: bool = False, etapa_preditiva=None,
+               log=print) -> tuple[int, dict]:
+    """Executa o experimento inteiro e devolve (código de saída, manifesto consolidado).
+
+    Códigos: 0 = tudo gerado e conferido; 1 = conferência encontrou problemas; 2 = erro de execução.
+    """
+    import os
+    import platform
+    import sys
+    import time
+    from datetime import datetime, timezone
+
+    from . import __version__
+    from .generativo.config import carregar_config
+    from .generativo.experimento import executar as executar_experimento
+    from .generativo.pipeline import Gerador
+    from .generativo.placeholders import gerar_relatorio
+    from .generativo.verificar import verificar as verificar_gen
+
+    raiz = Path(__file__).resolve().parents[1]
+    saida = Path(saida) if saida else raiz / "resultados_tese"
+    chave = api_key or os.environ.get("PROTEA_LLM_API_KEY") or ""
+    segredos = [chave]
+    argv_original = list(sys.argv)
+    sys.argv = argv_mascarado(sys.argv, segredos)  # os manifestos registram sys.argv: já sem a chave
+    tempos: dict[str, float] = {}
+    problemas: list[str] = []
+    try:
+        env_chave = {"openai": "OPENAI_API_KEY", "anthropic": "ANTHROPIC_API_KEY"}.get(provedor)
+        if env_chave and not (chave or os.environ.get(env_chave)):
+            raise ValueError(f"o provedor {provedor} exige --api-key (ou PROTEA_LLM_API_KEY / {env_chave})")
+        sob, motivo_img = escolher_provedores(provedor, chave, modelo, base_url, provedor_imagem, modelo_imagem)
+        sob["PROTEA_SEED"] = os.environ.get("PROTEA_SEED") or "20261128"
+        g = Gerador(carregar_config(sobrescrever=sob))
+        log(f"[provedores] texto: {g.ptxt.nome} {g.ptxt.modelo}; imagem: {g.pimg.nome} {g.pimg.modelo} ({motivo_img})")
+        # 1-2. preditivo: rodada + exportação (reutilizada quando concluída com o mesmo config_hash)
+        t0 = time.perf_counter()
+        pred = (etapa_preditiva or etapa_preditiva_reproducao)(config_preditivo, refazer_preditivo, ignorar_trava, log)
+        tempos["preditivo_s"] = round(time.perf_counter() - t0, 1)
+        dir_pred = Path(pred["diretorio"])
+        predicoes = dir_pred / "predicoes_teste.csv"
+        definitivo = pred.get("perfil") == "full"
+        # 3-4. generativo: experimento + exportação (tabelas, figuras, exemplos, valores e manifesto)
+        t0 = time.perf_counter()
+        dir_gen = saida / "generativo"
+        executar_experimento(predicoes, None, n_por_estrato, semente_amostra, dir_gen, [g],
+                             provisorio=not definitivo, comando=" ".join(sys.argv))
+        tempos["generativo_s"] = round(time.perf_counter() - t0, 1)
+        # 5. conferências automáticas das saídas exigidas
+        try:
+            from .preditivo.verificar import verificar as verificar_pred
+            pp = verificar_pred(dir_pred, completo=definitivo)
+            problemas += [f"preditivo: {p}" for p in pp if definitivo or p.startswith("falta")]
+        except Exception as e:
+            problemas.append(f"preditivo: conferência falhou ({type(e).__name__}: {e})")
+        problemas += [f"generativo: {p}" for p in verificar_gen(dir_gen)]
+        # 6. relatório de placeholders (ajuda a substituição manual; não altera a tese)
+        mapa = Path(mapa) if mapa else raiz.parents[1] / "coordenacao" / "MAPA_PLACEHOLDERS.yaml"
+        rel = gerar_relatorio(mapa, {"preditivo": dir_pred, "generativo": dir_gen, "clinico": saida / "clinico"},
+                              saida / "RELATORIO_PLACEHOLDERS.md")
+        # 7. manifesto consolidado
+        man_pred, man_gen = dir_pred / "manifesto.json", dir_gen / "manifesto.json"
+        manifesto = {
+            "data": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "comando": " ".join(sys.argv),
+            "codigo": {"protea_m": __version__, "git_commit": _commit_git(raiz), "python": platform.python_version(),
+                       "plataforma": platform.platform()},
+            "provedor": {"escolhido": provedor, "texto": g.ptxt.descricao(), "imagem": g.pimg.descricao(),
+                         "escolha_imagem": motivo_img,
+                         "api_key": "fornecida (mascarada)" if chave else "não fornecida"},
+            "sementes": {"geracao": int(sob["PROTEA_SEED"]), "amostra": semente_amostra,
+                         "n_por_estrato": n_por_estrato, "max_tentativas_R": g.cfg.max_tentativas},
+            "preditivo": {"config": str(config_preditivo), "config_hash": pred["estado"].get("config_hash"),
+                          "perfil": pred.get("perfil"), "reutilizado": pred.get("reutilizado"),
+                          "diretorio": str(dir_pred), "manifesto_sha256": _sha_arquivo(man_pred),
+                          "predicoes_sha256": _sha_arquivo(predicoes)},
+            "generativo": {"diretorio": str(dir_gen), "manifesto_sha256": _sha_arquivo(man_gen),
+                           "provisorio": not definitivo},
+            "placeholders": rel,
+            "tempos_s": tempos,
+            "verificacao": {"ok": not problemas, "problemas": problemas},
+        }
+        texto = json.dumps(manifesto, ensure_ascii=False, indent=2, default=str)
+        if chave and chave in texto:  # salvaguarda: a chave nunca vai para o disco
+            raise RuntimeError("a chave de API apareceria no manifesto; gravação abortada")
+        saida.mkdir(parents=True, exist_ok=True)
+        (saida / "manifesto.json").write_text(texto, encoding="utf-8")
+        for p in problemas:
+            log(f"[conferência] {p}")
+        situacao = "OK" if not problemas else f"{len(problemas)} problema(s)"
+        log(f"[fim] {situacao}; manifesto consolidado em {saida / 'manifesto.json'}")
+        return (0 if not problemas else 1), manifesto
+    except Exception as e:
+        log(f"[erro] {mascarar(f'{type(e).__name__}: {e}', segredos)}")
+        return 2, {"erro": mascarar(str(e), segredos)}
+    finally:
+        sys.argv = argv_original

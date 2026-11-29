@@ -10,7 +10,7 @@ orientação tem uma única ação. O resultado é verificado por V antes de ser
 """
 from __future__ import annotations
 
-from .cenario import Cenario, MODALIDADE_RESTRICAO
+from .cenario import MODALIDADE_RESTRICAO, Cenario
 from .especificacao import Especificacao
 from .idioma import Idioma, carregar_idioma
 from .validacao import validar

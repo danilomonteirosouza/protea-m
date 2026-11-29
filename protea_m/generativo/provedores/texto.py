@@ -4,6 +4,7 @@
 - ``openai``: API da OpenAI (``/chat/completions``) com ``response_format`` json_schema.
 - ``openai_compatible``: qualquer servidor com a mesma API (LM Studio, vLLM, llama.cpp server,
   OpenRouter, Groq, Gemini no modo compatível, Ollama em ``/v1`` etc.); ``json_mode`` configurável.
+- ``anthropic``: Claude pelo SDK oficial (``provedores/anthropic_texto.py``; extra ``[anthropic]``).
 - ``offline``: sem modelo; devolve o roteiro determinístico de modelos de frases (testes e
   ambientes sem LLM). As histórias assim geradas são registradas com provedor "offline".
 
@@ -194,7 +195,11 @@ PROVEDORES_TEXTO = {"ollama": Ollama, "openai": OpenAI, "openai_compatible": Ope
 
 
 def criar_provedor_texto(cfg: ConfigProvedor) -> ProvedorTexto:
+    if cfg.provedor == "anthropic":
+        from .anthropic_texto import Anthropic
+        return Anthropic(cfg)
     try:
         return PROVEDORES_TEXTO[cfg.provedor](cfg)
     except KeyError:
-        raise ValueError(f"PROTEA_LLM_PROVIDER inválido: {cfg.provedor!r}; use {sorted(PROVEDORES_TEXTO)}")
+        raise ValueError(f"PROTEA_LLM_PROVIDER inválido: {cfg.provedor!r}; "
+                         f"use {sorted([*PROVEDORES_TEXTO, 'anthropic'])}") from None

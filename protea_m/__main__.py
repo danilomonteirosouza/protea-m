@@ -5,6 +5,7 @@
     python -m protea_m prever --registros <csv> --saida predicoes_protea.csv [--preditivo operacao]
     python -m protea_m experimento --predicoes resultados_tese/preditivo/predicoes_teste.csv [--provisorio]
     python -m protea_m clinico formularios | ficticio --saida <dir> | analisar --dados <dir> --saida <dir>
+    python -m protea_m reproduzir --provedor openai|anthropic|ollama|openai_compatible|offline --api-key KEY
 
 O módulo preditivo tem a própria CLI: ``python -m protea_m.preditivo``.
 """
@@ -65,6 +66,16 @@ def _cmd_experimento(a):
                       "tempo_s": m["tempo_execucao_s"]}, ensure_ascii=False))
 
 
+def _cmd_reproduzir(a):
+    from .integracao import reproduzir
+    codigo, _m = reproduzir(a.provedor, a.api_key, modelo=a.modelo, base_url=a.base_url,
+                            provedor_imagem=a.provedor_imagem, modelo_imagem=a.modelo_imagem,
+                            config_preditivo=a.config_preditivo, refazer_preditivo=a.refazer_preditivo,
+                            n_por_estrato=a.n_por_estrato, semente_amostra=a.semente_amostra, saida=a.saida,
+                            mapa=a.mapa, ignorar_trava=a.ignorar_trava)
+    sys.exit(codigo)
+
+
 def _cmd_clinico(a):
     if a.acao == "formularios":
         from .clinico.formularios import DIR_MODELOS, escrever_modelos
@@ -114,6 +125,28 @@ def main(argv=None):
     p.add_argument("--provedores-texto", nargs="*",
                    help="um ou mais 'provedor:modelo' (o primeiro é o principal); padrão: configuração")
     p.set_defaults(f=_cmd_experimento)
+
+    p = sub.add_parser("reproduzir", help="experimento completo da tese com um comando (preditivo + generativo)",
+                       description="Executa (ou reutiliza) a rodada preditiva, o experimento generativo com o "
+                                   "provedor escolhido, as conferências e o manifesto consolidado. "
+                                   "Códigos de saída: 0 ok; 1 saídas faltando; 2 erro.")
+    p.add_argument("--provedor", required=True,
+                   choices=["openai", "anthropic", "ollama", "openai_compatible", "offline"])
+    p.add_argument("--api-key", default=None, help="chave do provedor (ou PROTEA_LLM_API_KEY); nunca é gravada")
+    p.add_argument("--modelo", help="modelo de texto (padrões: gpt-4o, claude-sonnet-5-5, qwen2.5:14b-instruct)")
+    p.add_argument("--base-url")
+    p.add_argument("--provedor-imagem", choices=["openai", "openai_compatible", "diffusers", "offline"])
+    p.add_argument("--modelo-imagem")
+    p.add_argument("--config-preditivo", default="configs/preditivo_full.yaml")
+    p.add_argument("--refazer-preditivo", action="store_true",
+                   help="move os resultados preditivos existentes para um backup e refaz a rodada")
+    p.add_argument("--n-por-estrato", type=int, default=3)
+    p.add_argument("--semente-amostra", type=int, default=20261128)
+    p.add_argument("--saida", help="pasta de resultados (padrão: resultados_tese)")
+    p.add_argument("--mapa", help="mapa de placeholders (padrão: ../../coordenacao/MAPA_PLACEHOLDERS.yaml)")
+    p.add_argument("--ignorar-trava", action="store_true",
+                   help="não abortar quando outra rodada preditiva parece estar em andamento")
+    p.set_defaults(f=_cmd_reproduzir)
 
     p = sub.add_parser("clinico", help="validação clínica")
     p.add_argument("acao", choices=["formularios", "ficticio", "analisar"])

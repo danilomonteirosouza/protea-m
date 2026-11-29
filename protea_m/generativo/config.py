@@ -2,7 +2,7 @@
 
 Variáveis (documentadas em ``.env.example``)::
 
-    PROTEA_LLM_PROVIDER   ollama | openai | openai_compatible | offline
+    PROTEA_LLM_PROVIDER   ollama | openai | anthropic | openai_compatible | offline
     PROTEA_LLM_MODEL      ex.: qwen2.5:7b-instruct, gpt-5, llama-3.3-70b-versatile
     PROTEA_LLM_BASE_URL   ex.: http://localhost:11434, https://api.openai.com/v1
     PROTEA_LLM_API_KEY    chave do provedor pago (para openai, OPENAI_API_KEY também vale)
@@ -33,7 +33,8 @@ URL_PADRAO = {
     "ollama": "http://localhost:11434",
     "openai": "https://api.openai.com/v1",
 }
-MODELO_PADRAO_TXT = {"ollama": "qwen2.5:7b-instruct", "openai": "gpt-5", "offline": "contingencia"}
+MODELO_PADRAO_TXT = {"ollama": "qwen2.5:14b-instruct", "openai": "gpt-4o", "anthropic": "claude-sonnet-5-5",
+                     "offline": "contingencia"}
 MODELO_PADRAO_IMG = {"openai": "gpt-image-1", "diffusers": "stabilityai/sdxl-turbo", "offline": "renderizador-pil"}
 
 
@@ -108,6 +109,8 @@ def carregar_config(yaml_path: str | Path | None = None, sobrescrever: dict | No
     chave_t = _get(env, yt, "PROTEA_LLM_API_KEY", "api_key", "")
     if not chave_t and pt == "openai":
         chave_t = env.get("OPENAI_API_KEY", "")
+    if not chave_t and pt == "anthropic":
+        chave_t = env.get("ANTHROPIC_API_KEY", "")
     texto = ConfigProvedor(
         provedor=pt,
         modelo=str(_get(env, yt, "PROTEA_LLM_MODEL", "modelo", MODELO_PADRAO_TXT.get(pt, ""))),
@@ -117,7 +120,8 @@ def carregar_config(yaml_path: str | Path | None = None, sobrescrever: dict | No
         extra={
             "temperatura": _get(env, yt, "PROTEA_LLM_TEMPERATURE", "temperatura", None),
             "json_mode": str(_get(env, yt, "PROTEA_LLM_JSON_MODE", "json_mode",
-                                  "schema" if pt in ("openai", "ollama") else "object")),
+                                  "schema" if pt in ("openai", "ollama", "anthropic") else "object")),
+            "effort": _get(env, yt, "PROTEA_LLM_EFFORT", "effort", None),  # anthropic
             "num_gpu": _get(env, yt, "PROTEA_LLM_NUM_GPU", "num_gpu", None),  # Ollama: 0 = só CPU
         },
     )
