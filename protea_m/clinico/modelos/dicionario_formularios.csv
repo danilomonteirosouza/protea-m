@@ -1,0 +1,172 @@
+arquivo,coluna,descricao
+coleta_etapa1a.csv,codigo_crianca,"pseudônimo da criança (C01, C02...)"
+coleta_etapa1a.csv,especialista,"código do especialista (E1, E2...)"
+coleta_etapa1a.csv,data_avaliacao,AAAA-MM-DD
+coleta_etapa1a.csv,idade_meses,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,sexo_f,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,intencao_comunicativa,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,inicia_interacao,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,responde_interlocutor,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,aguarda_turno,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,participa_atividade,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,funcao_instrumental,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,funcao_protesto,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,funcao_interativa,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,funcao_nomeacao,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,funcao_informativa,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,funcao_heuristica,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,funcao_narrativa,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,usa_oralidade,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,gestos,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,vocalizacoes,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,meio_com_oralidade,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,contextualizacao_linguagem,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_01,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_02,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_03,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_04,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_05,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_06,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_07,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_08,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_09,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_10,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_11,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_12,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_13,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_14,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_15,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_16,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_17,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_18,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_19,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_20,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_21,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_22,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_23,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_24,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_25,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_26,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_27,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_28,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_29,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_30,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_31,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_32,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_33,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_34,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_35,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_36,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_37,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,comp_38,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,compreensao_verbal,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,manipulacao_objetos,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,simbolismo,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,organizacao_brinquedo,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,imitacao_gestual,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,imitacao_sonora,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,habilidades_expressivas,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,compreensao_linguagem_verbal,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,desenvolvimento_cognitivo,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,ambiente_casa,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,ambiente_clinica,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,ambiente_escola,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,parceiro_familia,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,parceiro_professor,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,parceiro_amigo,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,parceiro_terapeuta,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,suporte_necessario,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,sens_registro_baixo,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,sens_busca_sensorial,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,sens_sensibilidade,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,sens_evitacao,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,reat_auditiva,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,reat_visual,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,reat_tatil,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,reat_vestibular,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,reat_oral,variável de entrada da MARSOCH; códigos do codebook v2.2.1
+coleta_etapa1a.csv,nivel_atribuido,nível da Matriz atribuído pelo especialista (1 a 7)
+coleta_etapa1a.csv,pessoa_referencia,campo z do cenário (opcional; sem nomes próprios)
+coleta_etapa1a.csv,objeto_conforto,campo z do cenário (opcional; sem nomes próprios)
+coleta_etapa1a.csv,experiencias_anteriores,campo z do cenário (opcional; sem nomes próprios)
+coleta_etapa1a.csv,medos_especificos,campo z do cenário (opcional; sem nomes próprios)
+coleta_etapa1a.csv,limitacoes_mobilidade,campo z do cenário (opcional; sem nomes próprios)
+coleta_etapa1a.csv,observacoes,texto livre
+sorteio_etapa1a.csv,codigo_crianca,pseudônimo
+sorteio_etapa1a.csv,especialista_entrada,especialista sorteado cujas respostas entram no PROTEA-M
+sorteio_etapa1a.csv,especialista_referencia,outro especialista (nível de referência)
+consenso_etapa1a.csv,codigo_crianca,pseudônimo
+consenso_etapa1a.csv,nivel_consenso,"nível de consenso (1 a 7), com terceiro especialista se preciso"
+tempos_etapa1a.csv,codigo_crianca,pseudônimo
+tempos_etapa1a.csv,especialista,código
+tempos_etapa1a.csv,tempo_manual_min,tempo para chegar ao nível e à História Social sem o sistema
+tempos_etapa1a.csv,tempo_protea_min,tempo com formulário + PROTEA-M + revisão
+especialistas.csv,especialista,código
+especialistas.csv,formacao,Fonoaudiologia | Psicologia | TO | Pedagogia
+especialistas.csv,anos_experiencia,anos de experiência com TEA
+teste_cego_base.csv,especialista,código
+teste_cego_base.csv,id_registro,id do registro sintético da MARSOCH
+teste_cego_base.csv,nivel_atribuido,nível atribuído às cegas (1 a 7)
+avaliacao_etapa1b.csv,codigo_crianca,pseudônimo
+avaliacao_etapa1b.csv,especialista,código
+avaliacao_etapa1b.csv,explicacao_controle,1 = explicação-controle apresentada às cegas; 0 = real
+avaliacao_etapa1b.csv,justificam,as variáveis justificam a predição (1 a 5)
+avaliacao_etapa1b.csv,compreensivel,a explicação é compreensível (1 a 5)
+avaliacao_etapa1b.csv,confianca,aumentaria a confiança na predição (1 a 5)
+avaliacao_etapa1b.csv,caso_fronteira,só para ABSTER: sim | nao
+avaliacao_etapa1b.csv,observacoes,texto livre
+ivc_etapa1c.csv,rodada,1 ou 2
+ivc_etapa1c.csv,kappa_historia,chave κ da História Social avaliada
+ivc_etapa1c.csv,codigo_crianca,pseudônimo
+ivc_etapa1c.csv,especialista,código
+ivc_etapa1c.csv,item_1,relevância 1 a 4 (1 não relevante; 4 muito relevante)
+ivc_etapa1c.csv,item_2,relevância 1 a 4 (1 não relevante; 4 muito relevante)
+ivc_etapa1c.csv,item_3,relevância 1 a 4 (1 não relevante; 4 muito relevante)
+ivc_etapa1c.csv,item_4,relevância 1 a 4 (1 não relevante; 4 muito relevante)
+ivc_etapa1c.csv,item_5,relevância 1 a 4 (1 não relevante; 4 muito relevante)
+ivc_etapa1c.csv,item_6,relevância 1 a 4 (1 não relevante; 4 muito relevante)
+ivc_etapa1c.csv,item_7,relevância 1 a 4 (1 não relevante; 4 muito relevante)
+ivc_etapa1c.csv,item_8,relevância 1 a 4 (1 não relevante; 4 muito relevante)
+ivc_etapa1c.csv,item_9,relevância 1 a 4 (1 não relevante; 4 muito relevante)
+ivc_etapa1c.csv,item_10,relevância 1 a 4 (1 não relevante; 4 muito relevante)
+ivc_etapa1c.csv,sugestoes,texto livre
+sessoes_etapa2.csv,participante,P1..P4
+sessoes_etapa2.csv,sessao,número da sessão
+sessoes_etapa2.csv,data,AAAA-MM-DD
+sessoes_etapa2.csv,fase,A | B | M (manutenção) | G (generalização)
+sessoes_etapa2.csv,kappa_historia,chave κ (fase B)
+sessoes_etapa2.csv,observador,principal | segundo (concordância interobservadores)
+sessoes_etapa2.csv,passo_1,I = correto e independente; A = correto com ajuda; N = não executado
+sessoes_etapa2.csv,passo_2,I = correto e independente; A = correto com ajuda; N = não executado
+sessoes_etapa2.csv,passo_3,I = correto e independente; A = correto com ajuda; N = não executado
+sessoes_etapa2.csv,passo_4,I = correto e independente; A = correto com ajuda; N = não executado
+sessoes_etapa2.csv,passo_5,I = correto e independente; A = correto com ajuda; N = não executado
+sessoes_etapa2.csv,passo_6,I = correto e independente; A = correto com ajuda; N = não executado
+sessoes_etapa2.csv,latencia_s,segundos do alerta até o início do passo 2
+sessoes_etapa2.csv,sobrecarga_n,nº de sinais de sobrecarga sensorial
+sessoes_etapa2.csv,sobrecarga_tipos,ex.: tapar os ouvidos; choro
+sessoes_etapa2.csv,quadros_engajamento,quadros com atenção ou resposta
+sessoes_etapa2.csv,quadros_total,quadros da história
+sessoes_etapa2.csv,duracao_min,duração da sessão
+sessoes_etapa2.csv,observacoes,texto livre
+fidelidade_etapa2.csv,participante,P1..P4
+fidelidade_etapa2.csv,sessao,número
+fidelidade_etapa2.csv,criterio_1,1 = sim; 0 = não (Tabela tab:checklist_fidelidade)
+fidelidade_etapa2.csv,criterio_2,1 = sim; 0 = não (Tabela tab:checklist_fidelidade)
+fidelidade_etapa2.csv,criterio_3,1 = sim; 0 = não (Tabela tab:checklist_fidelidade)
+fidelidade_etapa2.csv,criterio_4,1 = sim; 0 = não (Tabela tab:checklist_fidelidade)
+fidelidade_etapa2.csv,criterio_5,1 = sim; 0 = não (Tabela tab:checklist_fidelidade)
+fidelidade_etapa2.csv,criterio_6,1 = sim; 0 = não (Tabela tab:checklist_fidelidade)
+fidelidade_etapa2.csv,criterio_7,1 = sim; 0 = não (Tabela tab:checklist_fidelidade)
+fidelidade_etapa2.csv,criterio_8,1 = sim; 0 = não (Tabela tab:checklist_fidelidade)
+fidelidade_etapa2.csv,criterio_9,1 = sim; 0 = não (Tabela tab:checklist_fidelidade)
+ordem_etapa2.csv,participante,P1..P4
+ordem_etapa2.csv,ordem,ordem sorteada de introdução da intervenção
+validade_social.csv,respondente,código
+validade_social.csv,grupo,responsavel | especialista
+validade_social.csv,afirmacao_1,1 a 5
+validade_social.csv,afirmacao_2,1 a 5
+validade_social.csv,afirmacao_3,1 a 5
+validade_social.csv,afirmacao_4,1 a 5
+validade_social.csv,afirmacao_5,1 a 5
+validade_social.csv,comentarios,texto livre

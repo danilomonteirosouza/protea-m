@@ -1,4 +1,5 @@
 # Cenário ω = (e, E, z) — inundação (Metodologia, Seção "Parametrização do cenário e do idioma").
+# marcadores: prefixos (sem acento) que mostram o passo na cena ou no texto (condição vii).
 # Passos e: análise de tarefa da simulação (Tabela tab:analise_tarefa), com base em NFPA
 # (teaEvacuar) e em estudos de ensino de evacuação a crianças com TEA (teaEmergencias1).
 # Estímulos E: sirenes, alertas sonoros, água em movimento e deslocamento em veículos
@@ -13,7 +14,7 @@ titulo_modelo: "Quando a água sobe, eu vou ao ponto seguro"
 passos:
   - id: 1
     comportamento: Interromper a atividade ao perceber o alerta.
-    marcadores: [alerta, aviso, sinal, para de brincar, parar de brincar, interromp, pausa]
+    marcadores: [alerta, aviso, sinal, sirene, celular, placa, para de brincar, parar de brincar, param de brincar, interromp, pausa, brinca]
     cena: "a criança brinca; um aviso visual calmo (placa com o desenho de água) indica o alerta e a criança para de brincar"
     frase:
       narracao: "O alerta avisa da água."
@@ -22,7 +23,7 @@ passos:
       simples: "Quando o alerta aparece, as crianças param de brincar."
   - id: 2
     comportamento: Ir até o adulto de referência.
-    marcadores: [adulto, mae, pai, responsavel, professor, professora, cuidador, cuidadora, terapeuta, avo, tia, tio]
+    marcadores: [adulto, mae, mamae, pai, papai, responsav, professor, cuidador, terapeuta, avo, tia, tio]
     cena: "a criança vai até {pessoa_referencia}, que está perto e sorri com calma"
     frase:
       narracao: "As crianças vão ao adulto."
@@ -31,7 +32,7 @@ passos:
       simples: "As crianças vão até o adulto que cuida delas."
   - id: 3
     comportamento: Pegar o objeto de conforto ou a mochila de emergência indicada.
-    marcadores: [mochila, objeto de conforto, objeto, brinquedo, ursinho, kit, bolsa]
+    marcadores: [mochila, objeto, brinquedo, ursinho, boneco, kit, bolsa, cobertor]
     cena: "a criança pega a mochila de emergência e {objeto_conforto}"
     frase:
       narracao: "As crianças pegam a mochila."
@@ -40,7 +41,7 @@ passos:
       simples: "As crianças pegam a mochila ou o objeto de conforto."
   - id: 4
     comportamento: Acompanhar o adulto até o ponto seguro, segurando sua mão.
-    marcadores: [mao, maos, segura, acompanha, caminha, andam, ponto seguro, lugar seguro]
+    marcadores: [mao, maos, segur, acompanh, caminh, anda, colo, ponto seguro, lugar seguro]
     cena: "{pessoa_referencia} segura a mão da criança e os dois caminham juntos até o ponto seguro"
     frase:
       narracao: "O adulto segura a mão."
@@ -49,7 +50,7 @@ passos:
       simples: "O adulto segura a mão e leva ao ponto seguro."
   - id: 5
     comportamento: Não se aproximar da área marcada como alagada.
-    marcadores: [agua, alagad, longe, area marcada, nao se aproxim, distante]
+    marcadores: [agua, alagad, longe, area, nao se aproxim, distan, faixa, enchente]
     cena: "a área alagada fica longe, marcada com uma faixa; a criança e {pessoa_referencia} passam longe dela"
     frase:
       narracao: "A água fica longe."
@@ -58,7 +59,7 @@ passos:
       simples: "No ponto seguro, a água fica longe das crianças."
   - id: 6
     comportamento: Permanecer no ponto seguro com o adulto até o sinal de encerramento.
-    marcadores: [ponto seguro, lugar seguro, permanec, fica, ficam, espera, esperam, encerramento]
+    marcadores: [ponto seguro, lugar seguro, local seguro, espaco seguro, abrigo, permanec, fica, espera, encerr, sentad, junt, acabou]
     cena: "a criança fica sentada no ponto seguro, com {pessoa_referencia} ao lado, até o sinal de que acabou"
     frase:
       narracao: "O ponto seguro é calmo."

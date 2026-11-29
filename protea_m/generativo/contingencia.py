@@ -38,24 +38,28 @@ def _cena(omega: Cenario, passos: list[int], s: Especificacao, extra: str = "") 
     return "; ".join(partes)
 
 
-def _montar(s: Especificacao, omega: Cenario) -> dict:
+def plano_quadros(s: Especificacao, K: int) -> list[dict]:
+    """Tipo e passos de cada quadro (usado por H^mod e, como plano sugerido, pela instrução Γ)."""
     Q = s.hs_numero_quadros
-    chave = CHAVE_TEXTO[s.hs_texto]
-    K = omega.K
     autorreg = bool(s.hs_quadro_autorregulacao)
-    passos_orient = [K - 1] if autorreg else [K - 1, K]
-    n_desc = Q - 1 - int(autorreg)
-    quadros = []
-    for bloco in _blocos(list(range(1, K - 1)), n_desc):
-        quadros.append({"texto": omega.passos[bloco[0] - 1]["frase"][chave], "tipo": "descritivo",
-                        "cena": _cena(omega, bloco, s), "passos": bloco})
-    quadros.append({"texto": omega.orientacao["frase"][chave], "tipo": "orientacao",
-                    "cena": _cena(omega, passos_orient, s, omega.preencher(omega.orientacao["cena"])),
-                    "passos": passos_orient})
+    plano = [{"tipo": "descritivo", "passos": b} for b in _blocos(list(range(1, K - 1)), Q - 1 - int(autorreg))]
+    plano.append({"tipo": "orientacao", "passos": [K - 1] if autorreg else [K - 1, K]})
     if autorreg:
-        quadros.append({"texto": omega.autorregulacao["frase"][chave], "tipo": "autorregulacao",
-                        "cena": _cena(omega, [K], s, omega.preencher(omega.autorregulacao["cena"])),
-                        "passos": [K]})
+        plano.append({"tipo": "autorregulacao", "passos": [K]})
+    return plano
+
+
+def _montar(s: Especificacao, omega: Cenario) -> dict:
+    chave = CHAVE_TEXTO[s.hs_texto]
+    quadros = []
+    for p in plano_quadros(s, omega.K):
+        if p["tipo"] == "descritivo":
+            texto, cena = omega.passos[p["passos"][0] - 1]["frase"][chave], _cena(omega, p["passos"], s)
+        else:
+            bloco = omega.orientacao if p["tipo"] == "orientacao" else omega.autorregulacao
+            texto = bloco["frase"][chave]
+            cena = _cena(omega, p["passos"], s, omega.preencher(bloco["cena"]))
+        quadros.append({"texto": texto, "tipo": p["tipo"], "cena": cena, "passos": list(p["passos"])})
     return {"titulo": omega.titulo_modelo, "quadros": quadros}
 
 

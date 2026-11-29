@@ -1,0 +1,24 @@
+# Configuração do módulo generativo (as variáveis de ambiente PROTEA_* têm prioridade; ver .env.example).
+# Configuração usada nos resultados da tese: somente provedores gratuitos e locais.
+semente: 20261128          # PROTEA_SEED
+max_tentativas: 3          # PROTEA_MAX_TENTATIVAS (R)
+idioma: pt-BR
+cenario: inundacao
+
+texto:                     # P_txt
+  provedor: ollama         # ollama | openai | openai_compatible | offline
+  modelo: qwen2.5:7b-instruct
+  base_url: http://localhost:11434
+  timeout: 180
+  temperatura: 0.7
+  json_mode: schema        # schema | object | none
+
+imagem:                    # P_img
+  provedor: diffusers      # openai | openai_compatible | diffusers | offline
+  modelo: stabilityai/sdxl-turbo
+  tamanho: 512x512
+  modo: quadros            # pagina (instrução visual única) | quadros (uma ilustração por quadro + composição)
+  passos: 2
+  guidance: 0.0
+  traduzir: en             # cenas traduzidas para o inglês pelo P_txt antes do modelo de difusão
+  timeout: 300
