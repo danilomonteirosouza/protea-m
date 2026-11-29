@@ -154,3 +154,20 @@ def test_relatorio_resolve_adotado_e_fonte_usuario(tmp_path):
     assert r["total"] == 3 and r["preenchidos"] == 1
     assert "0,129" in texto and "cefc.lime_official.cobertura" in texto
     assert "dado do autor" in texto and "estudo clínico ainda não realizado" in texto
+
+
+def test_reproduzir_com_modelo_de_comparacao(tmp_path, preditivo_falso, monkeypatch):
+    monkeypatch.setattr(sys, "argv", ["protea_m", "reproduzir", "--provedor", "offline"])
+    saida = tmp_path / "resultados"
+    codigo, man = integracao.reproduzir("offline", None, n_por_estrato=1, saida=saida, mapa=_mapa(tmp_path),
+                                        etapa_preditiva=preditivo_falso, comparar=["contingencia-b"],
+                                        log=lambda *_: None)
+    assert codigo == 0, man
+    assert len(man["provedor"]["comparacao"]) == 1
+    gen = json.loads((saida / "generativo" / "manifesto.json").read_text(encoding="utf-8"))
+    assert len(gen["provedores"]) == 2
+
+
+def test_comparacao_padrao_ollama():
+    assert integracao.COMPARACAO_PADRAO["ollama"] == ["qwen2.5:7b-instruct"]
+    assert "openai" not in integracao.COMPARACAO_PADRAO  # pagos: só o principal, salvo --comparar

@@ -172,6 +172,10 @@ PADROES_REPRODUCAO = {
     "openai_compatible": (None, "local", None),
     "offline": ("contingencia", "offline", None),
 }
+# modelos de comparação padrão (uma coluna a mais nas tabelas do generativo); --comparar/--sem-comparacao alteram
+COMPARACAO_PADRAO = {
+    "ollama": ["qwen2.5:7b-instruct"],
+}
 
 
 def mascarar(texto: str, segredos: Iterable[str]) -> str:
@@ -300,7 +304,7 @@ def reproduzir(provedor: str, api_key: str | None = None, *, modelo: str | None 
                config_preditivo: str | Path = "configs/preditivo_full.yaml", refazer_preditivo: bool = False,
                n_por_estrato: int = 3, semente_amostra: int = 20261128, saida: str | Path | None = None,
                mapa: str | Path | None = None, ignorar_trava: bool = False, etapa_preditiva=None,
-               log=print) -> tuple[int, dict]:
+               comparar: list[str] | None = None, log=print) -> tuple[int, dict]:
     """Executa o experimento inteiro e devolve (código de saída, manifesto consolidado).
 
     Códigos: 0 = tudo gerado e conferido; 1 = conferência encontrou problemas; 2 = erro de execução.
@@ -334,6 +338,18 @@ def reproduzir(provedor: str, api_key: str | None = None, *, modelo: str | None 
         sob["PROTEA_SEED"] = os.environ.get("PROTEA_SEED") or "20261128"
         g = Gerador(carregar_config(sobrescrever=sob))
         log(f"[provedores] texto: {g.ptxt.nome} {g.ptxt.modelo}; imagem: {g.pimg.nome} {g.pimg.modelo} ({motivo_img})")
+        # modelos de comparação (mesmo provedor e mesma imagem; uma coluna por modelo nas tabelas)
+        if comparar is None:
+            comparar = list(COMPARACAO_PADRAO.get(provedor, []))
+        geradores = [g]
+        for m in comparar:
+            if not m or m == g.ptxt.modelo:
+                continue
+            sob_c, _ = escolher_provedores(provedor, chave, m, base_url, provedor_imagem, modelo_imagem)
+            sob_c["PROTEA_SEED"] = sob["PROTEA_SEED"]
+            gc = Gerador(carregar_config(sobrescrever=sob_c))
+            geradores.append(gc)
+            log(f"[provedores] comparação: {gc.ptxt.nome} {gc.ptxt.modelo}")
         # 1-2. preditivo: rodada + exportação (reutilizada quando concluída com o mesmo config_hash)
         t0 = time.perf_counter()
         pred = (etapa_preditiva or etapa_preditiva_reproducao)(config_preditivo, refazer_preditivo, ignorar_trava, log)
@@ -344,7 +360,7 @@ def reproduzir(provedor: str, api_key: str | None = None, *, modelo: str | None 
         # 3-4. generativo: experimento + exportação (tabelas, figuras, exemplos, valores e manifesto)
         t0 = time.perf_counter()
         dir_gen = saida / "generativo"
-        executar_experimento(predicoes, None, n_por_estrato, semente_amostra, dir_gen, [g],
+        executar_experimento(predicoes, None, n_por_estrato, semente_amostra, dir_gen, geradores,
                              provisorio=not definitivo, comando=" ".join(sys.argv))
         tempos["generativo_s"] = round(time.perf_counter() - t0, 1)
         # 5. conferências automáticas das saídas exigidas
@@ -367,6 +383,7 @@ def reproduzir(provedor: str, api_key: str | None = None, *, modelo: str | None 
             "codigo": {"protea_m": __version__, "git_commit": _commit_git(raiz), "python": platform.python_version(),
                        "plataforma": platform.platform()},
             "provedor": {"escolhido": provedor, "texto": g.ptxt.descricao(), "imagem": g.pimg.descricao(),
+                         "comparacao": [x.ptxt.descricao() for x in geradores[1:]],
                          "escolha_imagem": motivo_img,
                          "api_key": "fornecida (mascarada)" if chave else "não fornecida"},
             "sementes": {"geracao": int(sob["PROTEA_SEED"]), "amostra": semente_amostra,

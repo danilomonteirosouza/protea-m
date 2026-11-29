@@ -72,7 +72,8 @@ def _cmd_reproduzir(a):
                             provedor_imagem=a.provedor_imagem, modelo_imagem=a.modelo_imagem,
                             config_preditivo=a.config_preditivo, refazer_preditivo=a.refazer_preditivo,
                             n_por_estrato=a.n_por_estrato, semente_amostra=a.semente_amostra, saida=a.saida,
-                            mapa=a.mapa, ignorar_trava=a.ignorar_trava)
+                            mapa=a.mapa, ignorar_trava=a.ignorar_trava,
+                            comparar=[] if a.sem_comparacao else a.comparar)
     sys.exit(codigo)
 
 
@@ -146,6 +147,10 @@ def main(argv=None):
     p.add_argument("--mapa", help="mapa de placeholders (padrão: ../../coordenacao/MAPA_PLACEHOLDERS.yaml)")
     p.add_argument("--ignorar-trava", action="store_true",
                    help="não abortar quando outra rodada preditiva parece estar em andamento")
+    p.add_argument("--comparar", nargs="*", default=None,
+                   help="modelos de texto de comparação no mesmo provedor (padrão ollama: qwen2.5:7b-instruct; "
+                        "demais provedores: nenhum)")
+    p.add_argument("--sem-comparacao", action="store_true", help="executa só o modelo principal")
     p.set_defaults(f=_cmd_reproduzir)
 
     p = sub.add_parser("clinico", help="validação clínica")
