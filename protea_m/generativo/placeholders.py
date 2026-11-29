@@ -2,10 +2,10 @@
 
 O relatório só AJUDA a substituição manual: não altera nenhum arquivo da tese.
 
-Formato do mapa (versão 1, proposto pelo GENERATIVO; produzido pelo agente TESE)::
+Formato do mapa (versão 1; gerado a partir das fontes LaTeX da tese)::
 
     versao: 1
-    raiz_tese: overleaf_cache/67cf33a814ac0e1ee4b1e3fd   # relativa à pasta do mapa/.. (protea-m/); opcional
+    raiz_tese: tese                                   # pasta das fontes LaTeX, relativa à pasta do mapa/..; opcional
     placeholders:
       - id: gen_R                                  # identificador único
         arquivo: textuais/Resultados.tex           # relativo à raiz da tese
@@ -62,7 +62,7 @@ def gerar_relatorio(mapa: str | Path, diretorios: dict[str, str | Path], destino
     if not mapa.exists():
         destino.parent.mkdir(parents=True, exist_ok=True)
         destino.write_text(f"# Mapa de placeholders\n\nMapa ainda não disponível: `{mapa}`.\n"
-                           "O agente TESE produz `coordenacao/MAPA_PLACEHOLDERS.yaml` (formato em "
+                           "Use `configs/mapa_placeholders.yaml` ou `--mapa` (formato em "
                            "`protea_m/generativo/placeholders.py`).\n", encoding="utf-8")
         return {"mapa": False, "total": 0, "preenchidos": 0, "pendentes": 0}
     d = yaml.safe_load(mapa.read_text(encoding="utf-8")) or {}

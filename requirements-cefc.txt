@@ -1,0 +1,12 @@
+# PROTEA-M - optional dependencies to re-run the CEFC stage from scratch (--refazer-preditivo).
+# Not needed to reproduce the thesis with `python -m protea_m reproduzir`, which reuses the committed
+# predictive results in resultados_tese/preditivo/.
+#
+#   pip install -r requirements-cefc.txt
+#
+# The CEFC implementation itself is the `dependable_xai` package v0.25.24 (code of the CEFC article). It is
+# not on PyPI: put its source on the import path, e.g.
+#   export PYTHONPATH=/path/to/dependable_xai/src:$PYTHONPATH          (Linux/macOS)
+#   $env:PYTHONPATH = "C:\path\to\dependable_xai\src;$env:PYTHONPATH"   (Windows PowerShell)
+lime==0.2.0.1
+shap==0.50.0

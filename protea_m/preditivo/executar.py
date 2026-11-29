@@ -36,6 +36,12 @@ def dir_saida(cfg: dict) -> Path:
 
 
 def caminho_dados(cfg: dict) -> Path:
+    """Base MARSOCH: ``PROTEA_MARSOCH_CSV`` (ex.: /data no Code Ocean) ou o caminho da configuração.
+
+    A variável muda só o local do arquivo, não o hash da configuração; a integridade é conferida pelo
+    SHA-256 da base registrado no manifesto."""
+    if os.environ.get("PROTEA_MARSOCH_CSV"):
+        return Path(os.environ["PROTEA_MARSOCH_CSV"]).resolve()
     return (RAIZ_REPO / cfg["dados"]).resolve()
 
 

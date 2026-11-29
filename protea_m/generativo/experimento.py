@@ -15,6 +15,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import os
 import platform
 import random
 import shutil
@@ -32,7 +33,7 @@ from .pipeline import Gerador
 from .validacao import CONDICOES, ROTULO_CONDICAO
 
 RAIZ = Path(__file__).resolve().parents[2]
-MARSOCH = RAIZ.parent / "marsoch" / "v2" / "marsoch_v2.csv"
+MARSOCH = Path(os.environ.get("PROTEA_MARSOCH_CSV") or RAIZ.parent / "marsoch" / "v2" / "marsoch_v2.csv")
 SAIDA_PADRAO = RAIZ / "resultados_tese" / "generativo"
 
 

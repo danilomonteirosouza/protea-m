@@ -5,10 +5,10 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "protea-m"
 dynamic = ["version"]
-description = "PROTEA-M: framework preditivo-generativo de Histórias Sociais para crianças com TEA (código da tese)"
+description = "PROTEA-M: predictive-generative framework of Social Stories for children with ASD (thesis code)"
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "Uso acadêmico restrito" }
+license = { text = "Restricted academic use" }
 dependencies = [
     "numpy>=2.0",
     "pandas>=2.2",

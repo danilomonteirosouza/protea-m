@@ -22,12 +22,16 @@ jobs:
         with:
           python-version: "3.11"
           cache: pip
-          cache-dependency-path: protea-m/pyproject.toml
-      - name: Instalar (sem GPU; extras anthropic e dev)
+          cache-dependency-path: protea-m/requirements.txt
+      - name: Install pinned dependencies (requirements.txt; no GPU)
         working-directory: protea-m
         run: |
           python -m pip install --upgrade pip
-          pip install -e ".[anthropic,dev]"
+          pip install -r requirements.txt
+          pip install -e . --no-deps
+      - name: Check the run script (bash syntax)
+        working-directory: protea-m
+        run: bash -n run && bash -n codeocean/postInstall
       - name: Lint (ruff)
         working-directory: protea-m
         run: ruff check protea_m tests
@@ -36,3 +40,14 @@ jobs:
         env:
           PROTEA_ENV_FILE: /dev/null
         run: pytest -q
+      - name: End-to-end run with the offline provider (./run, reuses the committed predictive results)
+        working-directory: protea-m
+        env:
+          PROTEA_ENV_FILE: /dev/null
+          PROTEA_PROVIDER: offline
+          PROTEA_RESULTS_DIR: /tmp/protea_results
+        run: |
+          ./run --n-por-estrato 1
+          test -f /tmp/protea_results/manifesto.json
+          test -f /tmp/protea_results/RELATORIO_PLACEHOLDERS.md
+          test -f /tmp/protea_results/preditivo/valores.json

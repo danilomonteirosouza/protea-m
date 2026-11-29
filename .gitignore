@@ -8,3 +8,7 @@ resultados_tese/**/cache/
 resultados_tese/**/checkpoints/
 
 *.egg-info/
+resultados_tese/**/logs/
+resultados_tese/*.out
+resultados_tese/preditivo/smoke/
+resultados_tese/preditivo/smoke_execucao.out

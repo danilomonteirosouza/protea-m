@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# PROTEA-M - Code Ocean environment setup. Paste this into the capsule's postInstall script
+# (Environment -> postInstall) on a Python 3.11 starter environment. Versions match requirements.txt.
+set -euo pipefail
+
+python -m pip install --no-cache-dir --upgrade pip
+python -m pip install --no-cache-dir \
+  numpy==2.3.5 pandas==2.2.3 scikit-learn==1.8.0 scipy==1.17.0 matplotlib==3.10.8 PyYAML==6.0.3 \
+  joblib==1.5.3 "threadpoolctl>=3.5" pillow==13.0.0 requests==2.34.2 statsmodels==0.15.0 \
+  anthropic==2.14.0 pytest==9.2.0 ruff==0.17.6
+
+# Optional - local images with SDXL-Turbo (GPU machine with a CUDA starter environment only):
+# python -m pip install --no-cache-dir torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
+# python -m pip install --no-cache-dir diffusers==0.43.0 transformers==5.24.1 accelerate==1.16.0 safetensors==0.8.0
+
+# Optional - local open-source text models with Ollama (large download; GPU recommended):
+# curl -fsSL https://ollama.com/install.sh | sh

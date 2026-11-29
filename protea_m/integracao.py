@@ -58,7 +58,7 @@ class PreditorSimulado:
 
 
 class PreditorOperacao:
-    """Modelo de operação congelado publicado pelo agente PREDITIVO (mesma interface no provisório e no definitivo)."""
+    """Modelo de operação congelado do módulo preditivo (mesma interface no provisório e no definitivo)."""
 
     def __init__(self, diretorio: str | Path | None = None, explicador: str | None = None):
         self.diretorio, self.explicador = diretorio, explicador
@@ -372,7 +372,10 @@ def reproduzir(provedor: str, api_key: str | None = None, *, modelo: str | None 
             problemas.append(f"preditivo: conferência falhou ({type(e).__name__}: {e})")
         problemas += [f"generativo: {p}" for p in verificar_gen(dir_gen)]
         # 6. relatório de placeholders (ajuda a substituição manual; não altera a tese)
-        mapa = Path(mapa) if mapa else raiz.parents[1] / "coordenacao" / "MAPA_PLACEHOLDERS.yaml"
+        if not mapa:  # mapa da tese: cópia de trabalho local ou a versionada em configs/
+            local = raiz.parents[1] / "coordenacao" / "MAPA_PLACEHOLDERS.yaml"
+            mapa = local if local.exists() else raiz / "configs" / "mapa_placeholders.yaml"
+        mapa = Path(mapa)
         rel = gerar_relatorio(mapa, {"preditivo": dir_pred, "generativo": dir_gen, "clinico": saida / "clinico"},
                               saida / "RELATORIO_PLACEHOLDERS.md")
         # 7. manifesto consolidado

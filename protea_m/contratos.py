@@ -1,6 +1,6 @@
 """Contratos de dados entre os módulos do PROTEA-M.
 
-Alterar somente com registro em coordenacao/CONTRATO_TESE_CODIGO.md (seção 3).
+Alterar somente de forma coordenada entre os módulos preditivo e generativo (interface estável).
 """
 from __future__ import annotations
 

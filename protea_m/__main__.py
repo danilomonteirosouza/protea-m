@@ -144,7 +144,7 @@ def main(argv=None):
     p.add_argument("--n-por-estrato", type=int, default=3)
     p.add_argument("--semente-amostra", type=int, default=20261128)
     p.add_argument("--saida", help="pasta de resultados (padrão: resultados_tese)")
-    p.add_argument("--mapa", help="mapa de placeholders (padrão: ../../coordenacao/MAPA_PLACEHOLDERS.yaml)")
+    p.add_argument("--mapa", help="mapa de placeholders (padrão: ../../coordenacao/MAPA_PLACEHOLDERS.yaml ou configs/mapa_placeholders.yaml)")
     p.add_argument("--ignorar-trava", action="store_true",
                    help="não abortar quando outra rodada preditiva parece estar em andamento")
     p.add_argument("--comparar", nargs="*", default=None,
