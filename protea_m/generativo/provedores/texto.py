@@ -113,6 +113,8 @@ class Ollama(ProvedorTexto):
         opcoes: dict[str, Any] = {"seed": int(semente)}
         t = _temperatura(self.cfg)
         opcoes["temperature"] = 0.7 if t is None else t
+        if self.cfg.extra.get("num_gpu") not in (None, ""):
+            opcoes["num_gpu"] = int(self.cfg.extra["num_gpu"])
         corpo = {"model": self.modelo, "stream": False, "options": opcoes,
                  "messages": [{"role": "system", "content": sistema}, {"role": "user", "content": usuario}]}
         modo = self.cfg.extra.get("json_mode", "schema")

@@ -118,6 +118,7 @@ def carregar_config(yaml_path: str | Path | None = None, sobrescrever: dict | No
             "temperatura": _get(env, yt, "PROTEA_LLM_TEMPERATURE", "temperatura", None),
             "json_mode": str(_get(env, yt, "PROTEA_LLM_JSON_MODE", "json_mode",
                                   "schema" if pt in ("openai", "ollama") else "object")),
+            "num_gpu": _get(env, yt, "PROTEA_LLM_NUM_GPU", "num_gpu", None),  # Ollama: 0 = só CPU
         },
     )
     pi = str(_get(env, yi, "PROTEA_IMG_PROVIDER", "provedor", "offline")).lower()
