@@ -1,0 +1,39 @@
+{
+  "titulo": "Seguro na Chuva",
+  "quadros": [
+    {
+      "texto": "Percebe alerta, vai para adulto.",
+      "tipo": "descritivo",
+      "cena": "A criança vê o sinal de alerta e corre para o adulto.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Pega mochila, vai com adulto.",
+      "tipo": "descritivo",
+      "cena": "A criança pega a mochila e segura a mão do adulto que a leva para fora.",
+      "passos": [
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Não se aproxima da água.",
+      "tipo": "orientacao",
+      "cena": "A criança fica longe da área marcada como alagada.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Abraça o objeto.",
+      "tipo": "autorregulacao",
+      "cena": "A criança abraça o objeto de conforto, sentada no ponto seguro.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

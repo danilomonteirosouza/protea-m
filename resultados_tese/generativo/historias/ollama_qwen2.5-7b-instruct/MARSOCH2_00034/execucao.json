@@ -1,0 +1,201 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00034",
+    "kappa": "PM-73D6F6DB46A173CE",
+    "nivel_previsto": 6,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 5,
+    "conservador": true,
+    "n_tentativas": 3,
+    "valido_primeira": false,
+    "contingencia": true,
+    "tempo_roteiro_s": 255.316,
+    "tempo_imagem_s": 0.041,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "vii",
+        "viii"
+      ],
+      [
+        "vii"
+      ],
+      [
+        "vii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 805171735,
+      "tempo_s": 120.09584860000177,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii",
+        "viii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 1: passo 2 indicado, mas não mostrado na cena"
+        ],
+        "viii": [
+          "hs_restricao_visual: ['piscando']"
+        ]
+      },
+      "resposta": {
+        "titulo": "Seguro com a Nossa Família",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A casa está calma. Na sala, uma placa com um símbolo de água vermelha piscando suavemente. A criança está brincando com um brinquedo e vê a placa. Ela para de brincar e olha para a placa.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "O adulto está ao lado da criança. Ele segura uma mochila de emergência com um objeto de conforto dentro. A criança caminha até o adulto, que estende a mão com a mochila.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "O adulto e a criança estão em um ponto seguro, longe de uma área alagada. A água está em um nível elevado, mas o ponto seguro tem um terreno mais alto. O adulto segura a mão da criança.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "O adulto e a criança estão sentados no ponto seguro. O adulto segura a mão da criança e ajuda-a a respirar devagar. A criança abraça o objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 805171736,
+      "tempo_s": 70.7170974999899,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 1: passo 2 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Seguro com o Adulto",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "Sirene da defesa civil e celular com aviso visual calmo na parede. Pode-se ver a criança parada, olhando para o aviso.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "Adulto segurando a mão da criança, que está segurando a mochila de emergência. A mochila contém o objeto de conforto.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "Área alagada com faixa amarela e sinalização 'Área perigosa - longe'. Criança e adulto parados perto da faixa.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "Ponto seguro com adultos e crianças segurando-se uns nos outros. Criança com o objeto de conforto em seus braços, respirando devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 3,
+      "semente": 805171737,
+      "tempo_s": 64.48876039999595,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 4: passo 6 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Seguro com o Adulto",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A sirene da defesa civil soa, e o adulto segura a criança, que olha para ele.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mochila de emergência, e o adulto segura a mão da criança ao caminharem para o carro.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "O adulto aponta para a água que subiu e diz: 'Fique longe da água.'",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "A criança abraça o objeto de conforto, e o adulto abafa os sons altos. Ela respira devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 2.0000006770715117e-06,
+    "modo": "offline"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: pictogramas simples de contorno preto sobre fundo branco, com a palavra escrita; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 3 linhas, 5 quadros numerados da esquerda para a direita e de cima para baixo; a última célula fica vazia.\nQuadro 1: A casa está silenciosa. Um celular vibra e exibe um símbolo de água vermelha. O adulto olha para o celular..\nQuadro 2: O adulto segura uma mochila pequena preta e branca com o símbolo de um coelho..\nQuadro 3: A criança segura a mão do adulto, que a conduz pela porta da casa..\nQuadro 4: A área alagada está marcada com um sinal vermelho. O adulto e a criança estão longe dela..\nQuadro 5: O adulto e a criança estão sentados em um sofá confortável. O adulto oferece a criança um brinquedo de pelúcia..\nTexto do quadro 1, abaixo da imagem: \"alerta\".\nTexto do quadro 2, abaixo da imagem: \"mochila\".\nTexto do quadro 3, abaixo da imagem: \"mão\".\nTexto do quadro 4, abaixo da imagem: \"longe\".\nTexto do quadro 5, abaixo da imagem: \"respirar\".",
+  "estilo": "pictogramas simples de contorno preto sobre fundo branco, com a palavra escrita; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 3,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      },
+      {
+        "quadro": 4,
+        "linha": 2,
+        "coluna": 2
+      },
+      {
+        "quadro": 5,
+        "linha": 3,
+        "coluna": 1
+      }
+    ],
+    "celulas_vazias": [
+      {
+        "linha": 3,
+        "coluna": 2
+      }
+    ]
+  },
+  "cenas": [
+    "A casa está silenciosa. Um celular vibra e exibe um símbolo de água vermelha. O adulto olha para o celular.",
+    "O adulto segura uma mochila pequena preta e branca com o símbolo de um coelho.",
+    "A criança segura a mão do adulto, que a conduz pela porta da casa.",
+    "A área alagada está marcada com um sinal vermelho. O adulto e a criança estão longe dela.",
+    "O adulto e a criança estão sentados em um sofá confortável. O adulto oferece a criança um brinquedo de pelúcia."
+  ],
+  "textos": [
+    "alerta",
+    "mochila",
+    "mão",
+    "longe",
+    "respirar"
+  ],
+  "titulo": "Seguro no Lugar Certo",
+  "imprimir_texto": true,
+  "estilo_en": "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}

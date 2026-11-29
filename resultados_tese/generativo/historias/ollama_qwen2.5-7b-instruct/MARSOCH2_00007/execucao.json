@@ -1,0 +1,65 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00007",
+    "kappa": "PM-FB01BCFF321DCCC2",
+    "nivel_previsto": 3,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 2,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 57.64,
+    "tempo_imagem_s": 0.019,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1852783302,
+      "tempo_s": 57.63737910000782,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro e Calmo",
+        "quadros": [
+          {
+            "texto": "Alerta, adulto, mochila, mão",
+            "tipo": "descritivo",
+            "cena": "A criança está na sala, brincando. Pode ver uma placa com o alerta da defesa civil. O adulto está sentado no sofá. Mostra a mochila de emergência ao lado do adulto.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Perto, longe",
+            "tipo": "orientacao",
+            "cena": "A área alagada está marcada com uma faixa amarela. A água está se aproximando.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar devagar",
+            "tipo": "autorregulacao",
+            "cena": "O ponto seguro é o sofá do adulto. A criança está abraçando o objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 2.2999884095042944e-06,
+    "modo": "offline"
+  }
+}

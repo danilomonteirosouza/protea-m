@@ -1,0 +1,32 @@
+{
+  "titulo": "Seguro e Calmo",
+  "quadros": [
+    {
+      "texto": "Alerta, adulto, mochila, mão",
+      "tipo": "descritivo",
+      "cena": "Placa vermelha com símbolo de água. Sirene da defesa civil toca. Adulto segura mochila com objeto de conforto. Criança segura mão do adulto.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Mãos longe",
+      "tipo": "orientacao",
+      "cena": "Área alagada marcada com faixa amarela. Água ao fundo. Criança segura mão do adulto.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Abraçar objeto",
+      "tipo": "autorregulacao",
+      "cena": "Ponto seguro com barraca. Criança abraça objeto de conforto. Adulto ao lado.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

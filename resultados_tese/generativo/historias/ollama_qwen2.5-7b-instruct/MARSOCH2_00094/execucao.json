@@ -1,0 +1,65 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00094",
+    "kappa": "PM-2D620B3CD9A2DDC0",
+    "nivel_previsto": 2,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 1,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 56.09,
+    "tempo_imagem_s": 0.018,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2818176232,
+      "tempo_s": 56.08770259999437,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Siga ao Adulto",
+        "quadros": [
+          {
+            "texto": "Alerta e mochila, adulto junto.",
+            "tipo": "descritivo",
+            "cena": "A criança vê um alerta visual calmo na parede. O adulto está perto, segurando uma mochila de emergência.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Fique longe da água.",
+            "tipo": "orientacao",
+            "cena": "Área alagada com sinalização. A água está na altura dos joelhos.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respire devagar, abrace o conforto.",
+            "tipo": "autorregulacao",
+            "cena": "Ponto seguro, adulto e criança abraçados. Criança segurando o objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 1.800013706088066e-06,
+    "modo": "offline"
+  }
+}

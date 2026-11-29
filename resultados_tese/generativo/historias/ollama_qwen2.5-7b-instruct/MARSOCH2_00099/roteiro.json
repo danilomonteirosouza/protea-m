@@ -1,0 +1,32 @@
+{
+  "titulo": "Ir para o Lugar Seguro",
+  "quadros": [
+    {
+      "texto": "Alerta e mochila.",
+      "tipo": "descritivo",
+      "cena": "A criança está na sala, quando vê a placa com o alerta. O adulto está perto, com a mochila de emergência na mão.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Fique longe da água.",
+      "tipo": "orientacao",
+      "cena": "A água está alagando a rua. O adulto segura a mão da criança, que está segura no colo.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respire devagar.",
+      "tipo": "autorregulacao",
+      "cena": "A criança e o adulto estão sentados no sofá, respirando devagar. O objeto de conforto está no colo da criança.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

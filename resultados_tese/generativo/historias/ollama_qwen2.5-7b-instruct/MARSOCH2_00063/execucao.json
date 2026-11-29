@@ -1,0 +1,131 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00063",
+    "kappa": "PM-9F4D31718610D2FA",
+    "nivel_previsto": 3,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 3,
+    "conservador": false,
+    "n_tentativas": 2,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 142.511,
+    "tempo_imagem_s": 0.018,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "iii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2854910310,
+      "tempo_s": 81.97584009999991,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "iii"
+      ],
+      "detalhes": {
+        "iii": [
+          "quadro 1: 6 palavras (limite 5)",
+          "quadro 2: 6 palavras (limite 5)"
+        ]
+      },
+      "resposta": {
+        "titulo": "Fugindo da Água Alta",
+        "quadros": [
+          {
+            "texto": "Percebe o alerta, vai ao adulto.",
+            "tipo": "descritivo",
+            "cena": "A criança vê o sinal de alerta vermelho e corre para o adulto de referência.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pega a mochila, segura a mão.",
+            "tipo": "descritivo",
+            "cena": "A criança encontra a mochila de emergência e segura a mão do adulto.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Não se aproxime da água.",
+            "tipo": "orientacao",
+            "cena": "A área alagada está marcada com fita e a água sobe, o adulto e a criança estão afastados dela.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Abraça o objeto de conforto.",
+            "tipo": "autorregulacao",
+            "cena": "A criança está em um ponto seguro, abraçando o objeto de conforto com o adulto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 2854910311,
+      "tempo_s": 60.534413900008076,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro na Chuva",
+        "quadros": [
+          {
+            "texto": "Percebe alerta, vai para adulto.",
+            "tipo": "descritivo",
+            "cena": "A criança vê o sinal de alerta e corre para o adulto.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pega mochila, vai com adulto.",
+            "tipo": "descritivo",
+            "cena": "A criança pega a mochila e segura a mão do adulto que a leva para fora.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Não se aproxima da água.",
+            "tipo": "orientacao",
+            "cena": "A criança fica longe da área marcada como alagada.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Abraça o objeto.",
+            "tipo": "autorregulacao",
+            "cena": "A criança abraça o objeto de conforto, sentada no ponto seguro.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 1.7999991541728377e-06,
+    "modo": "offline"
+  }
+}

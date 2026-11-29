@@ -1,0 +1,46 @@
+{
+  "titulo": "Seguro no Lugar Certo",
+  "quadros": [
+    {
+      "texto": "alerta",
+      "tipo": "descritivo",
+      "cena": "A casa está silenciosa. Um celular vibra e exibe um símbolo de água vermelha. O adulto olha para o celular.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "mochila",
+      "tipo": "descritivo",
+      "cena": "O adulto segura uma mochila pequena preta e branca com o símbolo de um coelho.",
+      "passos": [
+        3
+      ]
+    },
+    {
+      "texto": "mão",
+      "tipo": "descritivo",
+      "cena": "A criança segura a mão do adulto, que a conduz pela porta da casa.",
+      "passos": [
+        4
+      ]
+    },
+    {
+      "texto": "longe",
+      "tipo": "orientacao",
+      "cena": "A área alagada está marcada com um sinal vermelho. O adulto e a criança estão longe dela.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "respirar",
+      "tipo": "autorregulacao",
+      "cena": "O adulto e a criança estão sentados em um sofá confortável. O adulto oferece a criança um brinquedo de pelúcia.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

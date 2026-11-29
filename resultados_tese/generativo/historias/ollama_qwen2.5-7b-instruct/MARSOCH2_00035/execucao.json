@@ -1,0 +1,187 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00035",
+    "kappa": "PM-15390E83755B5E3B",
+    "nivel_previsto": 5,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 5,
+    "conservador": false,
+    "n_tentativas": 3,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 218.256,
+    "tempo_imagem_s": 0.023,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "vii"
+      ],
+      [
+        "iii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 3019419220,
+      "tempo_s": 85.53518110000005,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 1: passo 2 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Ficar Seguro",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A menina vê uma placa com um símbolo de água subindo e um aviso sonoro no celular.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A menina vê sua mochila de emergência pronta na mesa e segura a mão do adulto.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "A menina fica longe da janela onde a água já começou a subir.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "A menina está em um lugar seguro, segurando seu objeto de conforto e respirando devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 3019419221,
+      "tempo_s": 62.15713350000442,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "iii"
+      ],
+      "detalhes": {
+        "iii": [
+          "quadro 4: 2 palavras (limite 1)"
+        ]
+      },
+      "resposta": {
+        "titulo": "Segurança na Inundação",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança está brincando no quintal quando vê o adulto olhando para uma placa com o símbolo de água alta. O adulto está perto.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança vê a mochila de emergência do adulto na mesa da sala. Ela caminha até o adulto, segurando sua mão.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "A área alagada está marcada com um sinal amarelo. O adulto está a uma certa distância da água, segurando a mão da criança.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "ponto seguro",
+            "tipo": "autorregulacao",
+            "cena": "A criança está abraçando seu objeto de conforto em um sofá do living. O adulto está sentado ao lado, segurando a mão da criança.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 3,
+      "semente": 3019419222,
+      "tempo_s": 70.55736440001056,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Segurança na Inundação",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A sirene da defesa civil toca. O adulto está perto da criança, olhando para um aviso visual calmo na parede.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança vai até o adulto, que segura a mochila de emergência. Juntos, vão até a escada, segurando-se pela mão.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "O adulto aponta para a área marcada como alagada. Ele diz: 'Fique longe da água.'",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "O adulto e a criança estão no ponto seguro, respirando devagar e abraçando o objeto de conforto. O adulto segura o abafador.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 1.3999961083754897e-06,
+    "modo": "offline"
+  }
+}

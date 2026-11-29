@@ -1,0 +1,65 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00099",
+    "kappa": "PM-8324F9F4011D714E",
+    "nivel_previsto": 1,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 1,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 108.347,
+    "tempo_imagem_s": 0.252,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 3791092597,
+      "tempo_s": 108.33915400000114,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Ir para o Lugar Seguro",
+        "quadros": [
+          {
+            "texto": "Alerta e mochila.",
+            "tipo": "descritivo",
+            "cena": "A criança está na sala, quando vê a placa com o alerta. O adulto está perto, com a mochila de emergência na mão.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Fique longe da água.",
+            "tipo": "orientacao",
+            "cena": "A água está alagando a rua. O adulto segura a mão da criança, que está segura no colo.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respire devagar.",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto estão sentados no sofá, respirando devagar. O objeto de conforto está no colo da criança.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 2.0000006770715117e-06,
+    "modo": "offline"
+  }
+}

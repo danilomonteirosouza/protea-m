@@ -1,0 +1,19 @@
+{
+  "id": "MARSOCH2_00063",
+  "nivel_previsto": 3,
+  "p_calibrada": [
+    0.00040998918044110664,
+    7.363188656078612e-05,
+    0.9883993279128344,
+    0.010214387345852838,
+    0.00019981814393851791,
+    0.00038796227869859366,
+    0.00031488325167366077
+  ],
+  "f_binaria": 0.0009026636743107723,
+  "pred_binaria": 0,
+  "decisao_cefc": "EXPLICAR",
+  "explicador": "finite_difference",
+  "top3": [],
+  "versao_modelo": "arquivo:predicoes_teste.csv"
+}

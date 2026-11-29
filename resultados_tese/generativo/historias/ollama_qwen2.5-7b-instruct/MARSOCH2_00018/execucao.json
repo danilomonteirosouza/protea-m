@@ -1,0 +1,79 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00018",
+    "kappa": "PM-691D8D63FE91BFF4",
+    "nivel_previsto": 7,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 6,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 115.978,
+    "tempo_imagem_s": 0.025,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1432515076,
+      "tempo_s": 115.975133800006,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro no Lugar Certo",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A casa está silenciosa. Um celular vibra e exibe um símbolo de água vermelha. O adulto olha para o celular.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "O adulto segura uma mochila pequena preta e branca com o símbolo de um coelho.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "mão",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mão do adulto, que a conduz pela porta da casa.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "A área alagada está marcada com um sinal vermelho. O adulto e a criança estão longe dela.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "O adulto e a criança estão sentados em um sofá confortável. O adulto oferece a criança um brinquedo de pelúcia.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 1.7999991541728377e-06,
+    "modo": "offline"
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "provisorio": true,
+  "data": "2026-11-29T09:04:36+00:00",
+  "comando": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\protea_m\\__main__.py experimento --predicoes resultados_tese/preditivo/smoke/predicoes_teste.csv --explicador finite_difference --n-por-estrato 1 --provisorio --provedores-texto ollama:qwen2.5:7b-instruct",
+  "tempo_execucao_s": 1868.3,
+  "codigo": {
+    "protea_m": "2.0.0.dev0",
+    "python": "3.11.9",
+    "plataforma": "Windows-10-10.0.26200-SP0",
+    "bibliotecas": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "pyyaml": "6.0.4",
+      "pillow": "13.0.0",
+      "requests": "2.34.2",
+      "torch": "2.14.1+cu126",
+      "diffusers": "0.43.0",
+      "transformers": "5.24.1",
+      "accelerate": "1.16.0",
+      "scipy": "1.17.0",
+      "statsmodels": "0.15.0",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "provedores": [
+    {
+      "slug": "ollama_qwen2.5-7b-instruct",
+      "configuracao": {
+        "texto": {
+          "provedor": "ollama",
+          "modelo": "qwen2.5:7b-instruct",
+          "base_url": "http://localhost:11434",
+          "timeout": 600.0,
+          "extra": {
+            "temperatura": 0.7,
+            "json_mode": "schema",
+            "num_gpu": "0"
+          },
+          "api_key_configurada": false
+        },
+        "imagem": {
+          "provedor": "offline",
+          "modelo": "renderizador-pil",
+          "base_url": "",
+          "timeout": 300.0,
+          "extra": {
+            "tamanho": "1024x1536",
+            "modo": "pagina",
+            "passos": 2,
+            "guidance": 0.0,
+            "traduzir": "nao",
+            "response_format": null,
+            "cpu_offload": false
+          },
+          "api_key_configurada": false
+        },
+        "semente": 20261128,
+        "max_tentativas": 3,
+        "idioma": "pt-BR",
+        "cenario": "inundacao"
+      },
+      "texto": {
+        "provedor": "ollama",
+        "modelo": "qwen2.5:7b-instruct",
+        "versao": "digest=845dbda0ea48;ollama=0.40.19",
+        "base_url": "http://localhost:11434"
+      },
+      "imagem": {
+        "provedor": "offline",
+        "modelo": "renderizador-pil",
+        "versao": "renderizador-pil-1.0",
+        "modo": "quadros",
+        "base_url": "",
+        "tamanho": "1024x1536"
+      }
+    }
+  ],
+  "provedor_principal": "ollama_qwen2.5-7b-instruct",
+  "cenario": {
+    "id": "inundacao",
+    "versao": "1.0",
+    "hash": "3114dd490140"
+  },
+  "idioma": "pt-BR",
+  "entradas": {
+    "predicoes": "resultados_tese\\preditivo\\smoke\\predicoes_teste.csv",
+    "predicoes_sha256": "028173fd38e62ff43d45a475b9c261f8012bd77c1a86cf092c3b064bdf3bd5db",
+    "explicador": "finite_difference",
+    "marsoch": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\marsoch\\v2\\marsoch_v2.csv",
+    "marsoch_sha256": "d049c006a7b1a201cc76f7d3d488fe95b0d01358748f2c9dcdeea869a6e6606e"
+  },
+  "amostra": {
+    "semente": 20261128,
+    "n_por_estrato": 1,
+    "ids": [
+      "MARSOCH2_00099",
+      "MARSOCH2_00002",
+      "MARSOCH2_00094",
+      "MARSOCH2_00040",
+      "MARSOCH2_00007",
+      "MARSOCH2_00063",
+      "MARSOCH2_00073",
+      "MARSOCH2_00036",
+      "MARSOCH2_00069",
+      "MARSOCH2_00035",
+      "MARSOCH2_00034",
+      "MARSOCH2_00042",
+      "MARSOCH2_00018",
+      "MARSOCH2_00065"
+    ],
+    "estratos": {
+      "1|ABSTER": 1,
+      "1|EXPLICAR": 1,
+      "2|ABSTER": 1,
+      "2|EXPLICAR": 1,
+      "3|ABSTER": 1,
+      "3|EXPLICAR": 1,
+      "4|ABSTER": 1,
+      "4|EXPLICAR": 1,
+      "5|ABSTER": 1,
+      "5|EXPLICAR": 1,
+      "6|ABSTER": 1,
+      "6|EXPLICAR": 1,
+      "7|ABSTER": 1,
+      "7|EXPLICAR": 1
+    }
+  },
+  "exemplos": {
+    "hs_presimbolica": {
+      "id": "MARSOCH2_00002",
+      "kappa": "PM-616B468764AC732A",
+      "nivel_previsto": 1,
+      "decisao_cefc": "EXPLICAR",
+      "contingencia": false,
+      "n_tentativas": 1,
+      "especificacao": {
+        "representacao_visual": "fotografias reais do próprio ambiente da criança + objeto de referência concreto apresentado junto",
+        "texto": "sem texto na página: o adulto narra",
+        "acoes_por_instrucao": "1 ação por instrução",
+        "numero_quadros": "3 quadros",
+        "mediacao_adulto": "adulto lê, modela e conduz fisicamente cada passo",
+        "restricoes_ativas": [
+          "auditiva",
+          "visual"
+        ],
+        "reforco_seguranca": false,
+        "quadro_autorregulacao": true,
+        "nivel_efetivo": 1,
+        "formato": "padrão"
+      }
+    },
+    "hs_simbolica": {
+      "id": "MARSOCH2_00035",
+      "kappa": "PM-15390E83755B5E3B",
+      "nivel_previsto": 5,
+      "decisao_cefc": "EXPLICAR",
+      "contingencia": false,
+      "n_tentativas": 3,
+      "especificacao": {
+        "representacao_visual": "fotografias ou desenhos realistas (símbolos concretos: parecem com o que representam)",
+        "texto": "uma palavra-chave por quadro",
+        "acoes_por_instrucao": "até 2 ações por instrução",
+        "numero_quadros": "4 quadros",
+        "mediacao_adulto": "adulto lê e aponta cada quadro; criança observa e imita",
+        "restricoes_ativas": [
+          "auditiva"
+        ],
+        "reforco_seguranca": true,
+        "quadro_autorregulacao": true,
+        "nivel_efetivo": 5,
+        "formato": "padrão"
+      }
+    },
+    "hs_conservadora": {
+      "id": "MARSOCH2_00007",
+      "kappa": "PM-FB01BCFF321DCCC2",
+      "nivel_previsto": 3,
+      "decisao_cefc": "ABSTER",
+      "contingencia": false,
+      "n_tentativas": 1,
+      "especificacao": {
+        "representacao_visual": "fotografias reais do próprio ambiente da criança + objeto de referência concreto apresentado junto",
+        "texto": "sem texto na página: o adulto narra",
+        "acoes_por_instrucao": "1 ação por instrução",
+        "numero_quadros": "3 quadros",
+        "mediacao_adulto": "adulto lê, modela e conduz fisicamente cada passo",
+        "restricoes_ativas": [
+          "auditiva",
+          "visual",
+          "tátil",
+          "vestibular",
+          "oral/olfativa"
+        ],
+        "reforco_seguranca": true,
+        "quadro_autorregulacao": true,
+        "nivel_efetivo": 2,
+        "formato": "conservador"
+      }
+    }
+  },
+  "regra_exemplos": "primeiro id da amostra em cada critério (provedor principal): I–IV+EXPLICAR; V–VII+EXPLICAR; ABSTER"
+}

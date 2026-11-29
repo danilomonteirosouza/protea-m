@@ -1,0 +1,45 @@
+{
+  "vetor": {
+    "hs_representacao_visual": 4,
+    "hs_texto": 2,
+    "hs_acoes_por_instrucao": 3,
+    "hs_numero_quadros": 5,
+    "hs_mediacao_adulto": 2,
+    "hs_restricao_auditiva": 1,
+    "hs_restricao_visual": 0,
+    "hs_restricao_tatil": 0,
+    "hs_restricao_vestibular": 1,
+    "hs_restricao_oral": 0,
+    "hs_reforco_seguranca": 1,
+    "hs_quadro_autorregulacao": 1
+  },
+  "descricao": {
+    "representacao_visual": "ilustrações com frases curtas (linguagem: combinação de símbolos)",
+    "texto": "frase curta por quadro (até 5 palavras)",
+    "acoes_por_instrucao": "até 3 ações por instrução",
+    "numero_quadros": "5 quadros",
+    "mediacao_adulto": "leitura compartilhada: criança acompanha e responde",
+    "restricoes_ativas": [
+      "auditiva",
+      "vestibular"
+    ],
+    "reforco_seguranca": true,
+    "quadro_autorregulacao": true,
+    "nivel_efetivo": 7,
+    "formato": "padrão"
+  },
+  "hs_representacao_visual": 4,
+  "hs_texto": 2,
+  "hs_acoes_por_instrucao": 3,
+  "hs_numero_quadros": 5,
+  "hs_mediacao_adulto": 2,
+  "hs_restricao_auditiva": 1,
+  "hs_restricao_visual": 0,
+  "hs_restricao_tatil": 0,
+  "hs_restricao_vestibular": 1,
+  "hs_restricao_oral": 0,
+  "hs_reforco_seguranca": 1,
+  "hs_quadro_autorregulacao": 1,
+  "nivel_efetivo": 7,
+  "conservador": false
+}

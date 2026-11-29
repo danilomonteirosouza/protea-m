@@ -1,0 +1,32 @@
+{
+  "titulo": "Seguro na Chuva",
+  "quadros": [
+    {
+      "texto": "Alerta, adulto, mochila, mão",
+      "tipo": "descritivo",
+      "cena": "A criança vê a placa com o alerta e corre para o adulto. Ele entrega a mochila e eles saem juntos.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Fique longe da água",
+      "tipo": "orientacao",
+      "cena": "A cena mostra a água subindo ao fundo, o adulto segurando a mão da criança.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respirar devagar",
+      "tipo": "autorregulacao",
+      "cena": "O ponto seguro é um parque com árvores altas. A criança está abraçando o objeto de conforto.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

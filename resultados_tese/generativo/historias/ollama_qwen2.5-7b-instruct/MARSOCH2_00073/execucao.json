@@ -1,0 +1,65 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00073",
+    "kappa": "PM-5EE92320B658D40B",
+    "nivel_previsto": 4,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 3,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 64.075,
+    "tempo_imagem_s": 0.022,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2653705442,
+      "tempo_s": 64.07163710000168,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Segurança no Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "Alerta, adulto, mochila, mão",
+            "tipo": "descritivo",
+            "cena": "A criança está sentada no sofá, olhando para o telefone celular que está tocando. Ao lado dela está o adulto sentado no sofá, segurando a mão da criança. Na mesa ao lado, há uma mochila de emergência pronta.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Fique longe da água",
+            "tipo": "orientacao",
+            "cena": "A água alaga a rua, formando um lago próximo à casa. Uma faixa amarela marca a área perigosa.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Abraça o brinquedo",
+            "tipo": "autorregulacao",
+            "cena": "A criança está sentada no sofá, abraçando seu pelúcio. O adulto está sentado ao lado, segurando a mão da criança.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 1.5999976312741637e-06,
+    "modo": "offline"
+  }
+}

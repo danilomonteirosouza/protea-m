@@ -1,0 +1,217 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00042",
+    "kappa": "PM-BF9BCD598FF8F67D",
+    "nivel_previsto": 6,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 6,
+    "conservador": false,
+    "n_tentativas": 3,
+    "valido_primeira": false,
+    "contingencia": true,
+    "tempo_roteiro_s": 238.996,
+    "tempo_imagem_s": 0.038,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "iii"
+      ],
+      [
+        "vii"
+      ],
+      [
+        "iii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 4177785534,
+      "tempo_s": 108.60466060000181,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "iii"
+      ],
+      "detalhes": {
+        "iii": [
+          "quadro 5: 2 palavras (limite 1)"
+        ]
+      },
+      "resposta": {
+        "titulo": "Ir para o Lugar Seguro",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança vê a placa com o símbolo de água e a sirene sonora do celular. O adulto está perto.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança vê a mochila de emergência pronta. Ela pega o objeto de conforto.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "mão",
+            "tipo": "descritivo",
+            "cena": "A criança e o adulto caminham juntos. A criança segura a mão do adulto.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "A área marcada como alagada está visível. O adulto mostra para a criança ficar longe dela.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "ponto seguro",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto estão no ponto seguro. Ela respira devagar e abraça o objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 4177785535,
+      "tempo_s": 68.81642160000047,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 5: passo 6 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Vamos para o Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança olha para o alerta visual da sirene da defesa civil e avisa o adulto.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança vê a mochila de emergência pronta e a pega.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "mão",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mão do adulto enquanto ele a ajuda a sair da casa.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "O adulto diz: 'Fique longe da água alagada. Ela pode ser perigosa.'",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "A criança respira devagar e segura o objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 3,
+      "semente": 4177785536,
+      "tempo_s": 61.56602679999196,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "iii"
+      ],
+      "detalhes": {
+        "iii": [
+          "quadro 5: 2 palavras (limite 1)"
+        ]
+      },
+      "resposta": {
+        "titulo": "Vamos ao Lugar Seguro",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "Placa com desenho de água na janela e adulto ao lado.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "Adulto segurando mochila de emergência na mão.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "mão",
+            "tipo": "descritivo",
+            "cena": "Adulto segurando criança pela mão.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "Área alagada com sinal de proibição.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "ponto seguro",
+            "tipo": "autorregulacao",
+            "cena": "Criança abraçando objeto de conforto, adulto perto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 1.3999961083754897e-06,
+    "modo": "offline"
+  }
+}

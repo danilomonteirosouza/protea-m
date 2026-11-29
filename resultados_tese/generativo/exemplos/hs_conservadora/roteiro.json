@@ -1,0 +1,32 @@
+{
+  "titulo": "Seguro e Calmo",
+  "quadros": [
+    {
+      "texto": "Alerta, adulto, mochila, mão",
+      "tipo": "descritivo",
+      "cena": "A criança está na sala, brincando. Pode ver uma placa com o alerta da defesa civil. O adulto está sentado no sofá. Mostra a mochila de emergência ao lado do adulto.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Perto, longe",
+      "tipo": "orientacao",
+      "cena": "A área alagada está marcada com uma faixa amarela. A água está se aproximando.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respirar devagar",
+      "tipo": "autorregulacao",
+      "cena": "O ponto seguro é o sofá do adulto. A criança está abraçando o objeto de conforto.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

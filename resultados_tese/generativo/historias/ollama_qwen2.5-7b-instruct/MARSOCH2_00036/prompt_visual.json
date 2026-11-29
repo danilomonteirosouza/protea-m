@@ -1,0 +1,47 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: fotografia realista, com o adulto modelando um gesto convencional (apontar, acenar); cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 4 quadros numerados da esquerda para a direita e de cima para baixo.\nQuadro 1: a criança brinca; um aviso visual calmo (placa com o desenho de água) indica o alerta e a criança para de brincar; a criança vai até o adulto, que está perto e sorri com calma; o adulto mostra que o som real pode ser alto e oferece o abafador de ouvido.\nQuadro 2: a criança pega a mochila de emergência e o objeto de conforto; o adulto segura a mão da criança e os dois caminham juntos até o ponto seguro.\nQuadro 3: o adulto segura a mão da criança, que fica perto, longe da área alagada; a área alagada fica longe, marcada com uma faixa; a criança e o adulto passam longe dela.\nQuadro 4: no ponto seguro, a criança abraça o objeto de conforto e respira devagar, com o adulto ao lado; a criança fica sentada no ponto seguro, com o adulto ao lado, até o sinal de que acabou; o lugar pode ter um cheiro diferente; a criança tem o lanche conhecido na mochila.\nSem texto na página (o adulto narra).",
+  "estilo": "fotografia realista, com o adulto modelando um gesto convencional (apontar, acenar); cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 2,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      },
+      {
+        "quadro": 4,
+        "linha": 2,
+        "coluna": 2
+      }
+    ],
+    "celulas_vazias": []
+  },
+  "cenas": [
+    "a criança brinca; um aviso visual calmo (placa com o desenho de água) indica o alerta e a criança para de brincar; a criança vai até o adulto, que está perto e sorri com calma; o adulto mostra que o som real pode ser alto e oferece o abafador de ouvido",
+    "a criança pega a mochila de emergência e o objeto de conforto; o adulto segura a mão da criança e os dois caminham juntos até o ponto seguro",
+    "o adulto segura a mão da criança, que fica perto, longe da área alagada; a área alagada fica longe, marcada com uma faixa; a criança e o adulto passam longe dela",
+    "no ponto seguro, a criança abraça o objeto de conforto e respira devagar, com o adulto ao lado; a criança fica sentada no ponto seguro, com o adulto ao lado, até o sinal de que acabou; o lugar pode ter um cheiro diferente; a criança tem o lanche conhecido na mochila"
+  ],
+  "textos": [
+    "O alerta avisa da água.",
+    "As crianças pegam a mochila.",
+    "Eu fico perto do adulto.",
+    "Respirar devagar me acalma."
+  ],
+  "titulo": "Quando a água sobe, eu vou ao ponto seguro",
+  "imprimir_texto": false,
+  "estilo_en": "realistic photograph, adult modeling a conventional gesture such as pointing; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}

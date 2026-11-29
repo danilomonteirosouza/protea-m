@@ -1,0 +1,46 @@
+{
+  "titulo": "Ficar Longe da Água",
+  "quadros": [
+    {
+      "texto": "Alerta, adulto",
+      "tipo": "descritivo",
+      "cena": "Sirene da defesa civil e placa com desenho de água. Criança olha para adulto.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Mochila",
+      "tipo": "descritivo",
+      "cena": "Criança pega mochila de emergência. Adulto observa.",
+      "passos": [
+        3
+      ]
+    },
+    {
+      "texto": "Mãos",
+      "tipo": "descritivo",
+      "cena": "Criança segura mão do adulto. Ambos caminham.",
+      "passos": [
+        4
+      ]
+    },
+    {
+      "texto": "Não perto água",
+      "tipo": "orientacao",
+      "cena": "Área alagada com sinalização proibitiva. Criança e adulto parados longe.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respirar devagar",
+      "tipo": "autorregulacao",
+      "cena": "Ponto seguro com objeto de conforto. Criança abraça o objeto. Adulto observa.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00069",
+    "kappa": "PM-DD41FDEBDBC1A131",
+    "nivel_previsto": 5,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 4,
+    "conservador": true,
+    "n_tentativas": 2,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 142.217,
+    "tempo_imagem_s": 0.025,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "vii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 387578836,
+      "tempo_s": 83.67148249999445,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 1: passo 3 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Seguro na Chuva",
+        "quadros": [
+          {
+            "texto": "Alerta e adulto.",
+            "tipo": "descritivo",
+            "cena": "Placa com aviso de inundação. Sirene da defesa civil. Adulto segurando criança.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Fique longe da água.",
+            "tipo": "orientacao",
+            "cena": "Área alagada com círculo vermelho. Adulto segurando mão da criança.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respire devagar.",
+            "tipo": "autorregulacao",
+            "cena": "Criança sentada no ponto seguro. Pais abraçando criança.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 387578837,
+      "tempo_s": 58.54102360000252,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro e Calmo",
+        "quadros": [
+          {
+            "texto": "Alerta, adulto, mochila, mão",
+            "tipo": "descritivo",
+            "cena": "Placa vermelha com símbolo de água. Sirene da defesa civil toca. Adulto segura mochila com objeto de conforto. Criança segura mão do adulto.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Mãos longe",
+            "tipo": "orientacao",
+            "cena": "Área alagada marcada com faixa amarela. Água ao fundo. Criança segura mão do adulto.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Abraçar objeto",
+            "tipo": "autorregulacao",
+            "cena": "Ponto seguro com barraca. Criança abraça objeto de conforto. Adulto ao lado.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 1.2999953469261527e-06,
+    "modo": "offline"
+  }
+}

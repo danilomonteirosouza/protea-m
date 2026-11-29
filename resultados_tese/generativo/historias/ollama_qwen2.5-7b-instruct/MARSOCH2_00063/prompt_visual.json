@@ -1,0 +1,47 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 4 quadros numerados da esquerda para a direita e de cima para baixo.\nQuadro 1: A criança vê o sinal de alerta e corre para o adulto..\nQuadro 2: A criança pega a mochila e segura a mão do adulto que a leva para fora..\nQuadro 3: A criança fica longe da área marcada como alagada..\nQuadro 4: A criança abraça o objeto de conforto, sentada no ponto seguro..\nSem texto na página (o adulto narra).",
+  "estilo": "fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 2,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      },
+      {
+        "quadro": 4,
+        "linha": 2,
+        "coluna": 2
+      }
+    ],
+    "celulas_vazias": []
+  },
+  "cenas": [
+    "A criança vê o sinal de alerta e corre para o adulto.",
+    "A criança pega a mochila e segura a mão do adulto que a leva para fora.",
+    "A criança fica longe da área marcada como alagada.",
+    "A criança abraça o objeto de conforto, sentada no ponto seguro."
+  ],
+  "textos": [
+    "Percebe alerta, vai para adulto.",
+    "Pega mochila, vai com adulto.",
+    "Não se aproxima da água.",
+    "Abraça o objeto."
+  ],
+  "titulo": "Seguro na Chuva",
+  "imprimir_texto": false,
+  "estilo_en": "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}
