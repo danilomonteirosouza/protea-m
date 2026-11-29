@@ -1,0 +1,47 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 4 quadros numerados da esquerda para a direita e de cima para baixo.\nQuadro 1: A criança está olhando um alerta de chuva forte e corre até o adulto de referência..\nQuadro 2: A criança segura a mochila de emergência e segura a mão do adulto..\nQuadro 3: A área alagada está marcada com faixas vermelhas. A criança e o adulto estão parados a uma distância segura..\nQuadro 4: A criança está no ponto seguro, abraçando o objeto de conforto e respirando devagar..\nSem texto na página (o adulto narra).",
+  "estilo": "fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 2,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      },
+      {
+        "quadro": 4,
+        "linha": 2,
+        "coluna": 2
+      }
+    ],
+    "celulas_vazias": []
+  },
+  "cenas": [
+    "A criança está olhando um alerta de chuva forte e corre até o adulto de referência.",
+    "A criança segura a mochila de emergência e segura a mão do adulto.",
+    "A área alagada está marcada com faixas vermelhas. A criança e o adulto estão parados a uma distância segura.",
+    "A criança está no ponto seguro, abraçando o objeto de conforto e respirando devagar."
+  ],
+  "textos": [
+    "Parei e fui",
+    "Peguei a mochila",
+    "Fique longe da água",
+    "Respire devagar"
+  ],
+  "titulo": "Seguro na Chuva",
+  "imprimir_texto": false,
+  "estilo_en": "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}

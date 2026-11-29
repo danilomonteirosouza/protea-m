@@ -1,0 +1,32 @@
+{
+  "titulo": "Seguro da Inundação",
+  "quadros": [
+    {
+      "texto": "Adulto alerta",
+      "tipo": "descritivo",
+      "cena": "Imagem da criança interrompendo a atividade e indo até o adulto de referência quando percebe o alerta de inundação.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Mochila mão",
+      "tipo": "descritivo",
+      "cena": "Imagem da criança pegando a mochila de emergência indicada e segurando a mão do adulto para ir ao ponto seguro.",
+      "passos": [
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Perto adulto",
+      "tipo": "orientacao",
+      "cena": "Imagem da criança e do adulto no ponto seguro, longe da água alagada e aguardando o sinal de encerramento.",
+      "passos": [
+        5,
+        6
+      ]
+    }
+  ]
+}

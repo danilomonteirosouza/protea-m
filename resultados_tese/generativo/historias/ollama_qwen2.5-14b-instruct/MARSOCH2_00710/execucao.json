@@ -1,0 +1,93 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00710",
+    "kappa": "PM-C5188537D999FB54",
+    "nivel_previsto": 6,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 6,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 17.511,
+    "tempo_imagem_s": 10.145,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 3879840002,
+      "tempo_s": 17.50936290001846,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro na Inundação",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança interrompe a atividade ao ver um aviso visual de alerta e se dirige ao adulto.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança pega a mochila de emergência indicada pelo adulto.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "mão",
+            "tipo": "descritivo",
+            "cena": "A criança segura na mão do adulto e segue até o ponto seguro.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "água",
+            "tipo": "orientacao",
+            "cena": "A criança não se aproxima da área marcada com água.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "A criança permanece no ponto seguro, respira devagar e abraça seu objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.70232599999872,
+    "cenas_traduzidas": [
+      "Child stops activity, sees warning sign, goes to adult.",
+      "Child picks up emergency backpack indicated by adult.",
+      "Child holds adult's hand, follows to safe spot.",
+      "Child stays away from area marked with water.",
+      "Child stays at safe spot, breathes slowly, hugs comfort item."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stops activity, sees warning sign, goes to adult.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child picks up emergency backpack indicated by adult.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child holds adult's hand, follows to safe spot.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stays away from area marked with water.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stays at safe spot, breathes slowly, hugs comfort item."
+    ]
+  }
+}

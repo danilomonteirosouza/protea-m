@@ -1,0 +1,142 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00418",
+    "kappa": "PM-ACBED9CEBFD7C198",
+    "nivel_previsto": 3,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 3,
+    "conservador": false,
+    "n_tentativas": 2,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 19.166,
+    "tempo_imagem_s": 7.839,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "iii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1889248057,
+      "tempo_s": 10.11987880000379,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "iii"
+      ],
+      "detalhes": {
+        "iii": [
+          "quadro 1: 6 palavras (limite 5)"
+        ]
+      },
+      "resposta": {
+        "titulo": "Seguro na Inundação",
+        "quadros": [
+          {
+            "texto": "Percebe o alerta, vai ao adulto.",
+            "tipo": "descritivo",
+            "cena": "A criança está brincando no quintal quando vê a luz do alerta piscando. Corre até o adulto sentado na beira da piscina.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pega a mochila de emergência.",
+            "tipo": "descritivo",
+            "cena": "A criança vê a mochila de emergência pronta e segura-a no ombro.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "Acompanha o adulto.",
+            "tipo": "descritivo",
+            "cena": "A criança e o adulto caminham juntos para a casa, segurando a mão do adulto.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "Fique longe da água.",
+            "tipo": "orientacao",
+            "cena": "A criança está no ponto seguro, longe da água que subiu. O adulto está perto, segurando a mão da criança.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 1889248058,
+      "tempo_s": 9.04552389998571,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro no Lugar Certo",
+        "quadros": [
+          {
+            "texto": "Alerta vindo, vou ao adulto.",
+            "tipo": "descritivo",
+            "cena": "A criança vê o alerta de inundação e corre para se encontrar com o adulto no outro lado do cômodo.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pego a mochila de emergência.",
+            "tipo": "descritivo",
+            "cena": "A criança vê a mochila de emergência ao lado do adulto e a pega.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "Vamos juntos, segurando mão.",
+            "tipo": "descritivo",
+            "cena": "A criança e o adulto caminham juntos, a criança segurando a mão do adulto.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "Fique longe da água alta.",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto estão no ponto seguro, longe da área alagada marcada com fita amarela.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.577603399986401,
+    "cenas_traduzidas": [
+      "A criança corre para encontrar o adulto após ver o alerta de inundação.",
+      "A criança pega a mochila de emergência ao lado do adulto.",
+      "A criança segura a mão do adulto enquanto eles caminham juntos.",
+      "A criança e o adulto estão em um ponto seguro, longe da área alagada marcada com fita amarela."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. A criança corre para encontrar o adulto após ver o alerta de inundação.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. A criança pega a mochila de emergência ao lado do adulto.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. A criança segura a mão do adulto enquanto eles caminham juntos.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. A criança e o adulto estão em um ponto seguro, longe da área alagada marcada com fita amarela."
+    ]
+  }
+}

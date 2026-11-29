@@ -1,0 +1,49 @@
+{
+  "kappa": "PM-9FEBD64929AC6BF4",
+  "componentes": {
+    "registro": "MARSOCH2_02394",
+    "especificacao": {
+      "hs_representacao_visual": 3,
+      "hs_texto": 1,
+      "hs_acoes_por_instrucao": 3,
+      "hs_numero_quadros": 5,
+      "hs_mediacao_adulto": 0,
+      "hs_restricao_auditiva": 1,
+      "hs_restricao_visual": 1,
+      "hs_restricao_tatil": 1,
+      "hs_restricao_vestibular": 1,
+      "hs_restricao_oral": 1,
+      "hs_reforco_seguranca": 1,
+      "hs_quadro_autorregulacao": 1,
+      "nivel_efetivo": 6,
+      "conservador": true
+    },
+    "cenario": {
+      "id": "inundacao",
+      "versao": "1.0",
+      "hash": "3114dd490140"
+    },
+    "idioma": "pt-BR",
+    "provedor_texto": {
+      "provedor": "ollama",
+      "modelo": "qwen2.5:7b-instruct",
+      "versao": "digest=845dbda0ea48;ollama=0.40.19",
+      "base_url": "http://localhost:11434"
+    },
+    "provedor_imagem": {
+      "provedor": "diffusers",
+      "modelo": "stabilityai/sdxl-turbo",
+      "versao": "diffusers=0.43.0;torch=2.14.1+cu126",
+      "modo": "quadros",
+      "base_url": "",
+      "tamanho": "512x512"
+    },
+    "semente_global": 20261128,
+    "semente": 3707899842,
+    "versao_codigo": "protea_m 2.0.0.dev0",
+    "versao_modelo_preditivo": "arquivo:predicoes_teste.csv",
+    "hash_instrucao": "2064fe75caa0",
+    "hash_roteiro": "28308928f001"
+  },
+  "gerado_em": "2026-11-29T20:11:08+00:00"
+}

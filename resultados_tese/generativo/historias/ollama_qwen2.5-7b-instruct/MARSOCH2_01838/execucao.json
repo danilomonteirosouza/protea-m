@@ -1,0 +1,147 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_01838",
+    "kappa": "PM-4FFA5F2D3FF7092C",
+    "nivel_previsto": 3,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 3,
+    "conservador": false,
+    "n_tentativas": 2,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 17.643,
+    "tempo_imagem_s": 6.743,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "iii",
+        "vii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2150644798,
+      "tempo_s": 9.324966400017729,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "iii",
+        "vii"
+      ],
+      "detalhes": {
+        "iii": [
+          "quadro 1: 6 palavras (limite 5)"
+        ],
+        "vii": [
+          "quadro 4: passo 6 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Ir para o Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "Perceba o alerta, vá ao adulto.",
+            "tipo": "descritivo",
+            "cena": "A criança está brincando quando vê o sinal de alerta piscando. Ela caminha até o adulto sentado na poltrona.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pegue a mochila de emergência.",
+            "tipo": "descritivo",
+            "cena": "A criança pega a mochila vermelha com o seu nome na lateral.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "Siga a mão do adulto.",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mão do adulto enquanto eles saem juntos.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "Fique longe da água.",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto estão em uma área elevada, olhando para a água que subiu.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 2150644799,
+      "tempo_s": 8.317864499986172,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Ir para o Lugar Seguro",
+        "quadros": [
+          {
+            "texto": "Alerta, vai procurar adulto.",
+            "tipo": "descritivo",
+            "cena": "A criança vê o alerta do sistema de alarme e vai em direção ao adulto responsável.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pega mochila de emergência.",
+            "tipo": "descritivo",
+            "cena": "A criança encontra a mochila de emergência e a pega.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "Segura mão do adulto.",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mão do adulto enquanto eles caminham juntos.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "Fique no ponto seguro.",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto chegam no ponto seguro, longe da água.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 3.4620865999895614,
+    "cenas_traduzidas": [
+      "Child sees alarm system alert, approaches responsible adult.",
+      "Child finds emergency backpack and picks it up.",
+      "Child holds adult's hand as they walk together.",
+      "Child and adult reach safe point, away from water."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child sees alarm system alert, approaches responsible adult.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child finds emergency backpack and picks it up.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child holds adult's hand as they walk together.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult reach safe point, away from water."
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "titulo": "Vamos para o Lugar Seguro",
+  "quadros": [
+    {
+      "texto": "alerta",
+      "tipo": "descritivo",
+      "cena": "A criança está brincando quando vê uma placa com uma sirene desenhada. Ela olha para a casa onde o adulto está.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "mochila",
+      "tipo": "descritivo",
+      "cena": "A criança vê a mochila de emergência com o objeto de conforto dentro. Ela segura a mão do adulto.",
+      "passos": [
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "perto",
+      "tipo": "orientacao",
+      "cena": "A área marcada com água é cercada por uma faixa amarela. A criança está perto do adulto, segurando sua mão.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "respirar",
+      "tipo": "autorregulacao",
+      "cena": "A criança está no ponto seguro, segurando o objeto de conforto. Ela está abraçando o objeto com as mãos.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

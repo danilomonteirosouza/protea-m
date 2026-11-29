@@ -1,0 +1,39 @@
+{
+  "titulo": "Seguro na Chuva",
+  "quadros": [
+    {
+      "texto": "Alerta e adulto",
+      "tipo": "descritivo",
+      "cena": "Placa com desenho de água e sirene ligada. Adulto está próximo.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Mochila e mão",
+      "tipo": "descritivo",
+      "cena": "Adulto segura mochila de emergência. Criança segura mão do adulto.",
+      "passos": [
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Mãos longe da água",
+      "tipo": "orientacao",
+      "cena": "Área alagada marcada com linha amarela. Água está parcialmente visível.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respirando devagar",
+      "tipo": "autorregulacao",
+      "cena": "Ponto seguro. Criança segura objeto de conforto. Adulto segura o colo da criança.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

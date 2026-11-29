@@ -1,0 +1,59 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: ilustração de livro infantil, simples e clara; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 3 linhas, 5 quadros numerados da esquerda para a direita e de cima para baixo; a última célula fica vazia.\nQuadro 1: Criança interrompe atividade e vai até adulto..\nQuadro 2: Criança pega mochila com itens de emergência..\nQuadro 3: Criança segura mão do adulto e segue..\nQuadro 4: Área alagada marcada; criança evita..\nQuadro 5: Criança respira devagar e abraça objeto de conforto no ponto seguro..\nTexto do quadro 1, abaixo da imagem: \"Pare e vá\".\nTexto do quadro 2, abaixo da imagem: \"Mochila pronta\".\nTexto do quadro 3, abaixo da imagem: \"Mão segura\".\nTexto do quadro 4, abaixo da imagem: \"Água perigosa\".\nTexto do quadro 5, abaixo da imagem: \"Respire calmo\".",
+  "estilo": "ilustração de livro infantil, simples e clara; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 3,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      },
+      {
+        "quadro": 4,
+        "linha": 2,
+        "coluna": 2
+      },
+      {
+        "quadro": 5,
+        "linha": 3,
+        "coluna": 1
+      }
+    ],
+    "celulas_vazias": [
+      {
+        "linha": 3,
+        "coluna": 2
+      }
+    ]
+  },
+  "cenas": [
+    "Criança interrompe atividade e vai até adulto.",
+    "Criança pega mochila com itens de emergência.",
+    "Criança segura mão do adulto e segue.",
+    "Área alagada marcada; criança evita.",
+    "Criança respira devagar e abraça objeto de conforto no ponto seguro."
+  ],
+  "textos": [
+    "Pare e vá",
+    "Mochila pronta",
+    "Mão segura",
+    "Água perigosa",
+    "Respire calmo"
+  ],
+  "titulo": "Siga as Regras na Inundação",
+  "imprimir_texto": true,
+  "estilo_en": "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}

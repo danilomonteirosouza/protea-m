@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00427",
+    "kappa": "PM-BB16086FB4DDF7C1",
+    "nivel_previsto": 4,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 4,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 16.276,
+    "tempo_imagem_s": 7.921,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1236696933,
+      "tempo_s": 16.274984699994093,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Ir para Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "Ir ao adulto",
+            "tipo": "descritivo",
+            "cena": "Criança interrompe atividade e vai ao adulto. Pegando mochila, adulto e criança seguram mãos e saem.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Ficar longe",
+            "tipo": "orientacao",
+            "cena": "Área alagada é marcada com sinal. Criança e adulto evitam área.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respire",
+            "tipo": "autorregulacao",
+            "cena": "Criança e adulto no ponto seguro. Criança segura objeto de conforto e respira devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.254740900010802,
+    "cenas_traduzidas": [
+      "Child stops activity, goes to adult. Holding backpack, adult and child hold hands and leave.",
+      "Flooded area marked with sign. Child and adult avoid area.",
+      "Child and adult at safe spot. Child holds comfort item, breathes slowly."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stops activity, goes to adult. Holding backpack, adult and child hold hands and leave.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Flooded area marked with sign. Child and adult avoid area.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult at safe spot. Child holds comfort item, breathes slowly."
+    ]
+  }
+}

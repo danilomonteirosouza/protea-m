@@ -1,0 +1,47 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: fotografia realista, com o adulto modelando um gesto convencional (apontar, acenar); paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 4 quadros numerados da esquerda para a direita e de cima para baixo.\nQuadro 1: A criança vê a placa de alerta visual. O adulto está à sua frente..\nQuadro 2: A criança pega a mochila de emergência. Acompanha o adulto segurando sua mão..\nQuadro 3: A água alaga a área em frente. O adulto aponta para a água..\nQuadro 4: A criança está no ponto seguro, abraçando o objeto de conforto. O adulto lhe oferece o abafador..\nSem texto na página (o adulto narra).",
+  "estilo": "fotografia realista, com o adulto modelando um gesto convencional (apontar, acenar); paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 2,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      },
+      {
+        "quadro": 4,
+        "linha": 2,
+        "coluna": 2
+      }
+    ],
+    "celulas_vazias": []
+  },
+  "cenas": [
+    "A criança vê a placa de alerta visual. O adulto está à sua frente.",
+    "A criança pega a mochila de emergência. Acompanha o adulto segurando sua mão.",
+    "A água alaga a área em frente. O adulto aponta para a água.",
+    "A criança está no ponto seguro, abraçando o objeto de conforto. O adulto lhe oferece o abafador."
+  ],
+  "textos": [
+    "Alerta e adulto",
+    "Mochila e mão",
+    "Fique longe da água",
+    "Respirar devagar"
+  ],
+  "titulo": "Seguro na Chuva",
+  "imprimir_texto": false,
+  "estilo_en": "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}

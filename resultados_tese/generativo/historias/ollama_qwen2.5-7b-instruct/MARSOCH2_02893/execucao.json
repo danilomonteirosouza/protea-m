@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02893",
+    "kappa": "PM-3D6A1A17BAB68F08",
+    "nivel_previsto": 3,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 2,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 8.045,
+    "tempo_imagem_s": 7.257,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 3026491165,
+      "tempo_s": 8.043089499988127,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Segurança na Inundação",
+        "quadros": [
+          {
+            "texto": "Alerta, adulto, mochila, mão",
+            "tipo": "descritivo",
+            "cena": "A criança vê uma placa com o alerta de inundação e corre até o adulto, que segura a mão dela e entrega a mochila de emergência.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Ficar longe da água",
+            "tipo": "orientacao",
+            "cena": "O adulto mostra a área marcada com a água e diz: 'Fique longe da água'",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar devagar",
+            "tipo": "autorregulacao",
+            "cena": "O adulto e a criança estão no ponto seguro, o adulto abraça o objeto de conforto e a criança respira devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.8354912000068,
+    "cenas_traduzidas": [
+      "A criança corre até o adulto segurando a mão dela e entrega a mochila de emergência. Perto, há uma placa com o alerta de inundação.",
+      "Adulto mostra área marcada com água e diz: 'Fique longe da água'. Perto, há adulto e criança.",
+      "Adulto abraça objeto de conforto, criança respira devagar. Ambiente mostra local seguro."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. A criança corre até o adulto segurando a mão dela e entrega a mochila de emergência. Perto, há uma placa com o alerta de inundação.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Adulto mostra área marcada com água e diz: 'Fique longe da água'. Perto, há adulto e criança.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Adulto abraça objeto de conforto, criança respira devagar. Ambiente mostra local seguro."
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "titulo": "Seguro com o Papai",
+  "quadros": [
+    {
+      "texto": "Alerta e adulto, mochila, mão",
+      "tipo": "descritivo",
+      "cena": "A criança está brincando no jardim quando vê uma placa com alerta visual de água. Ela corre até o pai, que está sentado na varanda. Ele segura a mão da criança e entrega a mochila de emergência.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Ficar longe da água",
+      "tipo": "orientacao",
+      "cena": "A água está subindo no jardim, mas o adulto segura a mão da criança, afastando-a. A água é representada pela água visível no jardim.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respirar devagar",
+      "tipo": "autorregulacao",
+      "cena": "A criança está sentada com o adulto no sofá, respirando devagar e abraçando o objeto de conforto. O adulto segura a mão da criança.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "titulo": "Seguro na Chuva",
+  "quadros": [
+    {
+      "texto": "Alerta, adulto, mochila, mão",
+      "tipo": "descritivo",
+      "cena": "A criança vê a placa do alerta da defesa civil. Corre até o adulto, que segura a mão dela. A mochila de emergência está ao lado.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Perto do adulto",
+      "tipo": "orientacao",
+      "cena": "A água alaga a rua, mas a criança e o adulto estão perto do ponto seguro.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Abraçar o objeto",
+      "tipo": "autorregulacao",
+      "cena": "A criança abraça o objeto de conforto enquanto espera no ponto seguro.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "titulo": "Seguro e Calmo",
+  "quadros": [
+    {
+      "texto": "Alerta, adulto, mochila, mão",
+      "tipo": "descritivo",
+      "cena": "A criança vê o aviso visual calmo e corre para o adulto, que segura a mão da criança e entrega a mochila de emergência.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Fique longe da água",
+      "tipo": "orientacao",
+      "cena": "A área alagada está marcada com uma faixa amarela. A criança mantém distância, segurando a mão do adulto.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respirar devagar",
+      "tipo": "autorregulacao",
+      "cena": "O ponto seguro é um pátio com árvores e uma rede de piquenique. A criança abraça o objeto de conforto e respira devagar.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "titulo": "Segurança na Inundação",
+  "quadros": [
+    {
+      "texto": "alerta",
+      "tipo": "descritivo",
+      "cena": "Criança brincando e um adulto mostrando um sinal de alerta.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "mochila",
+      "tipo": "descritivo",
+      "cena": "Criança e adulto caminhando juntos, com a criança segurando uma mochila e a mão do adulto.",
+      "passos": [
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "água",
+      "tipo": "orientacao",
+      "cena": "Criança e adulto no ponto seguro, a criança observando a área alagada de longe.",
+      "passos": [
+        5,
+        6
+      ]
+    }
+  ]
+}

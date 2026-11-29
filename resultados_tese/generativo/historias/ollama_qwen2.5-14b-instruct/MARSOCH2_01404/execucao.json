@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_01404",
+    "kappa": "PM-C055347BE9CE91B9",
+    "nivel_previsto": 2,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 1,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 16.714,
+    "tempo_imagem_s": 8.195,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2225803598,
+      "tempo_s": 16.71276999998372,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Quando a Água Sobe",
+        "quadros": [
+          {
+            "texto": "Vai até adulto",
+            "tipo": "descritivo",
+            "cena": "A criança interrompe a atividade ao perceber um aviso visual de alerta e vai até o adulto. A criança pega a mochila de emergência e segura a mão do adulto.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Longe da água",
+            "tipo": "orientacao",
+            "cena": "O adulto e a criança evitam a área marcada como alagada. O adulto mostra a criança como ficar longe da água.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respira calmo",
+            "tipo": "autorregulacao",
+            "cena": "A criança está em um local seguro com o adulto e respira profundamente. A criança abraça seu objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.548182900005486,
+    "cenas_traduzidas": [
+      "Child stops activity, sees warning, goes to adult. Child picks up emergency backpack, holds adult's hand.",
+      "Adult and child avoid flooded area. Adult shows child to stay away from water.",
+      "Child is safe with adult, takes deep breath. Child hugs comfort item."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stops activity, sees warning, goes to adult. Child picks up emergency backpack, holds adult's hand.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Adult and child avoid flooded area. Adult shows child to stay away from water.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child is safe with adult, takes deep breath. Child hugs comfort item."
+    ]
+  }
+}

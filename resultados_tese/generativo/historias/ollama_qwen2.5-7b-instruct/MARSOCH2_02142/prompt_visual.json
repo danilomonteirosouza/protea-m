@@ -1,0 +1,59 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: ilustração de livro infantil, simples e clara; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 3 linhas, 5 quadros numerados da esquerda para a direita e de cima para baixo; a última célula fica vazia.\nQuadro 1: Sirene e placa de alerta. Adulto olhando..\nQuadro 2: Mochila de emergência ao lado. Criança pegando mochila..\nQuadro 3: Criança segurando mão do adulto. Caminhando..\nQuadro 4: Área alagada marcada. Água visível..\nQuadro 5: Ponto seguro. Criança abraçando objeto de conforto. Criança respirando devagar..\nTexto do quadro 1, abaixo da imagem: \"Alerta e adulto\".\nTexto do quadro 2, abaixo da imagem: \"Pegar mochila\".\nTexto do quadro 3, abaixo da imagem: \"Segurar mão\".\nTexto do quadro 4, abaixo da imagem: \"Não se aproximar\".\nTexto do quadro 5, abaixo da imagem: \"Respirar devagar\".",
+  "estilo": "ilustração de livro infantil, simples e clara; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 3,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      },
+      {
+        "quadro": 4,
+        "linha": 2,
+        "coluna": 2
+      },
+      {
+        "quadro": 5,
+        "linha": 3,
+        "coluna": 1
+      }
+    ],
+    "celulas_vazias": [
+      {
+        "linha": 3,
+        "coluna": 2
+      }
+    ]
+  },
+  "cenas": [
+    "Sirene e placa de alerta. Adulto olhando.",
+    "Mochila de emergência ao lado. Criança pegando mochila.",
+    "Criança segurando mão do adulto. Caminhando.",
+    "Área alagada marcada. Água visível.",
+    "Ponto seguro. Criança abraçando objeto de conforto. Criança respirando devagar."
+  ],
+  "textos": [
+    "Alerta e adulto",
+    "Pegar mochila",
+    "Segurar mão",
+    "Não se aproximar",
+    "Respirar devagar"
+  ],
+  "titulo": "Nosso Lugar Seguro",
+  "imprimir_texto": true,
+  "estilo_en": "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}

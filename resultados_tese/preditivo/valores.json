@@ -2015,6 +2015,14 @@
   "texto": "0,000",
   "valor": 0.0
  },
+ "cefc.referencia_limpa.aplicaveis.taxa_erro_R0": {
+  "texto": "0,471",
+  "valor": 0.471
+ },
+ "cefc.referencia_limpa.aplicaveis.taxa_erro_corrompida": {
+  "texto": "0,148",
+  "valor": 0.148
+ },
  "cefc.referencia_limpa.kernel_shap_official.taxa_erro_R0": {
   "texto": "0,388",
   "valor": 0.388

@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02314",
+    "kappa": "PM-D0987500616ECAB2",
+    "nivel_previsto": 4,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 3,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 14.635,
+    "tempo_imagem_s": 8.281,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2152615283,
+      "tempo_s": 14.633379200007766,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro na Inundação",
+        "quadros": [
+          {
+            "texto": "Alerta. Adulto. Mochila.",
+            "tipo": "descritivo",
+            "cena": "A criança interrompe sua atividade ao perceber um aviso visual de alerta na casa, caminha até o adulto responsável e pega a mochila de emergência.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Mão longe",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto caminham juntos na área alagada, segurando mãos. A água marcada no chão é mostrada como área perigosa e o adulto orienta a criança a manter distância dela.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar. Abraço.",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto estão em um local seguro, a criança abraça o objeto de conforto enquanto respira devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.635292200022377,
+    "cenas_traduzidas": [
+      "Kid stops playing, sees warning sign, walks to adult, grabs emergency backpack.",
+      "Kid and adult walk hand-in-hand in flooded area, water marks show danger, adult guides kid away from it.",
+      "Kid and adult in safe spot, kid hugs comfort item, breathes slowly."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Kid stops playing, sees warning sign, walks to adult, grabs emergency backpack.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Kid and adult walk hand-in-hand in flooded area, water marks show danger, adult guides kid away from it.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Kid and adult in safe spot, kid hugs comfort item, breathes slowly."
+    ]
+  }
+}

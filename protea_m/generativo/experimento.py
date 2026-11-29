@@ -156,6 +156,8 @@ def executar(predicoes: str | Path, explicador: str | None = None, n_por_estrato
         geradores = [geradores]
     shutil.rmtree(destino / "historias", ignore_errors=True)
     (destino / "historias").mkdir(parents=True, exist_ok=True)
+    if not provisorio:  # execução definitiva: remove o aviso deixado por execuções provisórias anteriores
+        (destino / "PROVISORIO.md").unlink(missing_ok=True)
 
     por_prov = []
     for g in geradores:

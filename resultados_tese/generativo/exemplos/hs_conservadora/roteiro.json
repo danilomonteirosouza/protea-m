@@ -1,10 +1,10 @@
 {
-  "titulo": "Seguro e Calmo",
+  "titulo": "Vamos para o Ponto Seguro",
   "quadros": [
     {
-      "texto": "Alerta, adulto, mochila, mão",
+      "texto": "Adulto avisa",
       "tipo": "descritivo",
-      "cena": "A criança está na sala, brincando. Pode ver uma placa com o alerta da defesa civil. O adulto está sentado no sofá. Mostra a mochila de emergência ao lado do adulto.",
+      "cena": "A criança interrompe a atividade ao perceber o aviso visual de alerta na parede, vai até o adulto, pega a mochila de emergência e segura a mão do adulto para ir ao ponto seguro.",
       "passos": [
         1,
         2,
@@ -13,17 +13,17 @@
       ]
     },
     {
-      "texto": "Perto, longe",
+      "texto": "Longe da água",
       "tipo": "orientacao",
-      "cena": "A área alagada está marcada com uma faixa amarela. A água está se aproximando.",
+      "cena": "A criança e o adulto evitam a área alagada, marcada no chão com cones amarelos.",
       "passos": [
         5
       ]
     },
     {
-      "texto": "Respirar devagar",
+      "texto": "Respirar calmo",
       "tipo": "autorregulacao",
-      "cena": "O ponto seguro é o sofá do adulto. A criança está abraçando o objeto de conforto.",
+      "cena": "A criança e o adulto estão no ponto seguro, a criança segura o objeto de conforto e respira lentamente.",
       "passos": [
         6
       ]

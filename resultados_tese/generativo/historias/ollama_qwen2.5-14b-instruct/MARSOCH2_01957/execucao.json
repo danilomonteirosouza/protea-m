@@ -1,0 +1,177 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_01957",
+    "kappa": "PM-0C689544FB86173E",
+    "nivel_previsto": 2,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 2,
+    "conservador": false,
+    "n_tentativas": 3,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 41.329,
+    "tempo_imagem_s": 7.583,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "iii"
+      ],
+      [
+        "vii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 197546431,
+      "tempo_s": 14.604493499995442,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "iii"
+      ],
+      "detalhes": {
+        "iii": [
+          "quadro 2: 6 palavras (limite 5)"
+        ]
+      },
+      "resposta": {
+        "titulo": "Vamos para o Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "Parar e procurar adulto",
+            "tipo": "descritivo",
+            "cena": "Criança interrompe a brincadeira e se dirige ao adulto após perceber o alarme.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pegar mochila e ir com adulto",
+            "tipo": "descritivo",
+            "cena": "Criança pega a mochila de emergência e segura a mão do adulto enquanto caminham juntos.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Ficar no ponto seguro",
+            "tipo": "orientacao",
+            "cena": "Criança e adulto no ponto seguro, mantendo distância da água alagada.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 197546432,
+      "tempo_s": 12.513263600005303,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 3: passo 5 indicado, mas não mostrado na cena",
+          "quadro 3: passo 6 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Vamos para o Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "Interrompe a brincadeira",
+            "tipo": "descritivo",
+            "cena": "A criança brincando no quintal da casa, ao ouvir um sino de alerta, interrompe a brincadeira e olha para a casa.",
+            "passos": [
+              1
+            ]
+          },
+          {
+            "texto": "Vai até o adulto",
+            "tipo": "descritivo",
+            "cena": "A criança caminha até o adulto que está na porta da casa, pronto para ajudar.",
+            "passos": [
+              2
+            ]
+          },
+          {
+            "texto": "Pega a mochila",
+            "tipo": "descritivo",
+            "cena": "A criança pega a mochila de emergência indicada pelo adulto e segura a mão dele.",
+            "passos": [
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 3,
+      "semente": 197546433,
+      "tempo_s": 14.210919300006935,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro em Caso de Inundação",
+        "quadros": [
+          {
+            "texto": "Vê o alerta",
+            "tipo": "descritivo",
+            "cena": "A criança interrompe a atividade ao perceber um sinal de alerta de inundação e caminha até o adulto de referência.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pega mochila",
+            "tipo": "descritivo",
+            "cena": "A criança vai até a mochila de emergência designada e a pega, depois segue o adulto segurando sua mão.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Fica seguro",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto estão no ponto seguro, longe da água alagada, aguardando o sinal de encerramento.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.929302500007907,
+    "cenas_traduzidas": [
+      "Child stops activity, sees flood warning, walks to adult.",
+      "Child goes to emergency bag, takes it, follows adult holding hand.",
+      "Child and adult at safe point, away from flooded water, waiting for end signal."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child stops activity, sees flood warning, walks to adult.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child goes to emergency bag, takes it, follows adult holding hand.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult at safe point, away from flooded water, waiting for end signal."
+    ]
+  }
+}

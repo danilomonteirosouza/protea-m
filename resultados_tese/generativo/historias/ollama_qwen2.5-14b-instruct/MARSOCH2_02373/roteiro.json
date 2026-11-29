@@ -1,0 +1,39 @@
+{
+  "titulo": "Vamos para o Ponto Seguro",
+  "quadros": [
+    {
+      "texto": "Parar a brincadeira",
+      "tipo": "descritivo",
+      "cena": "A criança interrompe uma atividade ao perceber um aviso visual de inundação. Um adulto está próximo.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Pegar a mochila",
+      "tipo": "descritivo",
+      "cena": "A criança pega a mochila de emergência indicada pelo adulto. O adulto segura a mão da criança.",
+      "passos": [
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Ficar longe da água",
+      "tipo": "orientacao",
+      "cena": "A criança e o adulto passam por uma área sinalizada com alerta de alagamento, mantendo distância.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respire devagar",
+      "tipo": "autorregulacao",
+      "cena": "A criança e o adulto estão em um ponto seguro, a criança segura o objeto de conforto e respira devagar.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

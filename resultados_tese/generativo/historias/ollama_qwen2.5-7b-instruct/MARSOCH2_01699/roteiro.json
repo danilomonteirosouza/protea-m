@@ -1,0 +1,32 @@
+{
+  "titulo": "Seguro com o Adulto",
+  "quadros": [
+    {
+      "texto": "Alerta, adulto, mochila, mão",
+      "tipo": "descritivo",
+      "cena": "A criança está brincando no jardim quando vê a sirene da defesa civil. Ela corre para o adulto, que está segurando uma mochila. A criança pega a mochila e segura a mão do adulto, que a leva para dentro da casa.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Perto, água",
+      "tipo": "orientacao",
+      "cena": "A cena mostra a casa segura, com a criança perto do adulto. A água alaga o jardim, mas não entra na casa.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Ponto seguro",
+      "tipo": "autorregulacao",
+      "cena": "A criança está sentada no sofá segurando o objeto de conforto. O adulto está do lado dela. A tela mostra um sinal de segurança na porta.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

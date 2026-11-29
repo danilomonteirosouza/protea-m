@@ -1,0 +1,39 @@
+{
+  "titulo": "Seguro no Lugar Certo",
+  "quadros": [
+    {
+      "texto": "Alerta vindo, vou ao adulto.",
+      "tipo": "descritivo",
+      "cena": "A criança vê o alerta de inundação e corre para se encontrar com o adulto no outro lado do cômodo.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Pego a mochila de emergência.",
+      "tipo": "descritivo",
+      "cena": "A criança vê a mochila de emergência ao lado do adulto e a pega.",
+      "passos": [
+        3
+      ]
+    },
+    {
+      "texto": "Vamos juntos, segurando mão.",
+      "tipo": "descritivo",
+      "cena": "A criança e o adulto caminham juntos, a criança segurando a mão do adulto.",
+      "passos": [
+        4
+      ]
+    },
+    {
+      "texto": "Fique longe da água alta.",
+      "tipo": "orientacao",
+      "cena": "A criança e o adulto estão no ponto seguro, longe da área alagada marcada com fita amarela.",
+      "passos": [
+        5,
+        6
+      ]
+    }
+  ]
+}

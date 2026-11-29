@@ -1,0 +1,47 @@
+{
+  "vetor": {
+    "hs_representacao_visual": 1,
+    "hs_texto": 0,
+    "hs_acoes_por_instrucao": 1,
+    "hs_numero_quadros": 3,
+    "hs_mediacao_adulto": 1,
+    "hs_restricao_auditiva": 1,
+    "hs_restricao_visual": 1,
+    "hs_restricao_tatil": 1,
+    "hs_restricao_vestibular": 1,
+    "hs_restricao_oral": 0,
+    "hs_reforco_seguranca": 1,
+    "hs_quadro_autorregulacao": 0
+  },
+  "descricao": {
+    "representacao_visual": "fotografias reais com gesto convencional modelado (apontar, acenar, balançar a cabeça)",
+    "texto": "sem texto na página: o adulto narra",
+    "acoes_por_instrucao": "1 ação por instrução",
+    "numero_quadros": "3 quadros",
+    "mediacao_adulto": "adulto lê e aponta cada quadro; criança observa e imita",
+    "restricoes_ativas": [
+      "auditiva",
+      "visual",
+      "tátil",
+      "vestibular"
+    ],
+    "reforco_seguranca": true,
+    "quadro_autorregulacao": false,
+    "nivel_efetivo": 4,
+    "formato": "padrão"
+  },
+  "hs_representacao_visual": 1,
+  "hs_texto": 0,
+  "hs_acoes_por_instrucao": 1,
+  "hs_numero_quadros": 3,
+  "hs_mediacao_adulto": 1,
+  "hs_restricao_auditiva": 1,
+  "hs_restricao_visual": 1,
+  "hs_restricao_tatil": 1,
+  "hs_restricao_vestibular": 1,
+  "hs_restricao_oral": 0,
+  "hs_reforco_seguranca": 1,
+  "hs_quadro_autorregulacao": 0,
+  "nivel_efetivo": 4,
+  "conservador": false
+}

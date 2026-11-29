@@ -1,0 +1,32 @@
+{
+  "titulo": "Quando a Água Sobe",
+  "quadros": [
+    {
+      "texto": "Vai até adulto",
+      "tipo": "descritivo",
+      "cena": "A criança interrompe a atividade ao perceber um aviso visual de alerta e vai até o adulto. A criança pega a mochila de emergência e segura a mão do adulto.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Longe da água",
+      "tipo": "orientacao",
+      "cena": "O adulto e a criança evitam a área marcada como alagada. O adulto mostra a criança como ficar longe da água.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respira calmo",
+      "tipo": "autorregulacao",
+      "cena": "A criança está em um local seguro com o adulto e respira profundamente. A criança abraça seu objeto de conforto.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

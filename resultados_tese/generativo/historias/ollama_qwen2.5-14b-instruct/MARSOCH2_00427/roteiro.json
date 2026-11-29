@@ -1,0 +1,32 @@
+{
+  "titulo": "Ir para Ponto Seguro",
+  "quadros": [
+    {
+      "texto": "Ir ao adulto",
+      "tipo": "descritivo",
+      "cena": "Criança interrompe atividade e vai ao adulto. Pegando mochila, adulto e criança seguram mãos e saem.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Ficar longe",
+      "tipo": "orientacao",
+      "cena": "Área alagada é marcada com sinal. Criança e adulto evitam área.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respire",
+      "tipo": "autorregulacao",
+      "cena": "Criança e adulto no ponto seguro. Criança segura objeto de conforto e respira devagar.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

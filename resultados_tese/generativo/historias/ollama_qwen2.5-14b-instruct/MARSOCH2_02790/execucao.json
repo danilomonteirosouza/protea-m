@@ -1,0 +1,93 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02790",
+    "kappa": "PM-FB67673CE8919E9F",
+    "nivel_previsto": 7,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 7,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 15.855,
+    "tempo_imagem_s": 9.156,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 4094345429,
+      "tempo_s": 15.855230399989523,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Siga o Plano de Segurança",
+        "quadros": [
+          {
+            "texto": "Alerta!",
+            "tipo": "descritivo",
+            "cena": "Criança brincando quando ouve um alarme.",
+            "passos": [
+              1
+            ]
+          },
+          {
+            "texto": "Adulto!",
+            "tipo": "descritivo",
+            "cena": "Criança caminha até o adulto de referência.",
+            "passos": [
+              2
+            ]
+          },
+          {
+            "texto": "Mochila!",
+            "tipo": "descritivo",
+            "cena": "Criança pegando a mochila de emergência.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "Mão!",
+            "tipo": "descritivo",
+            "cena": "Criança segura a mão do adulto caminhando.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "Perto!",
+            "tipo": "orientacao",
+            "cena": "Área alagada com criança e adulto no ponto seguro.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.728050199977588,
+    "cenas_traduzidas": [
+      "Child playing, hears alarm.",
+      "Child walks to adult.",
+      "Child picks up emergency backpack.",
+      "Child holds adult's hand, walking.",
+      "Flooded area, child and adult at safe spot."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "simple children's picture book illustration, clear shapes; calm and safe scene, people with relaxed expressions, no text, no letters. Child playing, hears alarm.",
+      "simple children's picture book illustration, clear shapes; calm and safe scene, people with relaxed expressions, no text, no letters. Child walks to adult.",
+      "simple children's picture book illustration, clear shapes; calm and safe scene, people with relaxed expressions, no text, no letters. Child picks up emergency backpack.",
+      "simple children's picture book illustration, clear shapes; calm and safe scene, people with relaxed expressions, no text, no letters. Child holds adult's hand, walking.",
+      "simple children's picture book illustration, clear shapes; calm and safe scene, people with relaxed expressions, no text, no letters. Flooded area, child and adult at safe spot."
+    ]
+  }
+}

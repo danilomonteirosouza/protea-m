@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_03076",
+    "kappa": "PM-668A09A8AC31E05D",
+    "nivel_previsto": 1,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 1,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 10.177,
+    "tempo_imagem_s": 6.987,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2845327264,
+      "tempo_s": 10.174793599988334,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Segurança na Inundação",
+        "quadros": [
+          {
+            "texto": "Alerta, adulto, mochila, mão",
+            "tipo": "descritivo",
+            "cena": "A criança está na sala de estar, observando a sirene da defesa civil e o aviso visual calmo no telefone. O adulto está perto, segurando o objeto de conforto. A mochila de emergência está ao lado da cadeira do adulto.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Não se aproximar da água",
+            "tipo": "orientacao",
+            "cena": "A cena mostra a área marcada como alagada com água suja. O adulto segura a mão da criança.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar devagar",
+            "tipo": "autorregulacao",
+            "cena": "O adulto e a criança estão no ponto seguro, um sofá confortável. O adulto abraça a criança e o objeto de conforto está perto. Um abafador está ao lado.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.522174600017024,
+    "cenas_traduzidas": [
+      "Child in living room, looking at civil defense siren and calm visual alert on phone. Adult nearby, holding a comfort object. Emergency backpack next to adult's chair.",
+      "Scene shows floodmarked area with dirty water. Adult holding child's hand.",
+      "Adult and child at safe point, comfortable sofa. Adult hugging child, comfort object nearby. Soundproofing device beside them."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child in living room, looking at civil defense siren and calm visual alert on phone. Adult nearby, holding a comfort object. Emergency backpack next to adult's chair.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Scene shows floodmarked area with dirty water. Adult holding child's hand.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Adult and child at safe point, comfortable sofa. Adult hugging child, comfort object nearby. Soundproofing device beside them."
+    ]
+  }
+}

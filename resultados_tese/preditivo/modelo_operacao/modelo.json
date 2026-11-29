@@ -1,9 +1,9 @@
 {
-  "versao": "protea-m-preditivo-a06bd8de6897",
+  "versao": "protea-m-preditivo-175d801a8070",
   "provisorio": false,
   "perfil_config": "full",
   "config_hash": "ab750bc61db1200634e2a5315b2b7d32aa459ae3e1d0d7e4c56afad9c0a1e303",
-  "criado_em": "2026-11-29T11:31:52-03:00",
+  "criado_em": "2026-11-29T16:29:17-03:00",
   "dados_sha256": "d049c006a7b1a201cc76f7d3d488fe95b0d01358748f2c9dcdeea869a6e6606e",
   "semente": 20261128,
   "variaveis": [
@@ -113,7 +113,8 @@
     "T": 0.07
   },
   "kappa_w_interno": 0.9916479157907833,
-  "explicador_padrao": "finite_difference",
+  "explicador_padrao": "lime_official",
+  "regra_explicador": "regra reaplicada na calibração de operação: maior cobertura entre os certificados; empate -> menor U",
   "cefc": {
     "occlusion": {
       "explicador": "occlusion",
@@ -277,5 +278,5 @@
     "cefc_occlusion.joblib": "1980aeae5a88ac3be22b06d840f412c93c9aa1d55784998ef31205ee0a2cbe4c",
     "cefc_permutation_local.joblib": "6a9a4750e5b371b115170ff7e478e7e65547f91e02ac98f93bc286697eb71e86"
   },
-  "segundos": 1448.42738199234
+  "segundos": 0.5862839221954346
 }

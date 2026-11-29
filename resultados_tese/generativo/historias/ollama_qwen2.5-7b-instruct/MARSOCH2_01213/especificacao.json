@@ -1,0 +1,45 @@
+{
+  "vetor": {
+    "hs_representacao_visual": 0,
+    "hs_texto": 0,
+    "hs_acoes_por_instrucao": 1,
+    "hs_numero_quadros": 3,
+    "hs_mediacao_adulto": 0,
+    "hs_restricao_auditiva": 0,
+    "hs_restricao_visual": 0,
+    "hs_restricao_tatil": 1,
+    "hs_restricao_vestibular": 0,
+    "hs_restricao_oral": 1,
+    "hs_reforco_seguranca": 1,
+    "hs_quadro_autorregulacao": 1
+  },
+  "descricao": {
+    "representacao_visual": "fotografias reais do próprio ambiente da criança + objeto de referência concreto apresentado junto",
+    "texto": "sem texto na página: o adulto narra",
+    "acoes_por_instrucao": "1 ação por instrução",
+    "numero_quadros": "3 quadros",
+    "mediacao_adulto": "adulto lê, modela e conduz fisicamente cada passo",
+    "restricoes_ativas": [
+      "tátil",
+      "oral/olfativa"
+    ],
+    "reforco_seguranca": true,
+    "quadro_autorregulacao": true,
+    "nivel_efetivo": 2,
+    "formato": "padrão"
+  },
+  "hs_representacao_visual": 0,
+  "hs_texto": 0,
+  "hs_acoes_por_instrucao": 1,
+  "hs_numero_quadros": 3,
+  "hs_mediacao_adulto": 0,
+  "hs_restricao_auditiva": 0,
+  "hs_restricao_visual": 0,
+  "hs_restricao_tatil": 1,
+  "hs_restricao_vestibular": 0,
+  "hs_restricao_oral": 1,
+  "hs_reforco_seguranca": 1,
+  "hs_quadro_autorregulacao": 1,
+  "nivel_efetivo": 2,
+  "conservador": false
+}

@@ -1,0 +1,46 @@
+{
+  "titulo": "Seguro no Lugar Certo",
+  "quadros": [
+    {
+      "texto": "Alerta e adulto",
+      "tipo": "descritivo",
+      "cena": "Sirene e placa de alerta. Adulto de referência à frente.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Pegar mochila",
+      "tipo": "descritivo",
+      "cena": "Mochila pronta. Adulto segurando mão da criança.",
+      "passos": [
+        3
+      ]
+    },
+    {
+      "texto": "Seguindo adulto",
+      "tipo": "descritivo",
+      "cena": "Adulto segurando mão da criança. Passando por área segura.",
+      "passos": [
+        4
+      ]
+    },
+    {
+      "texto": "Fique longe da água",
+      "tipo": "orientacao",
+      "cena": "Área alagada marcada com faixa amarela. Água azul suave.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respirar devagar",
+      "tipo": "autorregulacao",
+      "cena": "Ponto seguro com adultos e crianças. Criança abraçando objeto de conforto. Fone de ouvido.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "titulo": "Seguro em Caso de Inundação",
+  "quadros": [
+    {
+      "texto": "Vê o alerta",
+      "tipo": "descritivo",
+      "cena": "A criança interrompe a atividade ao perceber um sinal de alerta de inundação e caminha até o adulto de referência.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Pega mochila",
+      "tipo": "descritivo",
+      "cena": "A criança vai até a mochila de emergência designada e a pega, depois segue o adulto segurando sua mão.",
+      "passos": [
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Fica seguro",
+      "tipo": "orientacao",
+      "cena": "A criança e o adulto estão no ponto seguro, longe da água alagada, aguardando o sinal de encerramento.",
+      "passos": [
+        5,
+        6
+      ]
+    }
+  ]
+}

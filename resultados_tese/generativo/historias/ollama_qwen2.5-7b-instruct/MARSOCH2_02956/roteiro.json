@@ -1,0 +1,46 @@
+{
+  "titulo": "Saia para Lugar Seguro",
+  "quadros": [
+    {
+      "texto": "alerta",
+      "tipo": "descritivo",
+      "cena": "A água começa a subir rapidamente na praça. Um sinal sonoro alto é ouvido, indicando um alerta de inundação. O adulto está sentado na grama, observando o nível da água.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "mochila",
+      "tipo": "descritivo",
+      "cena": "A criança corre até o adulto e entrega a mochila de emergência. O adulto agradece e examina o conteúdo.",
+      "passos": [
+        3
+      ]
+    },
+    {
+      "texto": "mão",
+      "tipo": "descritivo",
+      "cena": "O adulto estende a mão e a criança segura firmemente. Juntos, eles saem caminhando pela grama, evitando a área mais alagada.",
+      "passos": [
+        4
+      ]
+    },
+    {
+      "texto": "longe",
+      "tipo": "orientacao",
+      "cena": "O adulto aponta para a área alagada e diz: ‘Vamos ficar longe da água. Não se aproximem dela.’",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "respirar",
+      "tipo": "autorregulacao",
+      "cena": "O adulto faz respirações profundas e lentas, ensinando a criança a fazer o mesmo. Eles se abraçam, sentados em uma área elevada.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

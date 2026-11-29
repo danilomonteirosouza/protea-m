@@ -1,0 +1,126 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_01699",
+    "kappa": "PM-E403B076A3DF689F",
+    "nivel_previsto": 4,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 4,
+    "conservador": false,
+    "n_tentativas": 2,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 17.851,
+    "tempo_imagem_s": 8.043,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "vi"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2633436261,
+      "tempo_s": 8.924277700018138,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vi"
+      ],
+      "detalhes": {
+        "vi": [
+          "sem frase de orientação de reforço de segurança"
+        ]
+      },
+      "resposta": {
+        "titulo": "Saímos para o Lugar Seguro",
+        "quadros": [
+          {
+            "texto": "Alerta e mochila em mãos",
+            "tipo": "descritivo",
+            "cena": "A criança vê a placa com o alerta de defesa civil. Corre para pegar a mochila de emergência. Pega a mochila e vai até o adulto. O adulto segura a mão da criança para caminhar.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Manter distância da água",
+            "tipo": "orientacao",
+            "cena": "A água alaga o terreno. O adulto e a criança se mantêm longe da área alagada.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Abraçar o objeto de conforto",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto estão no ponto seguro. A criança abraça o objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 2633436262,
+      "tempo_s": 8.924770499987062,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro com o Adulto",
+        "quadros": [
+          {
+            "texto": "Alerta, adulto, mochila, mão",
+            "tipo": "descritivo",
+            "cena": "A criança está brincando no jardim quando vê a sirene da defesa civil. Ela corre para o adulto, que está segurando uma mochila. A criança pega a mochila e segura a mão do adulto, que a leva para dentro da casa.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Perto, água",
+            "tipo": "orientacao",
+            "cena": "A cena mostra a casa segura, com a criança perto do adulto. A água alaga o jardim, mas não entra na casa.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Ponto seguro",
+            "tipo": "autorregulacao",
+            "cena": "A criança está sentada no sofá segurando o objeto de conforto. O adulto está do lado dela. A tela mostra um sinal de segurança na porta.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.5971754000056535,
+    "cenas_traduzidas": [
+      "A criança brinca no jardim, vê a sirene da defesa civil e corre para o adulto segurando uma mochila. Ela pega a mochila e segura a mão do adulto, que a leva para dentro da casa.",
+      "A casa está segura, com a criança perto do adulto. A água alaga o jardim, mas não entra na casa.",
+      "A criança está sentada no sofá segurando um objeto de conforto. O adulto está do lado dela. A porta tem um sinal de segurança."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph, adult modeling a conventional gesture such as pointing; calm and safe scene, people with relaxed expressions, no text, no letters. A criança brinca no jardim, vê a sirene da defesa civil e corre para o adulto segurando uma mochila. Ela pega a mochila e segura a mão do adulto, que a leva para dentro da casa.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; calm and safe scene, people with relaxed expressions, no text, no letters. A casa está segura, com a criança perto do adulto. A água alaga o jardim, mas não entra na casa.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; calm and safe scene, people with relaxed expressions, no text, no letters. A criança está sentada no sofá segurando um objeto de conforto. O adulto está do lado dela. A porta tem um sinal de segurança."
+    ]
+  }
+}

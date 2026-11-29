@@ -1,7 +1,7 @@
 {
-  "kappa": "PM-FB01BCFF321DCCC2",
+  "kappa": "PM-F766403E91E5A139",
   "componentes": {
-    "registro": "MARSOCH2_00007",
+    "registro": "MARSOCH2_00258",
     "especificacao": {
       "hs_representacao_visual": 0,
       "hs_texto": 0,
@@ -26,24 +26,24 @@
     "idioma": "pt-BR",
     "provedor_texto": {
       "provedor": "ollama",
-      "modelo": "qwen2.5:7b-instruct",
-      "versao": "digest=845dbda0ea48;ollama=0.40.19",
+      "modelo": "qwen2.5:14b-instruct",
+      "versao": "digest=7cdf5a0187d5;ollama=0.40.19",
       "base_url": "http://localhost:11434"
     },
     "provedor_imagem": {
-      "provedor": "offline",
-      "modelo": "renderizador-pil",
-      "versao": "renderizador-pil-1.0",
+      "provedor": "diffusers",
+      "modelo": "stabilityai/sdxl-turbo",
+      "versao": "diffusers=0.43.0;torch=2.14.1+cu126",
       "modo": "quadros",
       "base_url": "",
-      "tamanho": "1024x1536"
+      "tamanho": "512x512"
     },
     "semente_global": 20261128,
-    "semente": 1852783301,
+    "semente": 3976620171,
     "versao_codigo": "protea_m 2.0.0.dev0",
     "versao_modelo_preditivo": "arquivo:predicoes_teste.csv",
     "hash_instrucao": "526958ad9536",
-    "hash_roteiro": "a1bda3811ad9"
+    "hash_roteiro": "c8f256df3fc3"
   },
-  "gerado_em": "2026-11-29T08:39:45+00:00"
+  "gerado_em": "2026-11-29T19:43:10+00:00"
 }

@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_01431",
+    "kappa": "PM-18EA86D3A3335B03",
+    "nivel_previsto": 2,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 1,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 14.532,
+    "tempo_imagem_s": 7.651,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2998320669,
+      "tempo_s": 14.530416499997955,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Ir para o Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "Adulto alerta",
+            "tipo": "descritivo",
+            "cena": "A criança interrompe a atividade e vai até o adulto. A criança pega a mochila de emergência e segura a mão do adulto.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Longe da água",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto estão em uma área segura, longe da água que está subindo. A água está marcada como perigosa.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respire calmo",
+            "tipo": "autorregulacao",
+            "cena": "A criança está no ponto seguro com o adulto. A criança respira calmamente e abraça seu objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.997430699993856,
+    "cenas_traduzidas": [
+      "Child interrupts activity, goes to adult, takes emergency backpack, holds adult's hand.",
+      "Child and adult in safe area away from rising dangerous water.",
+      "Child with adult at safe spot, breathing calmly, hugging comfort object."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child interrupts activity, goes to adult, takes emergency backpack, holds adult's hand.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult in safe area away from rising dangerous water.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child with adult at safe spot, breathing calmly, hugging comfort object."
+    ]
+  }
+}

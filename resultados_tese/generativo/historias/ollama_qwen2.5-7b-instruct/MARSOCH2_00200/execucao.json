@@ -1,0 +1,158 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00200",
+    "kappa": "PM-36E82EBCDCA7EC54",
+    "nivel_previsto": 7,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 7,
+    "conservador": false,
+    "n_tentativas": 2,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 20.157,
+    "tempo_imagem_s": 8.402,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "vii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1012117015,
+      "tempo_s": 10.441914800001541,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 5: passo 6 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Ajudando na Enchente",
+        "quadros": [
+          {
+            "texto": "Alerta na TV.",
+            "tipo": "descritivo",
+            "cena": "Adulto vê sinal luminoso na parede. Menino olha para ele.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pegar mochila.",
+            "tipo": "descritivo",
+            "cena": "Menino pega mochila de emergência. Adulto olha com orgulho.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "Mãos na mão.",
+            "tipo": "descritivo",
+            "cena": "Menino segura mão do adulto. Andam juntos.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "Evitar água.",
+            "tipo": "orientacao",
+            "cena": "Área alagada marcada. Menino parado ao lado.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar devagar.",
+            "tipo": "autorregulacao",
+            "cena": "Menino abraça objeto de conforto. Adulto usa abafador.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 1012117016,
+      "tempo_s": 9.712252899975283,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro no Lugar Certo",
+        "quadros": [
+          {
+            "texto": "Alerta e adulto",
+            "tipo": "descritivo",
+            "cena": "Sirene e placa de alerta. Adulto de referência à frente.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pegar mochila",
+            "tipo": "descritivo",
+            "cena": "Mochila pronta. Adulto segurando mão da criança.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "Seguindo adulto",
+            "tipo": "descritivo",
+            "cena": "Adulto segurando mão da criança. Passando por área segura.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "Fique longe da água",
+            "tipo": "orientacao",
+            "cena": "Área alagada marcada com faixa amarela. Água azul suave.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar devagar",
+            "tipo": "autorregulacao",
+            "cena": "Ponto seguro com adultos e crianças. Criança abraçando objeto de conforto. Fone de ouvido.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.365591100009624,
+    "cenas_traduzidas": [
+      "Siren sound and warning sign. Adult in front as a reference point.",
+      "Ready backpack. Adult holding child's hand.",
+      "Adult holding child's hand. Passing through a safe area.",
+      "Flooded area marked with yellow tape. Light blue water.",
+      "Safe point with adults and children. Child hugging a comfort toy. Earphones."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Siren sound and warning sign. Adult in front as a reference point.",
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Ready backpack. Adult holding child's hand.",
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Adult holding child's hand. Passing through a safe area.",
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Flooded area marked with yellow tape. Light blue water.",
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Safe point with adults and children. Child hugging a comfort toy. Earphones."
+    ]
+  }
+}

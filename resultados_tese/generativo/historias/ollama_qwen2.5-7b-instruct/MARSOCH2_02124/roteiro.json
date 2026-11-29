@@ -1,0 +1,32 @@
+{
+  "titulo": "Saindo para o Ponto Seguro",
+  "quadros": [
+    {
+      "texto": "alerta",
+      "tipo": "descritivo",
+      "cena": "A criança está na sala, brincando com blocos. De repente, ouve a sirene da defesa civil e o alerta sonoro do celular. Aparecem placas com desenho de água e um adulto se aproxima com uma mochila. A criança olha para o adulto e recebe a mochila. Ela segura a mão do adulto.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "perto",
+      "tipo": "orientacao",
+      "cena": "A água começa a subir, formando uma área alagada. O adulto está perto do local, segurando a mão da criança. O adulto faz um sinal com as mãos indicando para a criança ficar perto dele.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "respirar",
+      "tipo": "autorregulacao",
+      "cena": "A criança e o adulto estão em um ponto seguro, longe da água alagada. A criança está sentada em um lugar confortável, com o objeto de conforto abraçado. Ela está respirando devagar, sentindo o abafador na mão.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

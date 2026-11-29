@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00566",
+    "kappa": "PM-98DD8765513329E5",
+    "nivel_previsto": 1,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 1,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 13.699,
+    "tempo_imagem_s": 18.309,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2744582673,
+      "tempo_s": 13.69127720000688,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Quando a Água Sobe",
+        "quadros": [
+          {
+            "texto": "Ir para adulto",
+            "tipo": "descritivo",
+            "cena": "Imagem da criança interrompendo a atividade ao ver um aviso visual de perigo. A criança se aproxima de um adulto, que segura a mão da criança e mostra a mochila de emergência.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Longe da água",
+            "tipo": "orientacao",
+            "cena": "Imagem da criança e do adulto se mantendo longe de uma área alagada, marcada com fita amarela.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar devagar",
+            "tipo": "autorregulacao",
+            "cena": "Imagem da criança e do adulto em um local seguro, a criança segura seu objeto de conforto e respira devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.518431400007103,
+    "cenas_traduzidas": [
+      "Child interrupts activity, sees danger sign, approaches adult. Adult holds child's hand, shows emergency backpack.",
+      "Child and adult stay away from flooded area marked with yellow tape.",
+      "Child and adult in safe location, child holds comfort item, breathes slowly."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child interrupts activity, sees danger sign, approaches adult. Adult holds child's hand, shows emergency backpack.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult stay away from flooded area marked with yellow tape.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult in safe location, child holds comfort item, breathes slowly."
+    ]
+  }
+}

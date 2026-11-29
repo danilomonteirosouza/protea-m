@@ -1,0 +1,32 @@
+{
+  "titulo": "Quando a água sobe, eu vou ao ponto seguro",
+  "quadros": [
+    {
+      "texto": "Alerta",
+      "tipo": "descritivo",
+      "cena": "a criança brinca; um aviso visual calmo (placa com o desenho de água) indica o alerta e a criança para de brincar; a criança vai até o adulto, que está perto e sorri com calma; a criança pega a mochila de emergência e o objeto de conforto; o adulto segura a mão da criança e os dois caminham juntos até o ponto seguro; o adulto mostra que o som real pode ser alto e oferece o abafador de ouvido",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Perto",
+      "tipo": "orientacao",
+      "cena": "o adulto segura a mão da criança, que fica perto, longe da área alagada; a área alagada fica longe, marcada com uma faixa; a criança e o adulto passam longe dela",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Calma",
+      "tipo": "autorregulacao",
+      "cena": "no ponto seguro, a criança abraça o objeto de conforto e respira devagar, com o adulto ao lado; a criança fica sentada no ponto seguro, com o adulto ao lado, até o sinal de que acabou; o lugar pode ter um cheiro diferente; a criança tem o lanche conhecido na mochila",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

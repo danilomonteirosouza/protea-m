@@ -1,0 +1,32 @@
+{
+  "titulo": "Seguro na Chuva",
+  "quadros": [
+    {
+      "texto": "Alerta e adulto",
+      "tipo": "descritivo",
+      "cena": "A casa com o sinal de alerta na janela. O adulto sentado na mesa, olhando para a criança.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Mochila e mão",
+      "tipo": "descritivo",
+      "cena": "A mochila de emergência ao lado do adulto. A criança segurando a mão do adulto.",
+      "passos": [
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Fique no ponto seguro",
+      "tipo": "orientacao",
+      "cena": "Área alagada marcada. O adulto e a criança em um banco ao lado, olhando para a água.",
+      "passos": [
+        5,
+        6
+      ]
+    }
+  ]
+}

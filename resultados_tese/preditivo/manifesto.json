@@ -1,11 +1,11 @@
 {
- "gerado_em": "2026-11-29T11:31:56-03:00",
- "comando": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\protea_m\\preditivo\\__main__.py executar --config configs/preditivo_full.yaml",
+ "gerado_em": "2026-11-29T16:37:15-03:00",
+ "comando": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\protea_m\\preditivo\\__main__.py exportar --config configs/preditivo_full.yaml",
  "config": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\configs\\preditivo_full.yaml",
  "config_sha256": "880507ba562b6940ce2ad6e2476e7171e769c6986a1962de347527f38198a51d",
  "perfil": "full",
  "semente": 20261128,
- "codigo_commit": "fa390aa8bc7aea702787b4a6f9976cb44a9de785",
+ "codigo_commit": "f71b10dde3e63affa78ff06a0227be9a49008e76",
  "dados": {
   "arquivo": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\marsoch\\v2\\marsoch_v2.csv",
   "sha256": "d049c006a7b1a201cc76f7d3d488fe95b0d01358748f2c9dcdeea869a6e6606e",
@@ -32,8 +32,8 @@
  "processador": "Intel64 Family 6 Model 165 Stepping 5, GenuineIntel",
  "gpu": "NVIDIA GeForce RTX 3060",
  "backend_cefc": "torch",
- "explicador_adotado": null,
- "modelo_operacao": "protea-m-preditivo-a06bd8de6897",
+ "explicador_adotado": "finite_difference",
+ "modelo_operacao": "protea-m-preditivo-175d801a8070",
  "tempos": {
   "preditivo_soma_segundos": 2100.3082340128603,
   "cefc_soma_segundos": 209373.7033709
@@ -72,11 +72,12 @@
   "csv/resultados_ordinal_por_dobra.csv": "19b0ec763fe814e7bc6c0cfd0c7cc1eeadb077a2efca659a8bf4e6618c75cfe7",
   "csv/resultados_por_nivel.csv": "7e23480f09c59fd80feff4bb18dee3915e03b9dbead0f3af2218c5c4a83ee70e",
   "csv/testes_estatisticos.csv": "0fedb16b416d8f7d7c027b7cb5f312d2cbc6a74afe3fa0a9bc6fd0d5d6007fd2",
-  "figuras/diagrama_confiabilidade.pdf": "b18c019230241e89a8acc1a7e6995bffb6bf4d3720f8b8ed1b3ded171dd4262c",
-  "figuras/fronteira_custo.pdf": "03623567bd5fd80eb0a3b268319aa14e232350a2635a18d4b16e1dde913bd32e",
-  "figuras/matriz_confusao_ordinal.pdf": "45032e0c6ae52eb29f507b9eaca6a82bc12fb1dcdff4699fc3e697690a8aa164",
-  "figuras/risco_cobertura.pdf": "8a923f5062cc78e277bbc1e769a4be6798961aa0ff25b6d62df440fe1b5cdb83",
-  "figuras/roc_binaria.pdf": "df773990d2dfa404c00985ff666fded58fd4531992e268f766edf9a6077dc9b4",
+  "execucao.json": "88efbade23c42eccf242fb62b7e9f9c2e6e7641aa5be74769e0b043499ef1262",
+  "figuras/diagrama_confiabilidade.pdf": "f4b05178ee564d125edc65a39a8cb2f2829cfb3c2494f4ac9184b97d780e5ab7",
+  "figuras/fronteira_custo.pdf": "052a85bb102ac08059e355d637976d0a839ab3f77069ff401962decd9a66a76a",
+  "figuras/matriz_confusao_ordinal.pdf": "a7f53f38a112471742ebffd6b6a5e17518961b2b12ff0dae19635deb6be3638e",
+  "figuras/risco_cobertura.pdf": "51122336d355405589a2c1d79a108c79ab8704e3832891b1588b9546f696a604",
+  "figuras/roc_binaria.pdf": "d4b2d577862b24c3fa75655c135c31515f1975b1e0b226ca000863fc93a54179",
   "modelo_operacao/cefc_finite_difference.joblib": "b5d3510c864d553521b25f8e7135d3978c277252cf6679736825d58606d0992b",
   "modelo_operacao/cefc_kernel_shap_official.joblib": "f70cb08a7a87f760390c57b774ec5da230ab5d84f57a1d59c20f5b6dd8702533",
   "modelo_operacao/cefc_lime_official.joblib": "8a4c927371f9c0bec9ebedee6cb62894666c3c3e4651635a89bde5fb288dfd22",
@@ -84,7 +85,7 @@
   "modelo_operacao/cefc_occlusion.joblib": "1980aeae5a88ac3be22b06d840f412c93c9aa1d55784998ef31205ee0a2cbe4c",
   "modelo_operacao/cefc_permutation_local.joblib": "6a9a4750e5b371b115170ff7e478e7e65547f91e02ac98f93bc286697eb71e86",
   "modelo_operacao/elm.npz": "4384bd50e925616eefb5b439835b1b99ca1f9cadcb46aeddca12ced73f389a31",
-  "modelo_operacao/modelo.json": "7d74a5e475f303f6258507612b9855f430ee8d78fac1c594fee354f42189268b",
+  "modelo_operacao/modelo.json": "fb8cf0b85fefe4a678f9141de15a3def3757a59c639d3f2b1c52b0beea387800",
   "predicoes_teste.csv": "2bb19c8ddb747f4fc4ef2f5f876c5553feb79b9ef2043174a571f438d485ff35",
   "smoke/cefc_explicador_adotado.json": "1f56a95b9e1866fe59721cfd802918e431e30add86a6df1e654f71ca98c43845",
   "smoke/csv/abstencao_por_faixa_f.csv": "83aa9bcbaa7bfad4fbd4a4fb38222b9cf1bcf9ce30ad48729d979420148d4807",
@@ -165,6 +166,6 @@
   "tabelas/resultados_ordinal_prob.tex": "1d1de90083e2ff34603e2833dc062cb1f18787b3617abd25b0beef0441352bd5",
   "tabelas/resultados_por_nivel.tex": "c288b14e3ed72c72255c96a2c034dd450467f658f3c24736e15406bfecae7e97",
   "tabelas/testes_estatisticos.tex": "8d00945270226ffdd0ae515e7a0d8dc1c9268568930bb7c11209646ba682d2a6",
-  "valores.json": "6b8abe28c74cd60fe08c8d3771c8404228c255fdf32effaff59984cb5dd792b0"
+  "valores.json": "81218c843cfc59d38c55b15e3619e6f7c7c2a6acd50e811315d3695d7fea6706"
  }
 }

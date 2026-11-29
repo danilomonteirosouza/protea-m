@@ -1,0 +1,84 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00529",
+    "kappa": "PM-919EE68AE72FE98B",
+    "nivel_previsto": 5,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 4,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 19.859,
+    "tempo_imagem_s": 11.056,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2296277788,
+      "tempo_s": 19.857451099989703,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Ir para o Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "Parar e procurar",
+            "tipo": "descritivo",
+            "cena": "Um adulto e uma criança olhando para uma placa de alerta com um desenho de água, interrompendo suas atividades.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pegar mochila",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mão do adulto e pega uma mochila de emergência no caminho.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Ficar longe da água",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto olhando para uma área alagada sinalizada com uma faixa amarela.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar calmo",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto sentados em um ponto seguro, a criança abraçando seu objeto de conforto e respirando profundamente.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 7.497584500000812,
+    "cenas_traduzidas": [
+      "Adulto e criança olhando placa de alerta de água, interrompendo atividades.",
+      "Criança segura mão de adulto, pega mochila de emergência.",
+      "Criança e adulto olhando área alagada sinalizada com faixa amarela.",
+      "Criança e adulto sentados em ponto seguro, criança abraçando objeto de conforto, respirando profunda."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Adulto e criança olhando placa de alerta de água, interrompendo atividades.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Criança segura mão de adulto, pega mochila de emergência.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Criança e adulto olhando área alagada sinalizada com faixa amarela.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Criança e adulto sentados em ponto seguro, criança abraçando objeto de conforto, respirando profunda."
+    ]
+  }
+}

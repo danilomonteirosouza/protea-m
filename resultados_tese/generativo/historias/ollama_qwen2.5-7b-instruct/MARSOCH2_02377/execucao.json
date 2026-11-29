@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02377",
+    "kappa": "PM-84A846DBFB980262",
+    "nivel_previsto": 4,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 4,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 7.706,
+    "tempo_imagem_s": 6.033,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1268861278,
+      "tempo_s": 7.704589100001613,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro e Feliz",
+        "quadros": [
+          {
+            "texto": "Alerta e adulto",
+            "tipo": "descritivo",
+            "cena": "Placa com aviso de alerta sonoro e adulto com mão aberta",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Mochila e mão",
+            "tipo": "descritivo",
+            "cena": "Adulto segurando criança e entregando mochila; adulto com mão estendida",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Longe da água",
+            "tipo": "orientacao",
+            "cena": "Ponto seguro com adulto e criança segurando mão; área alagada com água",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 3.612189900013618,
+    "cenas_traduzidas": [
+      "Sign with loud alert and adult with open hand",
+      "Adult holding child and handing over backpack; adult with outstretched hand",
+      "Safe point with adult and child holding hands; flooded area with water"
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Sign with loud alert and adult with open hand",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Adult holding child and handing over backpack; adult with outstretched hand",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Safe point with adult and child holding hands; flooded area with water"
+    ]
+  }
+}

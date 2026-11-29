@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02133",
+    "kappa": "PM-037CE8A79379A2E5",
+    "nivel_previsto": 5,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 5,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 18.224,
+    "tempo_imagem_s": 8.487,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2828510065,
+      "tempo_s": 18.221234299999196,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Ir Para o Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "Criança interrompe a atividade ao perceber um aviso visual de alerta de inundação. Criança se dirige ao adulto de referência. Criança pega o objeto de conforto. Adulto e criança saem juntos, segurando as mãos.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "Criança e adulto caminham até o ponto seguro, com uma área alagada ao fundo. Criança mantém distância da área alagada.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "Criança e adulto estão em um ponto seguro. A criança respira devagar e segura o objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.835262199980207,
+    "cenas_traduzidas": [
+      "Child stops activity, sees flood warning, goes to adult, picks up comfort item, adult and child hold hands and leave.",
+      "Child and adult walk to safety, flooded area behind them, child avoids water.",
+      "Child and adult at safe spot, child breathes slowly, holds comfort item."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stops activity, sees flood warning, goes to adult, picks up comfort item, adult and child hold hands and leave.",
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult walk to safety, flooded area behind them, child avoids water.",
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult at safe spot, child breathes slowly, holds comfort item."
+    ]
+  }
+}

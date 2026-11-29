@@ -1,0 +1,32 @@
+{
+  "titulo": "Ficar seguro em inundações",
+  "quadros": [
+    {
+      "texto": "alerta",
+      "tipo": "descritivo",
+      "cena": "A criança interrompe uma atividade ao perceber um alerta visual e vai até o adulto de referência. A criança pega o objeto de conforto e segue o adulto, segurando sua mão.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "longe",
+      "tipo": "orientacao",
+      "cena": "A criança e o adulto evitam a área alagada e mantêm distância da água. O adulto indica a área alagada.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "respirar",
+      "tipo": "autorregulacao",
+      "cena": "A criança e o adulto estão em um ponto seguro, respirando devagar e seguros. A criança abraça seu objeto de conforto.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

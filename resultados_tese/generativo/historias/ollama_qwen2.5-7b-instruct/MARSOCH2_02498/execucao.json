@@ -1,0 +1,126 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02498",
+    "kappa": "PM-B42F65C6B0A8F09B",
+    "nivel_previsto": 2,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 1,
+    "conservador": true,
+    "n_tentativas": 2,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 16.617,
+    "tempo_imagem_s": 6.27,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "viii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 3585018372,
+      "tempo_s": 8.639878899994073,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "viii"
+      ],
+      "detalhes": {
+        "viii": [
+          "hs_restricao_visual: ['piscando']"
+        ]
+      },
+      "resposta": {
+        "titulo": "Ficar Seguro",
+        "quadros": [
+          {
+            "texto": "Alerta e adulto.",
+            "tipo": "descritivo",
+            "cena": "A criança vê a placa vermelha com a sirene piscando e corre para se abraçar ao adulto. O adulto segura a mão da criança e pega a mochila de emergência.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Ficar longe.",
+            "tipo": "orientacao",
+            "cena": "A água está subindo e o adulto aponta o local alagado. A criança segura a mão do adulto.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar devagar.",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto estão no ponto seguro, abraçando o objeto de conforto e respirando devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 3585018373,
+      "tempo_s": 7.9742968999780715,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro com o Papai",
+        "quadros": [
+          {
+            "texto": "Alerta e adulto",
+            "tipo": "descritivo",
+            "cena": "Placa com alerta de inundação e adulto segurando criança na porta da casa. Criança segura o objeto de conforto.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Fique longe da água",
+            "tipo": "orientacao",
+            "cena": "Área marcada com água alagada. Criança segura mão do adulto.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respire devagar",
+            "tipo": "autorregulacao",
+            "cena": "Ponto seguro na casa, adulto segurando criança. Criança abraça objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 3.8233588000002783,
+    "cenas_traduzidas": [
+      "Sign alerting flood. Adult holding child at front door. Child holding comfort toy.",
+      "Flooded area. Child holding adult's hand.",
+      "Safe spot inside house. Adult holding child. Child hugging comfort toy."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Sign alerting flood. Adult holding child at front door. Child holding comfort toy.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Flooded area. Child holding adult's hand.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Safe spot inside house. Adult holding child. Child hugging comfort toy."
+    ]
+  }
+}

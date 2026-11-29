@@ -1,0 +1,32 @@
+{
+  "titulo": "Segurança em Inundação",
+  "quadros": [
+    {
+      "texto": "Adulto alerta",
+      "tipo": "descritivo",
+      "cena": "Uma criança interrompe sua atividade ao perceber um aviso visual sobre a inundação e se dirige ao adulto. A criança pega a mochila de emergência indicada e segura a mão do adulto.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Longe d'água",
+      "tipo": "orientacao",
+      "cena": "O adulto e a criança caminham longe da área marcada como alagada, o adulto faz um gesto de mão indicando distância da água.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respirar calmo",
+      "tipo": "autorregulacao",
+      "cena": "A criança e o adulto estão no ponto seguro, a criança respira fundo e conforta-se com o objeto de conforto.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

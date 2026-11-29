@@ -1,0 +1,93 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_03496",
+    "kappa": "PM-A58F361D020CA04C",
+    "nivel_previsto": 7,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 6,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 10.101,
+    "tempo_imagem_s": 8.176,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 3646583813,
+      "tempo_s": 10.099557800014736,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro com o adulto",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança vê uma placa de alerta com desenho de água. O adulto está perto, com expressão preocupada.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança vê sua mochila de emergência pronta. Ela pega o objeto de conforto.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "mão",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mão do adulto. Juntos, eles caminham para o carro.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "A água alaga a área. O adulto indica para a criança ficar longe dela.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "A criança respira devagar, segurando seu objeto de conforto. O adulto fica perto, oferecendo abafador.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.0454104999953415,
+    "cenas_traduzidas": [
+      "Child sees a warning sign with water drawing. Adult nearby, worried expression.",
+      "Child sees prepared emergency backpack. Picks up comfort object.",
+      "Child holds adult's hand. Together they walk to car.",
+      "Water floods area. Adult points child away from it.",
+      "Child breathes slowly, holding comfort object. Adult nearby, offering blanket."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child sees a warning sign with water drawing. Adult nearby, worried expression.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child sees prepared emergency backpack. Picks up comfort object.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child holds adult's hand. Together they walk to car.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Water floods area. Adult points child away from it.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child breathes slowly, holding comfort object. Adult nearby, offering blanket."
+    ]
+  }
+}

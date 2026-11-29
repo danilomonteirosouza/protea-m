@@ -1,5 +1,5 @@
 {
-  "texto": "Página única de história em quadrinhos. Estilo: fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 3 quadros numerados da esquerda para a direita e de cima para baixo; a última célula fica vazia.\nQuadro 1: A criança está na sala, brincando. Pode ver uma placa com o alerta da defesa civil. O adulto está sentado no sofá. Mostra a mochila de emergência ao lado do adulto..\nQuadro 2: A área alagada está marcada com uma faixa amarela. A água está se aproximando..\nQuadro 3: O ponto seguro é o sofá do adulto. A criança está abraçando o objeto de conforto..\nSem texto na página (o adulto narra).",
+  "texto": "Página única de história em quadrinhos. Estilo: fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 3 quadros numerados da esquerda para a direita e de cima para baixo; a última célula fica vazia.\nQuadro 1: A criança interrompe a atividade ao perceber o aviso visual de alerta na parede, vai até o adulto, pega a mochila de emergência e segura a mão do adulto para ir ao ponto seguro..\nQuadro 2: A criança e o adulto evitam a área alagada, marcada no chão com cones amarelos..\nQuadro 3: A criança e o adulto estão no ponto seguro, a criança segura o objeto de conforto e respira lentamente..\nSem texto na página (o adulto narra).",
   "estilo": "fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
   "grade": {
     "colunas": 2,
@@ -29,16 +29,16 @@
     ]
   },
   "cenas": [
-    "A criança está na sala, brincando. Pode ver uma placa com o alerta da defesa civil. O adulto está sentado no sofá. Mostra a mochila de emergência ao lado do adulto.",
-    "A área alagada está marcada com uma faixa amarela. A água está se aproximando.",
-    "O ponto seguro é o sofá do adulto. A criança está abraçando o objeto de conforto."
+    "A criança interrompe a atividade ao perceber o aviso visual de alerta na parede, vai até o adulto, pega a mochila de emergência e segura a mão do adulto para ir ao ponto seguro.",
+    "A criança e o adulto evitam a área alagada, marcada no chão com cones amarelos.",
+    "A criança e o adulto estão no ponto seguro, a criança segura o objeto de conforto e respira lentamente."
   ],
   "textos": [
-    "Alerta, adulto, mochila, mão",
-    "Perto, longe",
-    "Respirar devagar"
+    "Adulto avisa",
+    "Longe da água",
+    "Respirar calmo"
   ],
-  "titulo": "Seguro e Calmo",
+  "titulo": "Vamos para o Ponto Seguro",
   "imprimir_texto": false,
   "estilo_en": "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters",
   "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"

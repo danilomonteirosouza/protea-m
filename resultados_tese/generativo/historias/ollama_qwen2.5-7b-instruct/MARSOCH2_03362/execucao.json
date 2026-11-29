@@ -1,0 +1,133 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_03362",
+    "kappa": "PM-2ECFEEE5C4BAE2FB",
+    "nivel_previsto": 1,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 1,
+    "conservador": true,
+    "n_tentativas": 2,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 15.654,
+    "tempo_imagem_s": 6.16,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "vi",
+        "vii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 4149511107,
+      "tempo_s": 7.67433149999124,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vi",
+        "vii"
+      ],
+      "detalhes": {
+        "vi": [
+          "sem frase de orientação de reforço de segurança"
+        ],
+        "vii": [
+          "quadro 1: passo 3 indicado, mas não mostrado na cena",
+          "quadro 1: passo 4 indicado, mas não mostrado na cena",
+          "quadro 3: passo 6 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Ficar Seguro",
+        "quadros": [
+          {
+            "texto": "Alerta e adulto",
+            "tipo": "descritivo",
+            "cena": "A sirene da defesa civil toca. Placa com desenho de água está na parede. Adulto espera na porta.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Manter distância",
+            "tipo": "orientacao",
+            "cena": "Área alagada tem marcas de água. Adulto segura mão da criança.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Abraçar objeto",
+            "tipo": "autorregulacao",
+            "cena": "Criança abraça o objeto de conforto. Adulto está perto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 4149511108,
+      "tempo_s": 7.976564199983841,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro e Feliz",
+        "quadros": [
+          {
+            "texto": "Alerta e adulto",
+            "tipo": "descritivo",
+            "cena": "A placa com o alerta visual calmo está na parede. O adulto está no sofá, segurando o objeto de conforto.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Fique longe da água",
+            "tipo": "orientacao",
+            "cena": "Área alagada marcada por faixa amarela. Adulto segura criança pela mão.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respire devagar",
+            "tipo": "autorregulacao",
+            "cena": "Ponto seguro com sofá e cadeira. Criança abraçando o objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 3.700386400014395,
+    "cenas_traduzidas": [
+      "Visual calm alert sign on the wall. Adult on the sofa holding a comfort object.",
+      "Flooded area marked with yellow tape. Adult holding child's hand.",
+      "Safe point with sofa and chair. Child hugging a comfort object."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Visual calm alert sign on the wall. Adult on the sofa holding a comfort object.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Flooded area marked with yellow tape. Adult holding child's hand.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Safe point with sofa and chair. Child hugging a comfort object."
+    ]
+  }
+}

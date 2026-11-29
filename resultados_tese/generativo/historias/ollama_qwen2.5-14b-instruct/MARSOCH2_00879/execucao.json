@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00879",
+    "kappa": "PM-F573687532186773",
+    "nivel_previsto": 4,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 3,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 14.164,
+    "tempo_imagem_s": 7.789,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 618518418,
+      "tempo_s": 14.162325300014345,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro na Inundação",
+        "quadros": [
+          {
+            "texto": "Ir ao adulto",
+            "tipo": "descritivo",
+            "cena": "A criança interrompe a atividade e vai até o adulto. Ela pega a mochila de emergência e segura a mão do adulto.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Longe da água",
+            "tipo": "orientacao",
+            "cena": "A água começa a subir e o adulto mostra a criança que deve ficar longe da área alagada.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respire calmo",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto estão em um ponto seguro. A criança abraça o objeto de conforto e respira devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.1458304000261705,
+    "cenas_traduzidas": [
+      "Child interrupts activity, goes to adult, takes emergency backpack, holds adult's hand.",
+      "Water rises, adult shows child to stay away from flooded area.",
+      "Child and adult in safe spot, child hugs comfort object, breathes slowly."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child interrupts activity, goes to adult, takes emergency backpack, holds adult's hand.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Water rises, adult shows child to stay away from flooded area.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult in safe spot, child hugs comfort object, breathes slowly."
+    ]
+  }
+}

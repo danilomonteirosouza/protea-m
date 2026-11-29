@@ -1,0 +1,127 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02314",
+    "kappa": "PM-E70E1A6218F2BF98",
+    "nivel_previsto": 4,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 3,
+    "conservador": true,
+    "n_tentativas": 2,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 16.089,
+    "tempo_imagem_s": 6.611,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "vii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2152615283,
+      "tempo_s": 7.041981700022006,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 1: passo 3 indicado, mas não mostrado na cena",
+          "quadro 1: passo 4 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Vamos para o Lugar Seguro",
+        "quadros": [
+          {
+            "texto": "Alerta e adulto",
+            "tipo": "descritivo",
+            "cena": "A sirene toca. O adulto está perto.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Fique longe da água",
+            "tipo": "orientacao",
+            "cena": "Área alagada marcada com placa. Adulto segurando mão da criança.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respire devagar",
+            "tipo": "autorregulacao",
+            "cena": "Criança segurando o objeto de conforto no ponto seguro. Paisagem tranquila.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 2152615284,
+      "tempo_s": 9.043260599981295,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro com o Papai",
+        "quadros": [
+          {
+            "texto": "Alerta e adulto, mochila, mão",
+            "tipo": "descritivo",
+            "cena": "A criança está brincando no jardim quando vê uma placa com alerta visual de água. Ela corre até o pai, que está sentado na varanda. Ele segura a mão da criança e entrega a mochila de emergência.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Ficar longe da água",
+            "tipo": "orientacao",
+            "cena": "A água está subindo no jardim, mas o adulto segura a mão da criança, afastando-a. A água é representada pela água visível no jardim.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar devagar",
+            "tipo": "autorregulacao",
+            "cena": "A criança está sentada com o adulto no sofá, respirando devagar e abraçando o objeto de conforto. O adulto segura a mão da criança.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.15974639999331,
+    "cenas_traduzidas": [
+      "Child playing in garden, sees visual water warning sign, runs to father on balcony. Father holds child's hand, gives emergency backpack.",
+      "Water rising in garden, adult holds child's hand, moves child away. Visible water in garden.",
+      "Child and adult on sofa, child breathing slowly, hugging comfort object. Adult holds child's hand."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child playing in garden, sees visual water warning sign, runs to father on balcony. Father holds child's hand, gives emergency backpack.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Water rising in garden, adult holds child's hand, moves child away. Visible water in garden.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult on sofa, child breathing slowly, hugging comfort object. Adult holds child's hand."
+    ]
+  }
+}

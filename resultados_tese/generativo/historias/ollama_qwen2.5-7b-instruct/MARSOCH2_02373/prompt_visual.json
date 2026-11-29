@@ -1,0 +1,47 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 4 quadros numerados da esquerda para a direita e de cima para baixo.\nQuadro 1: A sirene da defesa civil soa. A criança vê a placa com desenho de água. O adulto está perto, com um abafador no ouvido..\nQuadro 2: A criança pega a mochila de emergência. Aperta a mão do adulto. A mochila contém brinquedo conhecido..\nQuadro 3: A área alagada está marcada com faixa vermelha. O adulto segura a mão da criança..\nQuadro 4: O adulto e a criança estão no ponto seguro. O adulto coloca o abafador e a criança abraça o brinquedo..\nSem texto na página (o adulto narra).",
+  "estilo": "fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 2,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      },
+      {
+        "quadro": 4,
+        "linha": 2,
+        "coluna": 2
+      }
+    ],
+    "celulas_vazias": []
+  },
+  "cenas": [
+    "A sirene da defesa civil soa. A criança vê a placa com desenho de água. O adulto está perto, com um abafador no ouvido.",
+    "A criança pega a mochila de emergência. Aperta a mão do adulto. A mochila contém brinquedo conhecido.",
+    "A área alagada está marcada com faixa vermelha. O adulto segura a mão da criança.",
+    "O adulto e a criança estão no ponto seguro. O adulto coloca o abafador e a criança abraça o brinquedo."
+  ],
+  "textos": [
+    "Alerta e adulto",
+    "Mochila e mão",
+    "Fique longe da água",
+    "Respirar devagar"
+  ],
+  "titulo": "Seguro com a Água",
+  "imprimir_texto": false,
+  "estilo_en": "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}

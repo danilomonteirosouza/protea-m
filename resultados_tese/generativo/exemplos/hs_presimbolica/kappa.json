@@ -1,20 +1,20 @@
 {
-  "kappa": "PM-616B468764AC732A",
+  "kappa": "PM-3059A74BA512410E",
   "componentes": {
-    "registro": "MARSOCH2_00002",
+    "registro": "MARSOCH2_00070",
     "especificacao": {
       "hs_representacao_visual": 0,
       "hs_texto": 0,
       "hs_acoes_por_instrucao": 1,
       "hs_numero_quadros": 3,
       "hs_mediacao_adulto": 0,
-      "hs_restricao_auditiva": 1,
-      "hs_restricao_visual": 1,
+      "hs_restricao_auditiva": 0,
+      "hs_restricao_visual": 0,
       "hs_restricao_tatil": 0,
       "hs_restricao_vestibular": 0,
       "hs_restricao_oral": 0,
       "hs_reforco_seguranca": 0,
-      "hs_quadro_autorregulacao": 1,
+      "hs_quadro_autorregulacao": 0,
       "nivel_efetivo": 1,
       "conservador": false
     },
@@ -26,24 +26,24 @@
     "idioma": "pt-BR",
     "provedor_texto": {
       "provedor": "ollama",
-      "modelo": "qwen2.5:7b-instruct",
-      "versao": "digest=845dbda0ea48;ollama=0.40.19",
+      "modelo": "qwen2.5:14b-instruct",
+      "versao": "digest=7cdf5a0187d5;ollama=0.40.19",
       "base_url": "http://localhost:11434"
     },
     "provedor_imagem": {
-      "provedor": "offline",
-      "modelo": "renderizador-pil",
-      "versao": "renderizador-pil-1.0",
+      "provedor": "diffusers",
+      "modelo": "stabilityai/sdxl-turbo",
+      "versao": "diffusers=0.43.0;torch=2.14.1+cu126",
       "modo": "quadros",
       "base_url": "",
-      "tamanho": "1024x1536"
+      "tamanho": "512x512"
     },
     "semente_global": 20261128,
-    "semente": 796151223,
+    "semente": 2188266522,
     "versao_codigo": "protea_m 2.0.0.dev0",
     "versao_modelo_preditivo": "arquivo:predicoes_teste.csv",
-    "hash_instrucao": "fc9ffd790ddb",
-    "hash_roteiro": "4db93d4dd64e"
+    "hash_instrucao": "a013170d5292",
+    "hash_roteiro": "aa3b44b3deb0"
   },
-  "gerado_em": "2026-11-29T08:36:41+00:00"
+  "gerado_em": "2026-11-29T19:39:18+00:00"
 }

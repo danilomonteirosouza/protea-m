@@ -1,0 +1,45 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: fotografia realista, com o adulto modelando um gesto convencional (apontar, acenar); cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 3 quadros numerados da esquerda para a direita e de cima para baixo; a última célula fica vazia.\nQuadro 1: Criança vê um aviso de alerta e se dirige ao adulto. Criança pega uma mochila indicada e segura a mão do adulto..\nQuadro 2: Criança e adulto caminham juntos, mostrando a área alagada e indicando que é para ficar longe..\nQuadro 3: Criança e adulto no ponto seguro, criança abraça um objeto de conforto e respira devagar..\nSem texto na página (o adulto narra).",
+  "estilo": "fotografia realista, com o adulto modelando um gesto convencional (apontar, acenar); cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 2,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      }
+    ],
+    "celulas_vazias": [
+      {
+        "linha": 2,
+        "coluna": 2
+      }
+    ]
+  },
+  "cenas": [
+    "Criança vê um aviso de alerta e se dirige ao adulto. Criança pega uma mochila indicada e segura a mão do adulto.",
+    "Criança e adulto caminham juntos, mostrando a área alagada e indicando que é para ficar longe.",
+    "Criança e adulto no ponto seguro, criança abraça um objeto de conforto e respira devagar."
+  ],
+  "textos": [
+    "Ir ao adulto",
+    "Ficar longe da água",
+    "Respirar calmo"
+  ],
+  "titulo": "Ficar Seguro em Inundação",
+  "imprimir_texto": false,
+  "estilo_en": "realistic photograph, adult modeling a conventional gesture such as pointing; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}

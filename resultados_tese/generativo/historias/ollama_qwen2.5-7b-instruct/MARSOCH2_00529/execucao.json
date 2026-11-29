@@ -1,0 +1,84 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00529",
+    "kappa": "PM-6F099F7281702176",
+    "nivel_previsto": 5,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 4,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 9.767,
+    "tempo_imagem_s": 6.901,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2296277788,
+      "tempo_s": 9.76592580002034,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro na Chuva",
+        "quadros": [
+          {
+            "texto": "Alerta e adulto",
+            "tipo": "descritivo",
+            "cena": "Placa com desenho de água e sirene ligada. Adulto está próximo.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Mochila e mão",
+            "tipo": "descritivo",
+            "cena": "Adulto segura mochila de emergência. Criança segura mão do adulto.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Mãos longe da água",
+            "tipo": "orientacao",
+            "cena": "Área alagada marcada com linha amarela. Água está parcialmente visível.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirando devagar",
+            "tipo": "autorregulacao",
+            "cena": "Ponto seguro. Criança segura objeto de conforto. Adulto segura o colo da criança.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 3.6508269000041764,
+    "cenas_traduzidas": [
+      "Water design plaque with siren on. Adult nearby.",
+      "Adult holds emergency backpack. Child holds adult's hand.",
+      "Flooding area marked with yellow line. Water partially visible.",
+      "Safe zone. Child holds comfort object. Adult holds child's collar."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Water design plaque with siren on. Adult nearby.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Adult holds emergency backpack. Child holds adult's hand.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Flooding area marked with yellow line. Water partially visible.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Safe zone. Child holds comfort object. Adult holds child's collar."
+    ]
+  }
+}

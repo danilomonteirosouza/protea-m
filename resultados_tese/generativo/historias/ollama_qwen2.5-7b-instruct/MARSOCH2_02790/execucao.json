@@ -1,0 +1,93 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02790",
+    "kappa": "PM-D8E25295CC07AFC5",
+    "nivel_previsto": 7,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 7,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 10.622,
+    "tempo_imagem_s": 8.368,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 4094345429,
+      "tempo_s": 10.621376700000837,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Sair para o Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "Alerta sonoro",
+            "tipo": "descritivo",
+            "cena": "Criança brinca no jardim. Ouve sirene. Criança olha para adulto.",
+            "passos": [
+              1
+            ]
+          },
+          {
+            "texto": "Ir até adulto",
+            "tipo": "descritivo",
+            "cena": "Criança caminha para adulto. Adulto está do lado de fora casa.",
+            "passos": [
+              2
+            ]
+          },
+          {
+            "texto": "Pegar mochila",
+            "tipo": "descritivo",
+            "cena": "Criança pega mochila. Adulto segura mão da criança.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "Manter mão",
+            "tipo": "descritivo",
+            "cena": "Criança e adulto caminham juntos. Criança segura mão do adulto.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "Ficar perto",
+            "tipo": "orientacao",
+            "cena": "Área alagada marcada. Criança e adulto no ponto seguro. Água alta perto casa.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.306923500000266,
+    "cenas_traduzidas": [
+      "Child plays in garden. Hear siren. Child looks at adult.",
+      "Child walks to adult. Adult is outside house.",
+      "Child picks up backpack. Adult holds child's hand.",
+      "Child and adult walk together. Child holds adult's hand.",
+      "Flooded area marked. Child and adult at safe point. High water near house."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "simple children's picture book illustration, clear shapes; calm and safe scene, people with relaxed expressions, no text, no letters. Child plays in garden. Hear siren. Child looks at adult.",
+      "simple children's picture book illustration, clear shapes; calm and safe scene, people with relaxed expressions, no text, no letters. Child walks to adult. Adult is outside house.",
+      "simple children's picture book illustration, clear shapes; calm and safe scene, people with relaxed expressions, no text, no letters. Child picks up backpack. Adult holds child's hand.",
+      "simple children's picture book illustration, clear shapes; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult walk together. Child holds adult's hand.",
+      "simple children's picture book illustration, clear shapes; calm and safe scene, people with relaxed expressions, no text, no letters. Flooded area marked. Child and adult at safe point. High water near house."
+    ]
+  }
+}

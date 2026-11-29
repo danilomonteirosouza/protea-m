@@ -1,8 +1,8 @@
 {
-  "provisorio": true,
-  "data": "2026-11-29T09:04:36+00:00",
-  "comando": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\protea_m\\__main__.py experimento --predicoes resultados_tese/preditivo/smoke/predicoes_teste.csv --explicador finite_difference --n-por-estrato 1 --provisorio --provedores-texto ollama:qwen2.5:7b-instruct",
-  "tempo_execucao_s": 1868.3,
+  "provisorio": false,
+  "data": "2026-11-29T20:14:43+00:00",
+  "comando": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\protea_m\\__main__.py reproduzir --provedor ollama",
+  "tempo_execucao_s": 2235.2,
   "codigo": {
     "protea_m": "2.0.0.dev0",
     "python": "3.11.9",
@@ -24,31 +24,84 @@
   },
   "provedores": [
     {
+      "slug": "ollama_qwen2.5-14b-instruct",
+      "configuracao": {
+        "texto": {
+          "provedor": "ollama",
+          "modelo": "qwen2.5:14b-instruct",
+          "base_url": "http://localhost:11434",
+          "timeout": 180.0,
+          "extra": {
+            "temperatura": 0.7,
+            "json_mode": "schema",
+            "effort": null,
+            "num_gpu": null
+          },
+          "api_key_configurada": false
+        },
+        "imagem": {
+          "provedor": "diffusers",
+          "modelo": "stabilityai/sdxl-turbo",
+          "base_url": "",
+          "timeout": 300.0,
+          "extra": {
+            "tamanho": "512x512",
+            "modo": "quadros",
+            "passos": 2,
+            "guidance": 0.0,
+            "traduzir": "en",
+            "response_format": null,
+            "cpu_offload": false
+          },
+          "api_key_configurada": false
+        },
+        "semente": 20261128,
+        "max_tentativas": 3,
+        "idioma": "pt-BR",
+        "cenario": "inundacao"
+      },
+      "texto": {
+        "provedor": "ollama",
+        "modelo": "qwen2.5:14b-instruct",
+        "versao": "digest=7cdf5a0187d5;ollama=0.40.19",
+        "base_url": "http://localhost:11434"
+      },
+      "imagem": {
+        "provedor": "diffusers",
+        "modelo": "stabilityai/sdxl-turbo",
+        "versao": "diffusers=0.43.0;torch=2.14.1+cu126",
+        "modo": "quadros",
+        "base_url": "",
+        "tamanho": "512x512"
+      }
+    },
+    {
       "slug": "ollama_qwen2.5-7b-instruct",
       "configuracao": {
         "texto": {
           "provedor": "ollama",
           "modelo": "qwen2.5:7b-instruct",
           "base_url": "http://localhost:11434",
-          "timeout": 600.0,
+          "timeout": 180.0,
           "extra": {
             "temperatura": 0.7,
             "json_mode": "schema",
-            "num_gpu": "0"
+            "effort": null,
+            "num_gpu": null
           },
           "api_key_configurada": false
         },
         "imagem": {
-          "provedor": "offline",
-          "modelo": "renderizador-pil",
+          "provedor": "diffusers",
+          "modelo": "stabilityai/sdxl-turbo",
           "base_url": "",
           "timeout": 300.0,
           "extra": {
-            "tamanho": "1024x1536",
-            "modo": "pagina",
+            "tamanho": "512x512",
+            "modo": "quadros",
             "passos": 2,
             "guidance": 0.0,
-            "traduzir": "nao",
+            "traduzir": "en",
             "response_format": null,
             "cpu_offload": false
           },
@@ -66,16 +119,16 @@
         "base_url": "http://localhost:11434"
       },
       "imagem": {
-        "provedor": "offline",
-        "modelo": "renderizador-pil",
-        "versao": "renderizador-pil-1.0",
+        "provedor": "diffusers",
+        "modelo": "stabilityai/sdxl-turbo",
+        "versao": "diffusers=0.43.0;torch=2.14.1+cu126",
         "modo": "quadros",
         "base_url": "",
-        "tamanho": "1024x1536"
+        "tamanho": "512x512"
       }
     }
   ],
-  "provedor_principal": "ollama_qwen2.5-7b-instruct",
+  "provedor_principal": "ollama_qwen2.5-14b-instruct",
   "cenario": {
     "id": "inundacao",
     "versao": "1.0",
@@ -83,97 +136,125 @@
   },
   "idioma": "pt-BR",
   "entradas": {
-    "predicoes": "resultados_tese\\preditivo\\smoke\\predicoes_teste.csv",
-    "predicoes_sha256": "028173fd38e62ff43d45a475b9c261f8012bd77c1a86cf092c3b064bdf3bd5db",
+    "predicoes": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\resultados_tese\\preditivo\\predicoes_teste.csv",
+    "predicoes_sha256": "2bb19c8ddb747f4fc4ef2f5f876c5553feb79b9ef2043174a571f438d485ff35",
     "explicador": "finite_difference",
     "marsoch": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\marsoch\\v2\\marsoch_v2.csv",
     "marsoch_sha256": "d049c006a7b1a201cc76f7d3d488fe95b0d01358748f2c9dcdeea869a6e6606e"
   },
   "amostra": {
     "semente": 20261128,
-    "n_por_estrato": 1,
+    "n_por_estrato": 3,
     "ids": [
-      "MARSOCH2_00099",
-      "MARSOCH2_00002",
-      "MARSOCH2_00094",
-      "MARSOCH2_00040",
-      "MARSOCH2_00007",
-      "MARSOCH2_00063",
-      "MARSOCH2_00073",
-      "MARSOCH2_00036",
-      "MARSOCH2_00069",
-      "MARSOCH2_00035",
-      "MARSOCH2_00034",
-      "MARSOCH2_00042",
-      "MARSOCH2_00018",
-      "MARSOCH2_00065"
+      "MARSOCH2_00566",
+      "MARSOCH2_02186",
+      "MARSOCH2_03362",
+      "MARSOCH2_00070",
+      "MARSOCH2_00229",
+      "MARSOCH2_03076",
+      "MARSOCH2_01404",
+      "MARSOCH2_01431",
+      "MARSOCH2_02498",
+      "MARSOCH2_01213",
+      "MARSOCH2_01957",
+      "MARSOCH2_03456",
+      "MARSOCH2_00258",
+      "MARSOCH2_00945",
+      "MARSOCH2_02893",
+      "MARSOCH2_00418",
+      "MARSOCH2_01838",
+      "MARSOCH2_03380",
+      "MARSOCH2_00879",
+      "MARSOCH2_02314",
+      "MARSOCH2_02373",
+      "MARSOCH2_00427",
+      "MARSOCH2_01699",
+      "MARSOCH2_02377",
+      "MARSOCH2_00529",
+      "MARSOCH2_01026",
+      "MARSOCH2_02369",
+      "MARSOCH2_02124",
+      "MARSOCH2_02133",
+      "MARSOCH2_03043",
+      "MARSOCH2_01455",
+      "MARSOCH2_01741",
+      "MARSOCH2_02549",
+      "MARSOCH2_00520",
+      "MARSOCH2_00710",
+      "MARSOCH2_02956",
+      "MARSOCH2_01206",
+      "MARSOCH2_02394",
+      "MARSOCH2_03496",
+      "MARSOCH2_00200",
+      "MARSOCH2_02142",
+      "MARSOCH2_02790"
     ],
     "estratos": {
-      "1|ABSTER": 1,
-      "1|EXPLICAR": 1,
-      "2|ABSTER": 1,
-      "2|EXPLICAR": 1,
-      "3|ABSTER": 1,
-      "3|EXPLICAR": 1,
-      "4|ABSTER": 1,
-      "4|EXPLICAR": 1,
-      "5|ABSTER": 1,
-      "5|EXPLICAR": 1,
-      "6|ABSTER": 1,
-      "6|EXPLICAR": 1,
-      "7|ABSTER": 1,
-      "7|EXPLICAR": 1
+      "1|ABSTER": 3,
+      "1|EXPLICAR": 3,
+      "2|ABSTER": 3,
+      "2|EXPLICAR": 3,
+      "3|ABSTER": 3,
+      "3|EXPLICAR": 3,
+      "4|ABSTER": 3,
+      "4|EXPLICAR": 3,
+      "5|ABSTER": 3,
+      "5|EXPLICAR": 3,
+      "6|ABSTER": 3,
+      "6|EXPLICAR": 3,
+      "7|ABSTER": 3,
+      "7|EXPLICAR": 3
     }
   },
   "exemplos": {
     "hs_presimbolica": {
-      "id": "MARSOCH2_00002",
-      "kappa": "PM-616B468764AC732A",
+      "id": "MARSOCH2_00070",
+      "kappa": "PM-3059A74BA512410E",
       "nivel_previsto": 1,
       "decisao_cefc": "EXPLICAR",
       "contingencia": false,
-      "n_tentativas": 1,
+      "n_tentativas": 2,
       "especificacao": {
         "representacao_visual": "fotografias reais do próprio ambiente da criança + objeto de referência concreto apresentado junto",
         "texto": "sem texto na página: o adulto narra",
         "acoes_por_instrucao": "1 ação por instrução",
         "numero_quadros": "3 quadros",
         "mediacao_adulto": "adulto lê, modela e conduz fisicamente cada passo",
-        "restricoes_ativas": [
-          "auditiva",
-          "visual"
-        ],
+        "restricoes_ativas": [],
         "reforco_seguranca": false,
-        "quadro_autorregulacao": true,
+        "quadro_autorregulacao": false,
         "nivel_efetivo": 1,
         "formato": "padrão"
       }
     },
     "hs_simbolica": {
-      "id": "MARSOCH2_00035",
-      "kappa": "PM-15390E83755B5E3B",
-      "nivel_previsto": 5,
+      "id": "MARSOCH2_00200",
+      "kappa": "PM-83BF22EC0A8EA412",
+      "nivel_previsto": 7,
       "decisao_cefc": "EXPLICAR",
       "contingencia": false,
-      "n_tentativas": 3,
+      "n_tentativas": 1,
       "especificacao": {
-        "representacao_visual": "fotografias ou desenhos realistas (símbolos concretos: parecem com o que representam)",
-        "texto": "uma palavra-chave por quadro",
-        "acoes_por_instrucao": "até 2 ações por instrução",
-        "numero_quadros": "4 quadros",
-        "mediacao_adulto": "adulto lê e aponta cada quadro; criança observa e imita",
+        "representacao_visual": "ilustrações com frases curtas (linguagem: combinação de símbolos)",
+        "texto": "frase curta por quadro (até 5 palavras)",
+        "acoes_por_instrucao": "até 3 ações por instrução",
+        "numero_quadros": "5 quadros",
+        "mediacao_adulto": "leitura compartilhada: criança acompanha e responde",
         "restricoes_ativas": [
-          "auditiva"
+          "auditiva",
+          "visual",
+          "tátil",
+          "oral/olfativa"
         ],
-        "reforco_seguranca": true,
+        "reforco_seguranca": false,
         "quadro_autorregulacao": true,
-        "nivel_efetivo": 5,
+        "nivel_efetivo": 7,
         "formato": "padrão"
       }
     },
     "hs_conservadora": {
-      "id": "MARSOCH2_00007",
-      "kappa": "PM-FB01BCFF321DCCC2",
+      "id": "MARSOCH2_00258",
+      "kappa": "PM-F766403E91E5A139",
       "nivel_previsto": 3,
       "decisao_cefc": "ABSTER",
       "contingencia": false,

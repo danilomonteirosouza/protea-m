@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_01699",
+    "kappa": "PM-FE39FB64D9725D65",
+    "nivel_previsto": 4,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 4,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 15.946,
+    "tempo_imagem_s": 7.991,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2633436261,
+      "tempo_s": 15.945279400009895,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Ficar Seguro em Inundação",
+        "quadros": [
+          {
+            "texto": "Ir ao adulto",
+            "tipo": "descritivo",
+            "cena": "Criança vê um aviso de alerta e se dirige ao adulto. Criança pega uma mochila indicada e segura a mão do adulto.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Ficar longe da água",
+            "tipo": "orientacao",
+            "cena": "Criança e adulto caminham juntos, mostrando a área alagada e indicando que é para ficar longe.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar calmo",
+            "tipo": "autorregulacao",
+            "cena": "Criança e adulto no ponto seguro, criança abraça um objeto de conforto e respira devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.330044500005897,
+    "cenas_traduzidas": [
+      "Child sees warning sign and approaches adult. Child grabs indicated backpack and holds adult's hand.",
+      "Child and adult walk together, pointing out flooded area and indicating to stay away.",
+      "Child and adult at safe spot, child hugs comfort item and breathes slowly."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph, adult modeling a conventional gesture such as pointing; calm and safe scene, people with relaxed expressions, no text, no letters. Child sees warning sign and approaches adult. Child grabs indicated backpack and holds adult's hand.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult walk together, pointing out flooded area and indicating to stay away.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult at safe spot, child hugs comfort item and breathes slowly."
+    ]
+  }
+}

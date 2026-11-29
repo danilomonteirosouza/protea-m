@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00879",
+    "kappa": "PM-3B01F53EF87C1110",
+    "nivel_previsto": 4,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 3,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 8.324,
+    "tempo_imagem_s": 7.592,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 618518418,
+      "tempo_s": 8.322370699985186,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro e Calmo",
+        "quadros": [
+          {
+            "texto": "Alerta, adulto, mochila, mão",
+            "tipo": "descritivo",
+            "cena": "A criança vê o aviso visual calmo e corre para o adulto, que segura a mão da criança e entrega a mochila de emergência.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Fique longe da água",
+            "tipo": "orientacao",
+            "cena": "A área alagada está marcada com uma faixa amarela. A criança mantém distância, segurando a mão do adulto.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar devagar",
+            "tipo": "autorregulacao",
+            "cena": "O ponto seguro é um pátio com árvores e uma rede de piquenique. A criança abraça o objeto de conforto e respira devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.086539899988566,
+    "cenas_traduzidas": [
+      "A criança corre para o adulto segurando a mão da criança, que vê um aviso visual calmo. A mochila de emergência é entregue.",
+      "Uma faixa amarela marca a área alagada. A criança segura a mão do adulto, mantendo distância da água.",
+      "O pátio com árvores e rede de piquenique é o ponto seguro. A criança abraça o objeto de conforto e respira devagar."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. A criança corre para o adulto segurando a mão da criança, que vê um aviso visual calmo. A mochila de emergência é entregue.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Uma faixa amarela marca a área alagada. A criança segura a mão do adulto, mantendo distância da água.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. O pátio com árvores e rede de piquenique é o ponto seguro. A criança abraça o objeto de conforto e respira devagar."
+    ]
+  }
+}

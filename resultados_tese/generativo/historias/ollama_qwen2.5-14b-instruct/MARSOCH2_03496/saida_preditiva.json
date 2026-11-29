@@ -1,0 +1,19 @@
+{
+  "id": "MARSOCH2_03496",
+  "nivel_previsto": 7,
+  "p_calibrada": [
+    0.00249416775810333,
+    0.0036082582631031057,
+    0.004433626365564955,
+    0.002089608391291395,
+    0.0018968212816492963,
+    0.13293987536569982,
+    0.8525376425745882
+  ],
+  "f_binaria": 0.9873743392219373,
+  "pred_binaria": 1,
+  "decisao_cefc": "ABSTER",
+  "explicador": "finite_difference",
+  "top3": [],
+  "versao_modelo": "arquivo:predicoes_teste.csv"
+}

@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00427",
+    "kappa": "PM-E38B50FC9B17187A",
+    "nivel_previsto": 4,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 4,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 10.001,
+    "tempo_imagem_s": 6.679,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1236696933,
+      "tempo_s": 9.999528999993345,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Ir para o Lugar Seguro",
+        "quadros": [
+          {
+            "texto": "Alerta, adulto, mochila, mão",
+            "tipo": "descritivo",
+            "cena": "A criança percebe a sirene da defesa civil e avista a placa com desenho de água. Ela vai até o adulto, que entrega a mochila de emergência. Juntos, seguram-se pela mão.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Não se aproximar da água",
+            "tipo": "orientacao",
+            "cena": "A cena mostra a área alagada com marcas amarelas no chão. O adulto aponta para a água, indicando que a criança deve se manter longe.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar devagar",
+            "tipo": "autorregulacao",
+            "cena": "A criança abraça o objeto de conforto enquanto o adulto coloca o abafador. Eles estão em um local seguro, olhando para frente.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.1945887000183575,
+    "cenas_traduzidas": [
+      "Child notices emergency civil siren, sees water symbol sign. Approaches adult who hands over emergency backpack. Hold hands together.",
+      "Flooded area with yellow water marks on floor. Adult points at water, telling child to stay back.",
+      "Child hugs comfort object while adult puts on respirator. They are in a safe spot, looking ahead."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child notices emergency civil siren, sees water symbol sign. Approaches adult who hands over emergency backpack. Hold hands together.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Flooded area with yellow water marks on floor. Adult points at water, telling child to stay back.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child hugs comfort object while adult puts on respirator. They are in a safe spot, looking ahead."
+    ]
+  }
+}

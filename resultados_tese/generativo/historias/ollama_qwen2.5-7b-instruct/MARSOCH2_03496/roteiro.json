@@ -1,0 +1,46 @@
+{
+  "titulo": "Seguro com o adulto",
+  "quadros": [
+    {
+      "texto": "alerta",
+      "tipo": "descritivo",
+      "cena": "A criança vê uma placa de alerta com desenho de água. O adulto está perto, com expressão preocupada.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "mochila",
+      "tipo": "descritivo",
+      "cena": "A criança vê sua mochila de emergência pronta. Ela pega o objeto de conforto.",
+      "passos": [
+        3
+      ]
+    },
+    {
+      "texto": "mão",
+      "tipo": "descritivo",
+      "cena": "A criança segura a mão do adulto. Juntos, eles caminham para o carro.",
+      "passos": [
+        4
+      ]
+    },
+    {
+      "texto": "longe",
+      "tipo": "orientacao",
+      "cena": "A água alaga a área. O adulto indica para a criança ficar longe dela.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "respirar",
+      "tipo": "autorregulacao",
+      "cena": "A criança respira devagar, segurando seu objeto de conforto. O adulto fica perto, oferecendo abafador.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

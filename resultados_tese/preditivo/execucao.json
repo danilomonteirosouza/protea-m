@@ -1,0 +1,24 @@
+{
+ "config_hash": "ab750bc61db1200634e2a5315b2b7d32aa459ae3e1d0d7e4c56afad9c0a1e303",
+ "config": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\configs\\preditivo_full.yaml",
+ "perfil": "full",
+ "concluida": true,
+ "etapas": {
+  "preditivo": true,
+  "cefc": true,
+  "exportar": true,
+  "operacao": true
+ },
+ "atualizado_em": "2026-11-29T16:37:16-03:00",
+ "caminhos": {
+  "diretorio": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\resultados_tese\\preditivo",
+  "valores": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\resultados_tese\\preditivo\\valores.json",
+  "manifesto": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\resultados_tese\\preditivo\\manifesto.json",
+  "predicoes": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\resultados_tese\\preditivo\\predicoes_teste.csv",
+  "tabelas": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\resultados_tese\\preditivo\\tabelas",
+  "figuras": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\resultados_tese\\preditivo\\figuras",
+  "csv": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\resultados_tese\\preditivo\\csv",
+  "modelo_operacao": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\resultados_tese\\preditivo\\modelo_operacao",
+  "execucao": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\resultados_tese\\preditivo\\execucao.json"
+ }
+}

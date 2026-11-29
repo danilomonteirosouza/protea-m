@@ -1,0 +1,126 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_03043",
+    "kappa": "PM-67B0E2EB0CCAEDB8",
+    "nivel_previsto": 5,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 5,
+    "conservador": false,
+    "n_tentativas": 2,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 26.286,
+    "tempo_imagem_s": 7.421,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "vii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2393799563,
+      "tempo_s": 13.556291700020665,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 1: passo 2 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Proteção da Água",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "Uma criança interrompe uma atividade ao ouvir um alarme.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança pega a mochila de emergência e caminha com o adulto, segurando a mão dele.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "água",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto estão em um local seguro, longe da água.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 2393799564,
+      "tempo_s": 12.72911089999252,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Segurança na Inundação",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "Criança brincando e um adulto mostrando um sinal de alerta.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "Criança e adulto caminhando juntos, com a criança segurando uma mochila e a mão do adulto.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "água",
+            "tipo": "orientacao",
+            "cena": "Criança e adulto no ponto seguro, a criança observando a área alagada de longe.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.768144700006815,
+    "cenas_traduzidas": [
+      "Child playing, adult showing warning sign.",
+      "Child and adult walking together, child holding backpack, adult holding child's hand.",
+      "Child and adult at safe spot, child looking at flooded area from a distance."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic illustration that looks like the real objects and place; calm and safe scene, people with relaxed expressions, no text, no letters. Child playing, adult showing warning sign.",
+      "realistic illustration that looks like the real objects and place; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult walking together, child holding backpack, adult holding child's hand.",
+      "realistic illustration that looks like the real objects and place; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult at safe spot, child looking at flooded area from a distance."
+    ]
+  }
+}

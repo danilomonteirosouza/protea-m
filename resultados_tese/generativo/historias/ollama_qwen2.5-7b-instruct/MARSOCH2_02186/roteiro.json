@@ -1,0 +1,32 @@
+{
+  "titulo": "Seguro com a Nossa Família",
+  "quadros": [
+    {
+      "texto": "Alerta e adulto",
+      "tipo": "descritivo",
+      "cena": "Placa com sinal de água e adulto segurando criança no colo. Mostra mochila de emergência ao lado.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Ficar longe da água",
+      "tipo": "orientacao",
+      "cena": "Área alagada com marcas de água e adulto puxando criança para longe.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respirando devagar",
+      "tipo": "autorregulacao",
+      "cena": "Ponto seguro com adulto e criança abraçando objeto de conforto. Criança fazendo respiração lenta.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_01838",
+    "kappa": "PM-66AF90206D30B6F4",
+    "nivel_previsto": 3,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 3,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 15.368,
+    "tempo_imagem_s": 8.22,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2150644798,
+      "tempo_s": 15.367899799981387,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro na Inundação",
+        "quadros": [
+          {
+            "texto": "Alerta!",
+            "tipo": "descritivo",
+            "cena": "A criança interrompe a brincadeira e vai até o adulto de referência.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Mochila",
+            "tipo": "descritivo",
+            "cena": "A criança pega a mochila de emergência indicada pelo adulto.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "Mão",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mão do adulto e segue em direção ao ponto seguro.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "Fique seguro",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto estão no ponto seguro, longe da água.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.697005699999863,
+    "cenas_traduzidas": [
+      "Child stops play, goes to adult.",
+      "Child takes emergency backpack indicated by adult.",
+      "Child holds adult's hand, follows to safe point.",
+      "Child and adult at safe point, away from water."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child stops play, goes to adult.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child takes emergency backpack indicated by adult.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child holds adult's hand, follows to safe point.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult at safe point, away from water."
+    ]
+  }
+}

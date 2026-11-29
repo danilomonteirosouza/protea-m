@@ -1,0 +1,71 @@
+{
+  "data": "2026-11-29T20:14:44+00:00",
+  "comando": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\protea_m\\__main__.py reproduzir --provedor ollama",
+  "codigo": {
+    "protea_m": "2.0.0.dev0",
+    "git_commit": "0d737bc22f104483b3683ca31f379a0e2bf1c0b0",
+    "python": "3.11.9",
+    "plataforma": "Windows-10-10.0.26200-SP0"
+  },
+  "provedor": {
+    "escolhido": "ollama",
+    "texto": {
+      "provedor": "ollama",
+      "modelo": "qwen2.5:14b-instruct",
+      "versao": "digest=7cdf5a0187d5;ollama=0.40.19",
+      "base_url": "http://localhost:11434"
+    },
+    "imagem": {
+      "provedor": "diffusers",
+      "modelo": "stabilityai/sdxl-turbo",
+      "versao": "diffusers=0.43.0;torch=2.14.1+cu126",
+      "modo": "quadros",
+      "base_url": "",
+      "tamanho": "512x512"
+    },
+    "comparacao": [
+      {
+        "provedor": "ollama",
+        "modelo": "qwen2.5:7b-instruct",
+        "versao": "digest=845dbda0ea48;ollama=0.40.19",
+        "base_url": "http://localhost:11434"
+      }
+    ],
+    "escolha_imagem": "imagem local (diffusers com GPU CUDA)",
+    "api_key": "não fornecida"
+  },
+  "sementes": {
+    "geracao": 20261128,
+    "amostra": 20261128,
+    "n_por_estrato": 3,
+    "max_tentativas_R": 3
+  },
+  "preditivo": {
+    "config": "configs/preditivo_full.yaml",
+    "config_hash": "ab750bc61db1200634e2a5315b2b7d32aa459ae3e1d0d7e4c56afad9c0a1e303",
+    "perfil": "full",
+    "reutilizado": true,
+    "diretorio": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\resultados_tese\\preditivo",
+    "manifesto_sha256": "54fc18561872a93f50d771cef1daae1ba2b05c9e2b6054f9d5b1891abfc9a7d1",
+    "predicoes_sha256": "2bb19c8ddb747f4fc4ef2f5f876c5553feb79b9ef2043174a571f438d485ff35"
+  },
+  "generativo": {
+    "diretorio": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\resultados_tese\\generativo",
+    "manifesto_sha256": "e47a7f01a9563024c2cee6324e947964f82f965cd6d8c93aaab09b893626549d",
+    "provisorio": false
+  },
+  "placeholders": {
+    "mapa": true,
+    "total": 408,
+    "preenchidos": 244,
+    "pendentes": 164
+  },
+  "tempos_s": {
+    "preditivo_s": 1.6,
+    "generativo_s": 2235.3
+  },
+  "verificacao": {
+    "ok": true,
+    "problemas": []
+  }
+}

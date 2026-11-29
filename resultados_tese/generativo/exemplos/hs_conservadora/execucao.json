@@ -1,7 +1,7 @@
 {
   "resumo": {
-    "id": "MARSOCH2_00007",
-    "kappa": "PM-FB01BCFF321DCCC2",
+    "id": "MARSOCH2_00258",
+    "kappa": "PM-F766403E91E5A139",
     "nivel_previsto": 3,
     "decisao_cefc": "ABSTER",
     "nivel_efetivo": 2,
@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 57.64,
-    "tempo_imagem_s": 0.019,
+    "tempo_roteiro_s": 16.684,
+    "tempo_imagem_s": 8.039,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -18,19 +18,19 @@
   "tentativas": [
     {
       "r": 1,
-      "semente": 1852783302,
-      "tempo_s": 57.63737910000782,
+      "semente": 3976620172,
+      "tempo_s": 16.68193560000509,
       "erro": null,
       "valido": true,
       "violadas": [],
       "detalhes": {},
       "resposta": {
-        "titulo": "Seguro e Calmo",
+        "titulo": "Vamos para o Ponto Seguro",
         "quadros": [
           {
-            "texto": "Alerta, adulto, mochila, mão",
+            "texto": "Adulto avisa",
             "tipo": "descritivo",
-            "cena": "A criança está na sala, brincando. Pode ver uma placa com o alerta da defesa civil. O adulto está sentado no sofá. Mostra a mochila de emergência ao lado do adulto.",
+            "cena": "A criança interrompe a atividade ao perceber o aviso visual de alerta na parede, vai até o adulto, pega a mochila de emergência e segura a mão do adulto para ir ao ponto seguro.",
             "passos": [
               1,
               2,
@@ -39,17 +39,17 @@
             ]
           },
           {
-            "texto": "Perto, longe",
+            "texto": "Longe da água",
             "tipo": "orientacao",
-            "cena": "A área alagada está marcada com uma faixa amarela. A água está se aproximando.",
+            "cena": "A criança e o adulto evitam a área alagada, marcada no chão com cones amarelos.",
             "passos": [
               5
             ]
           },
           {
-            "texto": "Respirar devagar",
+            "texto": "Respirar calmo",
             "tipo": "autorregulacao",
-            "cena": "O ponto seguro é o sofá do adulto. A criança está abraçando o objeto de conforto.",
+            "cena": "A criança e o adulto estão no ponto seguro, a criança segura o objeto de conforto e respira lentamente.",
             "passos": [
               6
             ]
@@ -59,7 +59,17 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 2.2999884095042944e-06,
-    "modo": "offline"
+    "tempo_traducao_s": 5.386022100021364,
+    "cenas_traduzidas": [
+      "Kid stops activity, sees wall alert, goes to adult, grabs emergency bag, holds adult's hand to safe spot.",
+      "Kid and adult avoid flooded area marked with yellow cones.",
+      "Kid and adult at safe spot, kid holds comfort item, breathes slowly."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Kid stops activity, sees wall alert, goes to adult, grabs emergency bag, holds adult's hand to safe spot.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Kid and adult avoid flooded area marked with yellow cones.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Kid and adult at safe spot, kid holds comfort item, breathes slowly."
+    ]
   }
 }

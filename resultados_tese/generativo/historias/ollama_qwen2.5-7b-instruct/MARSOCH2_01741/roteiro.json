@@ -1,0 +1,39 @@
+{
+  "titulo": "Seguro com a Nossa Família",
+  "quadros": [
+    {
+      "texto": "alerta",
+      "tipo": "descritivo",
+      "cena": "A sirene da defesa civil e a placa com desenho de água. A criança está brincando com brinquedos. O adulto está sentado na cadeira, olhando-a com um sorriso.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "mochila",
+      "tipo": "descritivo",
+      "cena": "A criança segura a mochila de emergência. O adulto segura a mão da criança. Um relógio de parede marca 15 minutos.",
+      "passos": [
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "longe",
+      "tipo": "orientacao",
+      "cena": "A área marcada com água. O adulto segura a mão da criança, mantendo distância da água.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "respirar",
+      "tipo": "autorregulacao",
+      "cena": "O ponto seguro com o adulto. A criança abraça o objeto de conforto e respira devagar.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

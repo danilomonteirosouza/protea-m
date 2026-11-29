@@ -1,0 +1,163 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02394",
+    "kappa": "PM-9FEBD64929AC6BF4",
+    "nivel_previsto": 7,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 6,
+    "conservador": true,
+    "n_tentativas": 2,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 22.193,
+    "tempo_imagem_s": 11.812,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "iii",
+        "vii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 3707899843,
+      "tempo_s": 9.996881400002167,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "iii",
+        "vii"
+      ],
+      "detalhes": {
+        "iii": [
+          "quadro 5: 2 palavras (limite 1)"
+        ],
+        "vii": [
+          "quadro 1: passo 2 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Seguro com a Água",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "Placa com desenho de água e sirene sonora ligada. A criança está brincando e para ao perceber o alerta visual e o som do celular.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança vê a mochila de emergência no chão e caminha até ela.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "mão",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mão do adulto e caminha junto com ele.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "A água alaga a área próxima. O adulto e a criança permanecem longe dela.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "ponto seguro",
+            "tipo": "autorregulacao",
+            "cena": "A criança abraça o objeto de conforto e respira devagar. Estão em um local seguro, com o adulto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 3707899844,
+      "tempo_s": 12.19094739999855,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro na Chuva",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "Sirene da defesa civil e aviso visual calmo (placa com desenho de água) na parede. A criança está brincando com blocos no chão, olha para a parede e para o adulto.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A mochila de emergência está no chão ao lado do adulto. A criança caminha até a mochila e segura-a.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "mãos",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mão do adulto. O adulto está sentado na poltrona, segurando a mão da criança.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "Área alagada marcada com faixa amarela. Água está nas ruas, mas a faixa amarela marca a área segura. A criança e o adulto estão perto da faixa amarela, olhando para ela.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "Ponto seguro com vista para a janela. A criança está abraçando o objeto de conforto, olhando para a janela. O adulto está ao lado, segurando a mão da criança.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 7.741738399985479,
+    "cenas_traduzidas": [
+      "Sirene da defesa civil ligada, placa com desenho de água na parede. Criança brincando com blocos no chão, olhando para a parede e para o adulto.",
+      "Mochila de emergência no chão ao lado do adulto. Criança caminhou até a mochila e está segurando-a.",
+      "Criança segurando a mão do adulto. Adulto sentado na poltrona, segurando a mão da criança.",
+      "Área alagada marcada com faixa amarela. Água nas ruas, faixa amarela indicando área segura. Criança e adulto perto da faixa amarela, olhando para ela.",
+      "Ponto seguro com vista para a janela. Criança abraçando um objeto de conforto, olhando para a janela. Adulto ao lado, segurando a mão da criança."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Sirene da defesa civil ligada, placa com desenho de água na parede. Criança brincando com blocos no chão, olhando para a parede e para o adulto.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Mochila de emergência no chão ao lado do adulto. Criança caminhou até a mochila e está segurando-a.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Criança segurando a mão do adulto. Adulto sentado na poltrona, segurando a mão da criança.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Área alagada marcada com faixa amarela. Água nas ruas, faixa amarela indicando área segura. Criança e adulto perto da faixa amarela, olhando para ela.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Ponto seguro com vista para a janela. Criança abraçando um objeto de conforto, olhando para a janela. Adulto ao lado, segurando a mão da criança."
+    ]
+  }
+}

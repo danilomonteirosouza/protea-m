@@ -1,0 +1,32 @@
+{
+  "titulo": "Segurança na Inundação",
+  "quadros": [
+    {
+      "texto": "Alerta, adulto, mochila, mão",
+      "tipo": "descritivo",
+      "cena": "A criança está na sala de estar, observando a sirene da defesa civil e o aviso visual calmo no telefone. O adulto está perto, segurando o objeto de conforto. A mochila de emergência está ao lado da cadeira do adulto.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Não se aproximar da água",
+      "tipo": "orientacao",
+      "cena": "A cena mostra a área marcada como alagada com água suja. O adulto segura a mão da criança.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respirar devagar",
+      "tipo": "autorregulacao",
+      "cena": "O adulto e a criança estão no ponto seguro, um sofá confortável. O adulto abraça a criança e o objeto de conforto está perto. Um abafador está ao lado.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

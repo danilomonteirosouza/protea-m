@@ -1,0 +1,84 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02373",
+    "kappa": "PM-E7BB809F623ECAFC",
+    "nivel_previsto": 4,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 3,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 19.517,
+    "tempo_imagem_s": 8.826,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1330143658,
+      "tempo_s": 19.51504759999807,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Vamos para o Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "Parar a brincadeira",
+            "tipo": "descritivo",
+            "cena": "A criança interrompe uma atividade ao perceber um aviso visual de inundação. Um adulto está próximo.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pegar a mochila",
+            "tipo": "descritivo",
+            "cena": "A criança pega a mochila de emergência indicada pelo adulto. O adulto segura a mão da criança.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Ficar longe da água",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto passam por uma área sinalizada com alerta de alagamento, mantendo distância.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respire devagar",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto estão em um ponto seguro, a criança segura o objeto de conforto e respira devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.295917699986603,
+    "cenas_traduzidas": [
+      "Child stops activity, sees flood warning. Adult nearby.",
+      "Child grabs emergency backpack, adult holds hand.",
+      "Child and adult walk past flood warning sign, keeping distance.",
+      "Child and adult at safe spot, child holds comfort item, breathes slowly."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stops activity, sees flood warning. Adult nearby.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child grabs emergency backpack, adult holds hand.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult walk past flood warning sign, keeping distance.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult at safe spot, child holds comfort item, breathes slowly."
+    ]
+  }
+}

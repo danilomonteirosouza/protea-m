@@ -1,0 +1,126 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00945",
+    "kappa": "PM-FC564195E01CA485",
+    "nivel_previsto": 3,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 2,
+    "conservador": true,
+    "n_tentativas": 2,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 30.522,
+    "tempo_imagem_s": 8.128,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "vii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1905881585,
+      "tempo_s": 14.49237059999723,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 1: passo 4 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Vamos para o lugar seguro",
+        "quadros": [
+          {
+            "texto": "Vai até adulto",
+            "tipo": "descritivo",
+            "cena": "A criança está brincando e vê um aviso de alerta. Ela para a brincadeira, vai até o adulto e pega o objeto de conforto. Ambos seguem juntos.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Longe da água",
+            "tipo": "orientacao",
+            "cena": "A água está alta e a criança está com o adulto, ambos estão longe da água alagada.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respira fundo",
+            "tipo": "autorregulacao",
+            "cena": "A criança está em um ponto seguro com o adulto. Ela está respirando fundo e confortável.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 1905881586,
+      "tempo_s": 16.025733999995282,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Ir para o ponto seguro",
+        "quadros": [
+          {
+            "texto": "Ir para o adulto",
+            "tipo": "descritivo",
+            "cena": "A criança interrompe a atividade ao perceber o alerta visual da sirene da defesa civil. Depois, vai até o adulto de referência e pega a mochila de emergência. A criança segura a mão do adulto.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Ficar longe da água",
+            "tipo": "orientacao",
+            "cena": "A água está marcada como alagada com fitas amarelas. O adulto mostra ao lado contrário do alagamento e a criança fica ao lado do adulto.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar calmo",
+            "tipo": "autorregulacao",
+            "cena": "A criança está no ponto seguro, sentada com o adulto. A criança usa o objeto de conforto e respira devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.499794400006067,
+    "cenas_traduzidas": [
+      "Child stops activity, sees civil defense siren, goes to adult, gets emergency backpack, holds adult's hand.",
+      "Yellow ribbons mark flooded water. Adult points opposite flood, child stands beside adult.",
+      "Child sits safely with adult, holding comfort item, breathing slowly."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stops activity, sees civil defense siren, goes to adult, gets emergency backpack, holds adult's hand.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Yellow ribbons mark flooded water. Adult points opposite flood, child stands beside adult.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child sits safely with adult, holding comfort item, breathing slowly."
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "titulo": "Ir para o Ponto Seguro",
+  "quadros": [
+    {
+      "texto": "Alerta, adulto, mochila, mão",
+      "tipo": "descritivo",
+      "cena": "A criança está brincando na sala quando vê o alerta de inundações. Corre para o adulto, que está na porta, e pega a mochila de emergência. Juntos, segurando a mão do adulto, saem para o pátio seguro.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Ficar longe da água",
+      "tipo": "orientacao",
+      "cena": "A água está subindo no pátio. A criança e o adulto estão na área segura, longe da água.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Abraçar o objeto",
+      "tipo": "autorregulacao",
+      "cena": "A criança está sentada no sofá no pátio, abraçando o objeto de conforto. O adulto está sentado ao lado, segurando a mão da criança.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

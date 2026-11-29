@@ -1,0 +1,59 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: pictogramas simples de contorno preto sobre fundo branco, com a palavra escrita; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 3 linhas, 5 quadros numerados da esquerda para a direita e de cima para baixo; a última célula fica vazia.\nQuadro 1: a criança brinca; um aviso visual calmo (placa com o desenho de água) indica o alerta e a criança para de brincar; a criança vai até o adulto, que está perto e sorri com calma; o adulto mostra que o som real pode ser alto e oferece o abafador de ouvido.\nQuadro 2: a criança pega a mochila de emergência e o objeto de conforto.\nQuadro 3: o adulto segura a mão da criança e os dois caminham juntos até o ponto seguro; o adulto avisa que o sapato pode molhar e que pode pegar a criança no colo.\nQuadro 4: o adulto segura a mão da criança, que fica perto, longe da área alagada; a área alagada fica longe, marcada com uma faixa; a criança e o adulto passam longe dela.\nQuadro 5: no ponto seguro, a criança abraça o objeto de conforto e respira devagar, com o adulto ao lado; a criança fica sentada no ponto seguro, com o adulto ao lado, até o sinal de que acabou; o lugar pode ter um cheiro diferente; a criança tem o lanche conhecido na mochila.\nTexto do quadro 1, abaixo da imagem: \"Alerta\".\nTexto do quadro 2, abaixo da imagem: \"Mochila\".\nTexto do quadro 3, abaixo da imagem: \"Mão\".\nTexto do quadro 4, abaixo da imagem: \"Perto\".\nTexto do quadro 5, abaixo da imagem: \"Calma\".",
+  "estilo": "pictogramas simples de contorno preto sobre fundo branco, com a palavra escrita; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 3,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      },
+      {
+        "quadro": 4,
+        "linha": 2,
+        "coluna": 2
+      },
+      {
+        "quadro": 5,
+        "linha": 3,
+        "coluna": 1
+      }
+    ],
+    "celulas_vazias": [
+      {
+        "linha": 3,
+        "coluna": 2
+      }
+    ]
+  },
+  "cenas": [
+    "a criança brinca; um aviso visual calmo (placa com o desenho de água) indica o alerta e a criança para de brincar; a criança vai até o adulto, que está perto e sorri com calma; o adulto mostra que o som real pode ser alto e oferece o abafador de ouvido",
+    "a criança pega a mochila de emergência e o objeto de conforto",
+    "o adulto segura a mão da criança e os dois caminham juntos até o ponto seguro; o adulto avisa que o sapato pode molhar e que pode pegar a criança no colo",
+    "o adulto segura a mão da criança, que fica perto, longe da área alagada; a área alagada fica longe, marcada com uma faixa; a criança e o adulto passam longe dela",
+    "no ponto seguro, a criança abraça o objeto de conforto e respira devagar, com o adulto ao lado; a criança fica sentada no ponto seguro, com o adulto ao lado, até o sinal de que acabou; o lugar pode ter um cheiro diferente; a criança tem o lanche conhecido na mochila"
+  ],
+  "textos": [
+    "Alerta",
+    "Mochila",
+    "Mão",
+    "Perto",
+    "Calma"
+  ],
+  "titulo": "Quando a água sobe, eu vou ao ponto seguro",
+  "imprimir_texto": true,
+  "estilo_en": "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}

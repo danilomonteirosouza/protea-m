@@ -1,0 +1,47 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: fotografia realista, com o adulto modelando um gesto convencional (apontar, acenar); paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 4 quadros numerados da esquerda para a direita e de cima para baixo.\nQuadro 1: Placa com desenho de água e sirene ligada. Adulto está próximo..\nQuadro 2: Adulto segura mochila de emergência. Criança segura mão do adulto..\nQuadro 3: Área alagada marcada com linha amarela. Água está parcialmente visível..\nQuadro 4: Ponto seguro. Criança segura objeto de conforto. Adulto segura o colo da criança..\nSem texto na página (o adulto narra).",
+  "estilo": "fotografia realista, com o adulto modelando um gesto convencional (apontar, acenar); paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 2,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      },
+      {
+        "quadro": 4,
+        "linha": 2,
+        "coluna": 2
+      }
+    ],
+    "celulas_vazias": []
+  },
+  "cenas": [
+    "Placa com desenho de água e sirene ligada. Adulto está próximo.",
+    "Adulto segura mochila de emergência. Criança segura mão do adulto.",
+    "Área alagada marcada com linha amarela. Água está parcialmente visível.",
+    "Ponto seguro. Criança segura objeto de conforto. Adulto segura o colo da criança."
+  ],
+  "textos": [
+    "Alerta e adulto",
+    "Mochila e mão",
+    "Mãos longe da água",
+    "Respirando devagar"
+  ],
+  "titulo": "Seguro na Chuva",
+  "imprimir_texto": false,
+  "estilo_en": "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}

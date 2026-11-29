@@ -1,0 +1,176 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00566",
+    "kappa": "PM-4E4BBD04DB076233",
+    "nivel_previsto": 1,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 1,
+    "conservador": true,
+    "n_tentativas": 3,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 29.796,
+    "tempo_imagem_s": 14.363,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "vii"
+      ],
+      [
+        "vii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2744582673,
+      "tempo_s": 12.702013600006467,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 3: passo 6 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Seguro e Calmo",
+        "quadros": [
+          {
+            "texto": "Alerta e adulto",
+            "tipo": "descritivo",
+            "cena": "Placa com símbolo de água na sala. Pai está no corredor, segurando o objeto de conforto.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Fique longe",
+            "tipo": "orientacao",
+            "cena": "Área alagada marcou com faixa vermelha. Pai segura mão da criança.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar devagar",
+            "tipo": "autorregulacao",
+            "cena": "Criança e pai no sofá, olhando para objeto de conforto. Pais segurando mão da criança.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 2744582674,
+      "tempo_s": 7.6858886999834795,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 1: passo 3 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "Alerta e adulto.",
+            "tipo": "descritivo",
+            "cena": "Placa de alerta com sirene sonora ligada. Adulto segurando criança perto da porta.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Ficar longe da água.",
+            "tipo": "orientacao",
+            "cena": "Área alagada com marcas de água. Adulto segurando mão da criança.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Abraçar o pelúcio.",
+            "tipo": "autorregulacao",
+            "cena": "Ponto seguro com criança segurando pelúcio. Adulto ao lado.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 3,
+      "semente": 2744582675,
+      "tempo_s": 9.390264499990735,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Ir para o Lugar Seguro",
+        "quadros": [
+          {
+            "texto": "Alerta, adulto, mochila, mão",
+            "tipo": "descritivo",
+            "cena": "A criança vê uma placa com alerta sonoro do celular. A criança corre até o adulto que segura a mão de um objeto de conforto. A mochila de emergência está perto. A criança segura a mão do adulto enquanto se dirigem para o carro.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Ficar longe da água",
+            "tipo": "orientacao",
+            "cena": "A água está na rua. O adulto segura a mão da criança que está parada longe dela.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar devagar",
+            "tipo": "autorregulacao",
+            "cena": "O ponto seguro é a garagem. A criança está abraçando o objeto de conforto. O adulto está ao lado, com as luzes suaves.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.766193399991607,
+    "cenas_traduzidas": [
+      "A criança vê uma placa sonora. Corre até o adulto segurando a mão de um objeto de conforto. Uma mochila de emergência está perto. A criança segura a mão do adulto enquanto se dirigem para o carro.",
+      "Água na rua. O adulto segura a mão da criança que está parada longe dele.",
+      "O ponto seguro é a garagem. A criança abraça um objeto de conforto. O adulto está ao lado com luzes suaves."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. A criança vê uma placa sonora. Corre até o adulto segurando a mão de um objeto de conforto. Uma mochila de emergência está perto. A criança segura a mão do adulto enquanto se dirigem para o carro.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Água na rua. O adulto segura a mão da criança que está parada longe dele.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. O ponto seguro é a garagem. A criança abraça um objeto de conforto. O adulto está ao lado com luzes suaves."
+    ]
+  }
+}

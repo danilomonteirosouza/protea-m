@@ -1,5 +1,5 @@
 {
-  "provisorio": true,
+  "provisorio": false,
   "valores": {
     "gen_R": {
       "valor": 3,
@@ -14,56 +14,56 @@
       "texto": "20261128"
     },
     "gen_n_por_estrato": {
-      "valor": 1,
-      "texto": "1"
+      "valor": 3,
+      "texto": "3"
     },
     "gen_provedor_principal": {
       "valor": null,
-      "texto": "ollama qwen2.5:7b-instruct"
+      "texto": "ollama qwen2.5:14b-instruct"
     },
     "gen_provedor_imagem": {
       "valor": null,
-      "texto": "offline renderizador-pil"
+      "texto": "diffusers stabilityai/sdxl-turbo"
     },
     "gen_provedor_texto": {
       "valor": null,
-      "texto": "ollama qwen2.5:7b-instruct"
+      "texto": "ollama qwen2.5:14b-instruct"
     },
     "gen_n_historias": {
-      "valor": 14,
-      "texto": "14"
+      "valor": 42,
+      "texto": "42"
     },
     "gen_n_conservador": {
-      "valor": 7,
-      "texto": "7"
+      "valor": 21,
+      "texto": "21"
     },
     "gen_pct_valido_primeira": {
-      "valor": 57.1,
-      "texto": "57,1"
+      "valor": 76.2,
+      "texto": "76,2"
     },
     "gen_pct_valido_novas": {
-      "valor": 21.4,
-      "texto": "21,4"
+      "valor": 23.8,
+      "texto": "23,8"
     },
     "gen_pct_contingencia": {
-      "valor": 21.4,
-      "texto": "21,4"
+      "valor": 0.0,
+      "texto": "0,0"
     },
     "gen_tentativas_media": {
-      "valor": 1.71,
-      "texto": "1,71 $\\pm$ 0,91"
+      "valor": 1.26,
+      "texto": "1,26 $\\pm$ 0,50"
     },
     "gen_tempo_roteiro_s": {
-      "valor": 132.9,
-      "texto": "132,9 $\\pm$ 71,8"
+      "valor": 20.5,
+      "texto": "20,5 $\\pm$ 7,2"
     },
     "gen_tempo_pagina_s": {
-      "valor": 0.0,
-      "texto": "0,0 $\\pm$ 0,1"
+      "valor": 8.9,
+      "texto": "8,9 $\\pm$ 1,8"
     },
     "gen_tentativas_rejeitadas": {
-      "valor": 13,
-      "texto": "13"
+      "valor": 11,
+      "texto": "11"
     },
     "gen_erros_provedor": {
       "valor": 0,
@@ -82,8 +82,8 @@
       "texto": "0"
     },
     "gen_violacao_iii": {
-      "valor": 5,
-      "texto": "5"
+      "valor": 1,
+      "texto": "1"
     },
     "gen_violacao_iv": {
       "valor": 0,
@@ -98,20 +98,100 @@
       "texto": "0"
     },
     "gen_violacao_vii": {
-      "valor": 8,
-      "texto": "8"
+      "valor": 10,
+      "texto": "10"
     },
     "gen_violacao_viii": {
-      "valor": 1,
-      "texto": "1"
+      "valor": 0,
+      "texto": "0"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_provedor_texto": {
+      "valor": null,
+      "texto": "ollama qwen2.5:7b-instruct"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_n_historias": {
+      "valor": 42,
+      "texto": "42"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_n_conservador": {
+      "valor": 21,
+      "texto": "21"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_pct_valido_primeira": {
+      "valor": 57.1,
+      "texto": "57,1"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_pct_valido_novas": {
+      "valor": 28.6,
+      "texto": "28,6"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_pct_contingencia": {
+      "valor": 14.3,
+      "texto": "14,3"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_tentativas_media": {
+      "valor": 1.62,
+      "texto": "1,62 $\\pm$ 0,79"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_tempo_roteiro_s": {
+      "valor": 15.3,
+      "texto": "15,3 $\\pm$ 7,9"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_tempo_pagina_s": {
+      "valor": 7.9,
+      "texto": "7,9 $\\pm$ 1,7"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_tentativas_rejeitadas": {
+      "valor": 32,
+      "texto": "32"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_erros_provedor": {
+      "valor": 0,
+      "texto": "0"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_erros_imagem": {
+      "valor": 0,
+      "texto": "0"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_violacao_i": {
+      "valor": 0,
+      "texto": "0"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_violacao_ii": {
+      "valor": 0,
+      "texto": "0"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_violacao_iii": {
+      "valor": 20,
+      "texto": "20"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_violacao_iv": {
+      "valor": 2,
+      "texto": "2"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_violacao_v": {
+      "valor": 0,
+      "texto": "0"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_violacao_vi": {
+      "valor": 2,
+      "texto": "2"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_violacao_vii": {
+      "valor": 13,
+      "texto": "13"
+    },
+    "gen_ollama_qwen2.5-7b-instruct_violacao_viii": {
+      "valor": 4,
+      "texto": "4"
     },
     "hs_presimbolica_legenda": {
       "valor": null,
-      "texto": "representação fotografias reais do próprio ambiente da criança + objeto de referência concreto apresentado junto; texto sem texto na página: o adulto narra; 3 quadros; mediação adulto lê, modela e conduz fisicamente cada passo; restrições ativas: auditiva, visual"
+      "texto": "representação fotografias reais do próprio ambiente da criança + objeto de referência concreto apresentado junto; texto sem texto na página: o adulto narra; 3 quadros; mediação adulto lê, modela e conduz fisicamente cada passo; restrições ativas: nenhuma"
     },
     "hs_simbolica_legenda": {
       "valor": null,
-      "texto": "representação fotografias ou desenhos realistas (símbolos concretos: parecem com o que representam); texto uma palavra-chave por quadro; 4 quadros; mediação adulto lê e aponta cada quadro; criança observa e imita; restrições ativas: auditiva"
+      "texto": "representação ilustrações com frases curtas (linguagem: combinação de símbolos); texto frase curta por quadro (até 5 palavras); 5 quadros; mediação leitura compartilhada: criança acompanha e responde; restrições ativas: auditiva, visual, tátil, oral/olfativa"
     },
     "hs_conservadora_legenda": {
       "valor": null,

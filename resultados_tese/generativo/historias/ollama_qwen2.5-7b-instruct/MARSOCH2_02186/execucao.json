@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02186",
+    "kappa": "PM-98639CA4236B4077",
+    "nivel_previsto": 1,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 1,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 8.197,
+    "tempo_imagem_s": 6.447,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1091138971,
+      "tempo_s": 8.195285599998897,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro com a Nossa Família",
+        "quadros": [
+          {
+            "texto": "Alerta e adulto",
+            "tipo": "descritivo",
+            "cena": "Placa com sinal de água e adulto segurando criança no colo. Mostra mochila de emergência ao lado.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Ficar longe da água",
+            "tipo": "orientacao",
+            "cena": "Área alagada com marcas de água e adulto puxando criança para longe.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirando devagar",
+            "tipo": "autorregulacao",
+            "cena": "Ponto seguro com adulto e criança abraçando objeto de conforto. Criança fazendo respiração lenta.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 3.940612799982773,
+    "cenas_traduzidas": [
+      "Water sign plaque, adult holding child, emergency backpack beside them",
+      "Flooded area with water marks, adult pulling child away",
+      "Safe zone with adult and child hugging a comfort object, child doing slow breathing"
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Water sign plaque, adult holding child, emergency backpack beside them",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Flooded area with water marks, adult pulling child away",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Safe zone with adult and child hugging a comfort object, child doing slow breathing"
+    ]
+  }
+}

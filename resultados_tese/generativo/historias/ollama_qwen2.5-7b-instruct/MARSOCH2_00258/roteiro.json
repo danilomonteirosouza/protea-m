@@ -1,0 +1,32 @@
+{
+  "titulo": "Vamos para o Lugar Seguro",
+  "quadros": [
+    {
+      "texto": "Alerta na tela do celular.",
+      "tipo": "descritivo",
+      "cena": "A criança está na sala, olhando para o adulto. Na parede, há um celular com uma placa de alerta visual. O adulto segura o objeto de conforto.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Ficar longe da água.",
+      "tipo": "orientacao",
+      "cena": "A água alaga a rua, marcada com faixas. A criança segura a mão do adulto.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Abrace o boneco.",
+      "tipo": "autorregulacao",
+      "cena": "O ponto seguro é um sofá confortável. A criança está sentada no sofá, segurando o objeto de conforto.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

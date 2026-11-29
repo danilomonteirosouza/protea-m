@@ -1,177 +1,69 @@
 {
   "resumo": {
-    "id": "MARSOCH2_00035",
-    "kappa": "PM-15390E83755B5E3B",
-    "nivel_previsto": 5,
+    "id": "MARSOCH2_00200",
+    "kappa": "PM-83BF22EC0A8EA412",
+    "nivel_previsto": 7,
     "decisao_cefc": "EXPLICAR",
-    "nivel_efetivo": 5,
+    "nivel_efetivo": 7,
     "conservador": false,
-    "n_tentativas": 3,
-    "valido_primeira": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 218.256,
-    "tempo_imagem_s": 0.023,
+    "tempo_roteiro_s": 19.415,
+    "tempo_imagem_s": 9.499,
     "erro_imagem": null,
-    "violadas": [
-      [
-        "vii"
-      ],
-      [
-        "iii"
-      ]
-    ],
+    "violadas": [],
     "erros_provedor": []
   },
   "tentativas": [
     {
       "r": 1,
-      "semente": 3019419220,
-      "tempo_s": 85.53518110000005,
-      "erro": null,
-      "valido": false,
-      "violadas": [
-        "vii"
-      ],
-      "detalhes": {
-        "vii": [
-          "quadro 1: passo 2 indicado, mas não mostrado na cena"
-        ]
-      },
-      "resposta": {
-        "titulo": "Ficar Seguro",
-        "quadros": [
-          {
-            "texto": "alerta",
-            "tipo": "descritivo",
-            "cena": "A menina vê uma placa com um símbolo de água subindo e um aviso sonoro no celular.",
-            "passos": [
-              1,
-              2
-            ]
-          },
-          {
-            "texto": "mochila",
-            "tipo": "descritivo",
-            "cena": "A menina vê sua mochila de emergência pronta na mesa e segura a mão do adulto.",
-            "passos": [
-              3,
-              4
-            ]
-          },
-          {
-            "texto": "longe",
-            "tipo": "orientacao",
-            "cena": "A menina fica longe da janela onde a água já começou a subir.",
-            "passos": [
-              5
-            ]
-          },
-          {
-            "texto": "respirar",
-            "tipo": "autorregulacao",
-            "cena": "A menina está em um lugar seguro, segurando seu objeto de conforto e respirando devagar.",
-            "passos": [
-              6
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "r": 2,
-      "semente": 3019419221,
-      "tempo_s": 62.15713350000442,
-      "erro": null,
-      "valido": false,
-      "violadas": [
-        "iii"
-      ],
-      "detalhes": {
-        "iii": [
-          "quadro 4: 2 palavras (limite 1)"
-        ]
-      },
-      "resposta": {
-        "titulo": "Segurança na Inundação",
-        "quadros": [
-          {
-            "texto": "alerta",
-            "tipo": "descritivo",
-            "cena": "A criança está brincando no quintal quando vê o adulto olhando para uma placa com o símbolo de água alta. O adulto está perto.",
-            "passos": [
-              1,
-              2
-            ]
-          },
-          {
-            "texto": "mochila",
-            "tipo": "descritivo",
-            "cena": "A criança vê a mochila de emergência do adulto na mesa da sala. Ela caminha até o adulto, segurando sua mão.",
-            "passos": [
-              3,
-              4
-            ]
-          },
-          {
-            "texto": "longe",
-            "tipo": "orientacao",
-            "cena": "A área alagada está marcada com um sinal amarelo. O adulto está a uma certa distância da água, segurando a mão da criança.",
-            "passos": [
-              5
-            ]
-          },
-          {
-            "texto": "ponto seguro",
-            "tipo": "autorregulacao",
-            "cena": "A criança está abraçando seu objeto de conforto em um sofá do living. O adulto está sentado ao lado, segurando a mão da criança.",
-            "passos": [
-              6
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "r": 3,
-      "semente": 3019419222,
-      "tempo_s": 70.55736440001056,
+      "semente": 1012117015,
+      "tempo_s": 19.41385720000835,
       "erro": null,
       "valido": true,
       "violadas": [],
       "detalhes": {},
       "resposta": {
-        "titulo": "Segurança na Inundação",
+        "titulo": "Siga as Regras na Inundação",
         "quadros": [
           {
-            "texto": "alerta",
+            "texto": "Pare e vá",
             "tipo": "descritivo",
-            "cena": "A sirene da defesa civil toca. O adulto está perto da criança, olhando para um aviso visual calmo na parede.",
+            "cena": "Criança interrompe atividade e vai até adulto.",
             "passos": [
               1,
               2
             ]
           },
           {
-            "texto": "mochila",
+            "texto": "Mochila pronta",
             "tipo": "descritivo",
-            "cena": "A criança vai até o adulto, que segura a mochila de emergência. Juntos, vão até a escada, segurando-se pela mão.",
+            "cena": "Criança pega mochila com itens de emergência.",
             "passos": [
-              3,
+              3
+            ]
+          },
+          {
+            "texto": "Mão segura",
+            "tipo": "descritivo",
+            "cena": "Criança segura mão do adulto e segue.",
+            "passos": [
               4
             ]
           },
           {
-            "texto": "longe",
+            "texto": "Água perigosa",
             "tipo": "orientacao",
-            "cena": "O adulto aponta para a área marcada como alagada. Ele diz: 'Fique longe da água.'",
+            "cena": "Área alagada marcada; criança evita.",
             "passos": [
               5
             ]
           },
           {
-            "texto": "respirar",
+            "texto": "Respire calmo",
             "tipo": "autorregulacao",
-            "cena": "O adulto e a criança estão no ponto seguro, respirando devagar e abraçando o objeto de conforto. O adulto segura o abafador.",
+            "cena": "Criança respira devagar e abraça objeto de conforto no ponto seguro.",
             "passos": [
               6
             ]
@@ -181,7 +73,21 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 1.3999961083754897e-06,
-    "modo": "offline"
+    "tempo_traducao_s": 5.07637959998101,
+    "cenas_traduzidas": [
+      "Child interrupts activity, goes to adult.",
+      "Child picks up emergency backpack.",
+      "Child holds adult's hand, follows.",
+      "Flooded area marked; child avoids.",
+      "Child breathes slowly, hugs comfort item at safe spot."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child interrupts activity, goes to adult.",
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child picks up emergency backpack.",
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child holds adult's hand, follows.",
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Flooded area marked; child avoids.",
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child breathes slowly, hugs comfort item at safe spot."
+    ]
   }
 }

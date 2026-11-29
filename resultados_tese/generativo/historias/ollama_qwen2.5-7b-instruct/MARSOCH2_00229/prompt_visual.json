@@ -1,0 +1,45 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 3 quadros numerados da esquerda para a direita e de cima para baixo; a última célula fica vazia.\nQuadro 1: A criança está no quintal brincando quando vê a placa vermelha de alerta. Ela caminha até o adulto no portão..\nQuadro 2: A criança pega a mochila de emergência e segura a mão do adulto enquanto saem para o ponto seguro..\nQuadro 3: A criança e o adulto estão no ponto seguro, olhando a água que sobe no quintal. O adulto segura a mão da criança..\nSem texto na página (o adulto narra).",
+  "estilo": "fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 2,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      }
+    ],
+    "celulas_vazias": [
+      {
+        "linha": 2,
+        "coluna": 2
+      }
+    ]
+  },
+  "cenas": [
+    "A criança está no quintal brincando quando vê a placa vermelha de alerta. Ela caminha até o adulto no portão.",
+    "A criança pega a mochila de emergência e segura a mão do adulto enquanto saem para o ponto seguro.",
+    "A criança e o adulto estão no ponto seguro, olhando a água que sobe no quintal. O adulto segura a mão da criança."
+  ],
+  "textos": [
+    "Alerta, vai ao adulto.",
+    "Pega mochila, segura mão.",
+    "Fique longe da água."
+  ],
+  "titulo": "Segurança na Inundação",
+  "imprimir_texto": false,
+  "estilo_en": "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}

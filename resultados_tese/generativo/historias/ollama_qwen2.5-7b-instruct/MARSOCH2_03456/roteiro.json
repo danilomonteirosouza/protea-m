@@ -1,0 +1,32 @@
+{
+  "titulo": "Ficar Seguro",
+  "quadros": [
+    {
+      "texto": "Alerta e mochila",
+      "tipo": "descritivo",
+      "cena": "Um adulto segura um celular com alerta visual. A criança segura um colete de emergência. A casa está com as janelas abertas e chove levemente.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Manter distância da água",
+      "tipo": "orientacao",
+      "cena": "Água está subindo na rua, marcada com faixa amarela. A criança segura a mão do adulto.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respirar devagar",
+      "tipo": "autorregulacao",
+      "cena": "A família está sentada em uma cadeira de plástico, em um local seguro, olhando para um abafador. O objeto de conforto está ao lado.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}
