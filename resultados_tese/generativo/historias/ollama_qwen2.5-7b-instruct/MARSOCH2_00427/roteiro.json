@@ -1,0 +1,32 @@
+{
+  "titulo": "Ir para o Lugar Seguro",
+  "quadros": [
+    {
+      "texto": "Alerta, adulto, mochila, mão",
+      "tipo": "descritivo",
+      "cena": "A criança percebe a sirene da defesa civil e avista a placa com desenho de água. Ela vai até o adulto, que entrega a mochila de emergência. Juntos, seguram-se pela mão.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Não se aproximar da água",
+      "tipo": "orientacao",
+      "cena": "A cena mostra a área alagada com marcas amarelas no chão. O adulto aponta para a água, indicando que a criança deve se manter longe.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respirar devagar",
+      "tipo": "autorregulacao",
+      "cena": "A criança abraça o objeto de conforto enquanto o adulto coloca o abafador. Eles estão em um local seguro, olhando para frente.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

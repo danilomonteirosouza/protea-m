@@ -1,0 +1,56 @@
+#!/usr/bin/env bash
+# PROTEA-M - entry point for Code Ocean Reproducible Runs (also works on any Linux/macOS shell).
+#
+# Settings (environment variables; on Code Ocean, set them as capsule secrets/environment variables):
+#   PROTEA_PROVIDER      openai | anthropic | ollama | openai_compatible | offline   (default: offline)
+#   PROTEA_LLM_API_KEY   key of a paid provider (OPENAI_API_KEY / ANTHROPIC_API_KEY are also accepted)
+#   PROTEA_MARSOCH_CSV   path of marsoch_v2.csv (default: searched in ../data and ../marsoch)
+#   PROTEA_RESULTS_DIR   output folder (default: ../results when it exists, otherwise resultados_tese)
+# Extra arguments are passed to `python -m protea_m reproduzir` (e.g. --modelo, --base-url, --sem-comparacao).
+set -euo pipefail
+cd "$(dirname "$0")"
+
+if [ -z "${PROTEA_MARSOCH_CSV:-}" ]; then
+  for c in ../data/marsoch_v2.csv ../data/marsoch/v2/marsoch_v2.csv ../data/v2/marsoch_v2.csv \
+           ../marsoch/v2/marsoch_v2.csv; do
+    if [ -f "$c" ]; then
+      PROTEA_MARSOCH_CSV="$(cd "$(dirname "$c")" && pwd)/$(basename "$c")"
+      export PROTEA_MARSOCH_CSV
+      break
+    fi
+  done
+fi
+if [ -z "${PROTEA_MARSOCH_CSV:-}" ]; then
+  echo "marsoch_v2.csv not found: put it in ../data/ or set PROTEA_MARSOCH_CSV" >&2
+  exit 2
+fi
+
+if [ -z "${PROTEA_RESULTS_DIR:-}" ]; then
+  if [ -d ../results ]; then PROTEA_RESULTS_DIR=../results; else PROTEA_RESULTS_DIR=resultados_tese; fi
+fi
+mkdir -p "$PROTEA_RESULTS_DIR"
+PROVIDER="${PROTEA_PROVIDER:-offline}"
+echo "PROTEA-M: provider=$PROVIDER data=$PROTEA_MARSOCH_CSV results=$PROTEA_RESULTS_DIR"
+
+# Ollama: start the local server and download the thesis models when they are not available yet.
+if [ "$PROVIDER" = "ollama" ] && command -v ollama >/dev/null 2>&1; then
+  if ! curl -sf http://localhost:11434/api/tags >/dev/null 2>&1; then
+    ollama serve >/dev/null 2>&1 &
+    for _ in $(seq 1 30); do curl -sf http://localhost:11434/api/tags >/dev/null 2>&1 && break; sleep 1; done
+  fi
+  ollama pull qwen2.5:14b-instruct
+  ollama pull qwen2.5:7b-instruct
+fi
+
+rc=0
+python -m protea_m reproduzir --provedor "$PROVIDER" --saida "$PROTEA_RESULTS_DIR" "$@" || rc=$?
+
+# The predictive outputs live in resultados_tese/preditivo/ (reused when the configuration hash matches);
+# copy them next to the generative outputs when the results folder is elsewhere (e.g. /results).
+if [ "$(cd "$PROTEA_RESULTS_DIR" && pwd)" != "$(pwd)/resultados_tese" ]; then
+  mkdir -p "$PROTEA_RESULTS_DIR/preditivo"
+  for f in valores.json manifesto.json predicoes_teste.csv cefc_explicador_adotado.json tabelas figuras csv; do
+    if [ -e "resultados_tese/preditivo/$f" ]; then cp -r "resultados_tese/preditivo/$f" "$PROTEA_RESULTS_DIR/preditivo/"; fi
+  done
+fi
+exit "$rc"

@@ -1,0 +1,47 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 4 quadros numerados da esquerda para a direita e de cima para baixo.\nQuadro 1: A criança vê o alerta de inundação e corre para se encontrar com o adulto no outro lado do cômodo..\nQuadro 2: A criança vê a mochila de emergência ao lado do adulto e a pega..\nQuadro 3: A criança e o adulto caminham juntos, a criança segurando a mão do adulto..\nQuadro 4: A criança e o adulto estão no ponto seguro, longe da área alagada marcada com fita amarela..\nSem texto na página (o adulto narra).",
+  "estilo": "fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 2,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      },
+      {
+        "quadro": 4,
+        "linha": 2,
+        "coluna": 2
+      }
+    ],
+    "celulas_vazias": []
+  },
+  "cenas": [
+    "A criança vê o alerta de inundação e corre para se encontrar com o adulto no outro lado do cômodo.",
+    "A criança vê a mochila de emergência ao lado do adulto e a pega.",
+    "A criança e o adulto caminham juntos, a criança segurando a mão do adulto.",
+    "A criança e o adulto estão no ponto seguro, longe da área alagada marcada com fita amarela."
+  ],
+  "textos": [
+    "Alerta vindo, vou ao adulto.",
+    "Pego a mochila de emergência.",
+    "Vamos juntos, segurando mão.",
+    "Fique longe da água alta."
+  ],
+  "titulo": "Seguro no Lugar Certo",
+  "imprimir_texto": false,
+  "estilo_en": "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}

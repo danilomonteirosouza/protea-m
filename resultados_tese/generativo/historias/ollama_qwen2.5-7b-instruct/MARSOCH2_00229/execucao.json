@@ -1,0 +1,126 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00229",
+    "kappa": "PM-9F63BB0A03ACF7E4",
+    "nivel_previsto": 1,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 1,
+    "conservador": false,
+    "n_tentativas": 2,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 15.642,
+    "tempo_imagem_s": 6.69,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "iii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1292087985,
+      "tempo_s": 7.610236400010763,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "iii"
+      ],
+      "detalhes": {
+        "iii": [
+          "quadro 3: 6 palavras (limite 5)"
+        ]
+      },
+      "resposta": {
+        "titulo": "Ir para o Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "Alerta, adulto aqui.",
+            "tipo": "descritivo",
+            "cena": "A criança percebe o alerta sonoro e caminha até o adulto, que está sentado no sofá.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pegue mochila, mão adulto.",
+            "tipo": "descritivo",
+            "cena": "A criança pega a mochila de emergência e segura a mão do adulto, que a guia para fora de casa.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Fique longe da água, ponto seguro.",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto estão em um local elevado, longe da área alagada. A água está visível abaixo.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 1292087986,
+      "tempo_s": 8.03099659999134,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Segurança na Inundação",
+        "quadros": [
+          {
+            "texto": "Alerta, vai ao adulto.",
+            "tipo": "descritivo",
+            "cena": "A criança está no quintal brincando quando vê a placa vermelha de alerta. Ela caminha até o adulto no portão.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pega mochila, segura mão.",
+            "tipo": "descritivo",
+            "cena": "A criança pega a mochila de emergência e segura a mão do adulto enquanto saem para o ponto seguro.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Fique longe da água.",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto estão no ponto seguro, olhando a água que sobe no quintal. O adulto segura a mão da criança.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.221890599990729,
+    "cenas_traduzidas": [
+      "Child in the backyard playing, sees the red warning sign, walks to the adult at the gate.",
+      "Child grabs the emergency backpack, holds the adult's hand while they leave for the safe point.",
+      "Child and adult at the safe point, look at the rising water in the backyard, adult holds child's hand."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child in the backyard playing, sees the red warning sign, walks to the adult at the gate.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child grabs the emergency backpack, holds the adult's hand while they leave for the safe point.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult at the safe point, look at the rising water in the backyard, adult holds child's hand."
+    ]
+  }
+}

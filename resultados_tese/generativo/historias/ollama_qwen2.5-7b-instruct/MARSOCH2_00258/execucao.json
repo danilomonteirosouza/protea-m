@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00258",
+    "kappa": "PM-530CBBEC5D36B5AD",
+    "nivel_previsto": 3,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 2,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 8.731,
+    "tempo_imagem_s": 6.609,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 3976620172,
+      "tempo_s": 8.72956459998386,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Vamos para o Lugar Seguro",
+        "quadros": [
+          {
+            "texto": "Alerta na tela do celular.",
+            "tipo": "descritivo",
+            "cena": "A criança está na sala, olhando para o adulto. Na parede, há um celular com uma placa de alerta visual. O adulto segura o objeto de conforto.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Ficar longe da água.",
+            "tipo": "orientacao",
+            "cena": "A água alaga a rua, marcada com faixas. A criança segura a mão do adulto.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Abrace o boneco.",
+            "tipo": "autorregulacao",
+            "cena": "O ponto seguro é um sofá confortável. A criança está sentada no sofá, segurando o objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.167785300000105,
+    "cenas_traduzidas": [
+      "Child in the living room looking at the adult. Wall has a cell phone with a visual alert sign. Adult holds a comfort object.",
+      "Water flooding the street marked with tape. Child holds the adult's hand.",
+      "Safe point is a comfortable sofa. Child sitting on the sofa holding a comfort object."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child in the living room looking at the adult. Wall has a cell phone with a visual alert sign. Adult holds a comfort object.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Water flooding the street marked with tape. Child holds the adult's hand.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Safe point is a comfortable sofa. Child sitting on the sofa holding a comfort object."
+    ]
+  }
+}

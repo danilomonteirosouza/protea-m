@@ -1,0 +1,32 @@
+{
+  "titulo": "Vamos para o Ponto Seguro",
+  "quadros": [
+    {
+      "texto": "Adulto avisa",
+      "tipo": "descritivo",
+      "cena": "A criança interrompe a atividade ao perceber o aviso visual de alerta na parede, vai até o adulto, pega a mochila de emergência e segura a mão do adulto para ir ao ponto seguro.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Longe da água",
+      "tipo": "orientacao",
+      "cena": "A criança e o adulto evitam a área alagada, marcada no chão com cones amarelos.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respirar calmo",
+      "tipo": "autorregulacao",
+      "cena": "A criança e o adulto estão no ponto seguro, a criança segura o objeto de conforto e respira lentamente.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

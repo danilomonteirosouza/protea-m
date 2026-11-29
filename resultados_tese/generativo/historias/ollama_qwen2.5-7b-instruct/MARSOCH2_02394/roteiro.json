@@ -1,0 +1,46 @@
+{
+  "titulo": "Seguro na Chuva",
+  "quadros": [
+    {
+      "texto": "alerta",
+      "tipo": "descritivo",
+      "cena": "Sirene da defesa civil e aviso visual calmo (placa com desenho de água) na parede. A criança está brincando com blocos no chão, olha para a parede e para o adulto.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "mochila",
+      "tipo": "descritivo",
+      "cena": "A mochila de emergência está no chão ao lado do adulto. A criança caminha até a mochila e segura-a.",
+      "passos": [
+        3
+      ]
+    },
+    {
+      "texto": "mãos",
+      "tipo": "descritivo",
+      "cena": "A criança segura a mão do adulto. O adulto está sentado na poltrona, segurando a mão da criança.",
+      "passos": [
+        4
+      ]
+    },
+    {
+      "texto": "longe",
+      "tipo": "orientacao",
+      "cena": "Área alagada marcada com faixa amarela. Água está nas ruas, mas a faixa amarela marca a área segura. A criança e o adulto estão perto da faixa amarela, olhando para ela.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "respirar",
+      "tipo": "autorregulacao",
+      "cena": "Ponto seguro com vista para a janela. A criança está abraçando o objeto de conforto, olhando para a janela. O adulto está ao lado, segurando a mão da criança.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

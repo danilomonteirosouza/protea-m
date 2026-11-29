@@ -1,0 +1,93 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02956",
+    "kappa": "PM-4878B9427743A1E5",
+    "nivel_previsto": 6,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 6,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 11.954,
+    "tempo_imagem_s": 9.793,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2100804664,
+      "tempo_s": 11.953615900012664,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Saia para Lugar Seguro",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A água começa a subir rapidamente na praça. Um sinal sonoro alto é ouvido, indicando um alerta de inundação. O adulto está sentado na grama, observando o nível da água.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança corre até o adulto e entrega a mochila de emergência. O adulto agradece e examina o conteúdo.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "mão",
+            "tipo": "descritivo",
+            "cena": "O adulto estende a mão e a criança segura firmemente. Juntos, eles saem caminhando pela grama, evitando a área mais alagada.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "O adulto aponta para a área alagada e diz: ‘Vamos ficar longe da água. Não se aproximem dela.’",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "O adulto faz respirações profundas e lentas, ensinando a criança a fazer o mesmo. Eles se abraçam, sentados em uma área elevada.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.753607799997553,
+    "cenas_traduzidas": [
+      "Water rapidly rises in the square. A high alarm sound is heard. An adult sits on the grass, watching the water level.",
+      "A child runs to the adult and hands over an emergency backpack. The adult thanks and checks its contents.",
+      "The adult offers a hand, and the child holds tightly. Together, they walk across the grass, avoiding the flooded area.",
+      "The adult points to the flooded area and says: 'Stay away from the water. Don't get close.'",
+      "The adult takes deep, slow breaths, teaching the child to do the same. They hug while sitting on higher ground."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; calm and safe scene, people with relaxed expressions, no text, no letters. Water rapidly rises in the square. A high alarm sound is heard. An adult sits on the grass, watching the water level.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; calm and safe scene, people with relaxed expressions, no text, no letters. A child runs to the adult and hands over an emergency backpack. The adult thanks and checks its contents.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; calm and safe scene, people with relaxed expressions, no text, no letters. The adult offers a hand, and the child holds tightly. Together, they walk across the grass, avoiding the flooded area.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; calm and safe scene, people with relaxed expressions, no text, no letters. The adult points to the flooded area and says: 'Stay away from the water. Don't get close.'",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; calm and safe scene, people with relaxed expressions, no text, no letters. The adult takes deep, slow breaths, teaching the child to do the same. They hug while sitting on higher ground."
+    ]
+  }
+}

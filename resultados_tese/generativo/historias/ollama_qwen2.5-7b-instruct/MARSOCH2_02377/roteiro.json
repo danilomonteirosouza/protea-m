@@ -1,0 +1,32 @@
+{
+  "titulo": "Seguro e Feliz",
+  "quadros": [
+    {
+      "texto": "Alerta e adulto",
+      "tipo": "descritivo",
+      "cena": "Placa com aviso de alerta sonoro e adulto com mão aberta",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Mochila e mão",
+      "tipo": "descritivo",
+      "cena": "Adulto segurando criança e entregando mochila; adulto com mão estendida",
+      "passos": [
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Longe da água",
+      "tipo": "orientacao",
+      "cena": "Ponto seguro com adulto e criança segurando mão; área alagada com água",
+      "passos": [
+        5,
+        6
+      ]
+    }
+  ]
+}

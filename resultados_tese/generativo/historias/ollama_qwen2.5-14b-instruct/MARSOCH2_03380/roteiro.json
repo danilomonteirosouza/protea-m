@@ -1,0 +1,39 @@
+{
+  "titulo": "Segurança na Inundação",
+  "quadros": [
+    {
+      "texto": "Pare e vá",
+      "tipo": "descritivo",
+      "cena": "A criança interrompe a brincadeira e vai até o adulto quando percebe o alerta da inundação.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Pegue e vá",
+      "tipo": "descritivo",
+      "cena": "A criança pega o objeto de conforto e segue o adulto até o ponto seguro, segurando sua mão.",
+      "passos": [
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Não se aproxime",
+      "tipo": "orientacao",
+      "cena": "A criança observa a área alagada e não se aproxima dela.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respire e aguarde",
+      "tipo": "autorregulacao",
+      "cena": "A criança permanece no ponto seguro com o adulto, respirando profundamente e abraçando o objeto de conforto.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "titulo": "Seguro no Lugar Certo",
+  "quadros": [
+    {
+      "texto": "alerta",
+      "tipo": "descritivo",
+      "cena": "A criança vê uma placa vermelha com sinalização de alerta na parede. O adulto está sentado na poltrona, olhando para a placa.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "mochila",
+      "tipo": "descritivo",
+      "cena": "A criança segura a mochila de emergência. O adulto segura a mão da criança e caminha para a porta de saída.",
+      "passos": [
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "perto",
+      "tipo": "orientacao",
+      "cena": "A área alagada está marcada com fita amarela. O adulto está perto da fita.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "respirar",
+      "tipo": "autorregulacao",
+      "cena": "O ponto seguro é uma sala com poltronas confortáveis. A criança abraça o objeto de conforto e respira devagar.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

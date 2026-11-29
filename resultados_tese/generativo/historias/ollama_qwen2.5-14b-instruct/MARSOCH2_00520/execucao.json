@@ -1,0 +1,93 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00520",
+    "kappa": "PM-0EE46639B1F38FF7",
+    "nivel_previsto": 6,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 6,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 15.206,
+    "tempo_imagem_s": 8.771,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 3006756654,
+      "tempo_s": 15.206183800008148,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Fugindo da Inundação",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança está brincando e percebe um aviso de inundação.",
+            "passos": [
+              1
+            ]
+          },
+          {
+            "texto": "adulto",
+            "tipo": "descritivo",
+            "cena": "A criança vai até o adulto responsável quando ouve o alerta.",
+            "passos": [
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança pega a mochila de emergência indicada pelo adulto.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "mão",
+            "tipo": "descritivo",
+            "cena": "A criança segura na mão do adulto e segue até o local seguro.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "seguro",
+            "tipo": "orientacao",
+            "cena": "A criança permanece no ponto seguro com o adulto, longe da água.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.702129999990575,
+    "cenas_traduzidas": [
+      "Child sees flood warning while playing.",
+      "Child goes to responsible adult upon alert.",
+      "Child grabs emergency backpack as directed.",
+      "Child holds adult's hand and heads to safety.",
+      "Child stays with adult at safe location."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; calm and safe scene, people with relaxed expressions, no text, no letters. Child sees flood warning while playing.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; calm and safe scene, people with relaxed expressions, no text, no letters. Child goes to responsible adult upon alert.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; calm and safe scene, people with relaxed expressions, no text, no letters. Child grabs emergency backpack as directed.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; calm and safe scene, people with relaxed expressions, no text, no letters. Child holds adult's hand and heads to safety.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; calm and safe scene, people with relaxed expressions, no text, no letters. Child stays with adult at safe location."
+    ]
+  }
+}

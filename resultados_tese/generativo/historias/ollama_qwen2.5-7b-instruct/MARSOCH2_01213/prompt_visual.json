@@ -1,0 +1,45 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 3 quadros numerados da esquerda para a direita e de cima para baixo; a última célula fica vazia.\nQuadro 1: A criança está brincando na sala quando vê o alerta de inundações. Corre para o adulto, que está na porta, e pega a mochila de emergência. Juntos, segurando a mão do adulto, saem para o pátio seguro..\nQuadro 2: A água está subindo no pátio. A criança e o adulto estão na área segura, longe da água..\nQuadro 3: A criança está sentada no sofá no pátio, abraçando o objeto de conforto. O adulto está sentado ao lado, segurando a mão da criança..\nSem texto na página (o adulto narra).",
+  "estilo": "fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 2,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      }
+    ],
+    "celulas_vazias": [
+      {
+        "linha": 2,
+        "coluna": 2
+      }
+    ]
+  },
+  "cenas": [
+    "A criança está brincando na sala quando vê o alerta de inundações. Corre para o adulto, que está na porta, e pega a mochila de emergência. Juntos, segurando a mão do adulto, saem para o pátio seguro.",
+    "A água está subindo no pátio. A criança e o adulto estão na área segura, longe da água.",
+    "A criança está sentada no sofá no pátio, abraçando o objeto de conforto. O adulto está sentado ao lado, segurando a mão da criança."
+  ],
+  "textos": [
+    "Alerta, adulto, mochila, mão",
+    "Ficar longe da água",
+    "Abraçar o objeto"
+  ],
+  "titulo": "Ir para o Ponto Seguro",
+  "imprimir_texto": false,
+  "estilo_en": "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}

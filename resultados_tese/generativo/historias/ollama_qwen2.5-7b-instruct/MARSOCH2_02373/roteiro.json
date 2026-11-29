@@ -1,0 +1,39 @@
+{
+  "titulo": "Seguro com a Água",
+  "quadros": [
+    {
+      "texto": "Alerta e adulto",
+      "tipo": "descritivo",
+      "cena": "A sirene da defesa civil soa. A criança vê a placa com desenho de água. O adulto está perto, com um abafador no ouvido.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Mochila e mão",
+      "tipo": "descritivo",
+      "cena": "A criança pega a mochila de emergência. Aperta a mão do adulto. A mochila contém brinquedo conhecido.",
+      "passos": [
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Fique longe da água",
+      "tipo": "orientacao",
+      "cena": "A área alagada está marcada com faixa vermelha. O adulto segura a mão da criança.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respirar devagar",
+      "tipo": "autorregulacao",
+      "cena": "O adulto e a criança estão no ponto seguro. O adulto coloca o abafador e a criança abraça o brinquedo.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

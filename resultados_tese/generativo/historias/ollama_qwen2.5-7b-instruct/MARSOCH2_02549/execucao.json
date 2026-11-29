@@ -1,0 +1,199 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02549",
+    "kappa": "PM-62A01B2DAE3CE776",
+    "nivel_previsto": 6,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 5,
+    "conservador": true,
+    "n_tentativas": 3,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 25.843,
+    "tempo_imagem_s": 7.522,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "vii"
+      ],
+      [
+        "vii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 3665378896,
+      "tempo_s": 8.993339699984062,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 1: passo 2 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Segurança na Chuva",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "Um alerta visual calmo aparece na tela do celular. A criança está brincando no sofá.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança levanta e vai até o adulto segurando o objeto de conforto. O adulto entrega a mochila de emergência.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "perto",
+            "tipo": "orientacao",
+            "cena": "O adulto e a criança estão juntos, segurando mão. A água alagada está a alguns metros de distância.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "A criança está abraçando o objeto de conforto no ponto seguro, segura pelo adulto. O abafador está ao lado.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 3665378897,
+      "tempo_s": 7.551769699988654,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 4: passo 6 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Seguro na Chuva",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança vê uma placa com um símbolo de água, segurando a mão do adulto.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mochila de emergência, olhando para o adulto que a acompanha.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "O adulto aponta para a área alagada, indicando para a criança ficar longe.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "A criança segura o objeto de conforto, respirando devagar com o adulto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 3,
+      "semente": 3665378898,
+      "tempo_s": 9.293296199990436,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro no Lugar Certo",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança vê uma placa vermelha com sinalização de alerta na parede. O adulto está sentado na poltrona, olhando para a placa.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mochila de emergência. O adulto segura a mão da criança e caminha para a porta de saída.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "perto",
+            "tipo": "orientacao",
+            "cena": "A área alagada está marcada com fita amarela. O adulto está perto da fita.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "O ponto seguro é uma sala com poltronas confortáveis. A criança abraça o objeto de conforto e respira devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.269884899986209,
+    "cenas_traduzidas": [
+      "Child sees a red warning sign on the wall. Adult sits in a chair, looking at the sign.",
+      "Child holds an emergency backpack. Adult holds child's hand and walks towards the exit.",
+      "Water-damaged area marked with yellow tape. Adult near the tape.",
+      "Safe zone is a room with comfortable chairs. Child hugs a comfort object and breathes slowly."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child sees a red warning sign on the wall. Adult sits in a chair, looking at the sign.",
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child holds an emergency backpack. Adult holds child's hand and walks towards the exit.",
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Water-damaged area marked with yellow tape. Adult near the tape.",
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Safe zone is a room with comfortable chairs. Child hugs a comfort object and breathes slowly."
+    ]
+  }
+}

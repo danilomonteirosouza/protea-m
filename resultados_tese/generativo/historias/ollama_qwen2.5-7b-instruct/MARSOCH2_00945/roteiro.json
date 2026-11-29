@@ -1,0 +1,32 @@
+{
+  "titulo": "Ir para o Lugar Seguro",
+  "quadros": [
+    {
+      "texto": "Alerta e adulto",
+      "tipo": "descritivo",
+      "cena": "A câmera mostra a placa com a sirene da defesa civil e o adulto, pronto, olhando para a criança. A placa está com uma imagem de águas altas. O adulto segura a mão do objeto de conforto.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Ficar longe da água",
+      "tipo": "orientacao",
+      "cena": "A cena mostra a água alagando o chão. O adulto segura a mão da criança, mantendo distância da água.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Abraçar o pelúcio",
+      "tipo": "autorregulacao",
+      "cena": "A cena mostra a criança abraçando o objeto de conforto. O adulto está perto, olhando com tranquilidade. O ponto seguro tem um tapete marcado com uma estrela.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

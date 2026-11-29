@@ -1,0 +1,32 @@
+{
+  "titulo": "Ir Para o Ponto Seguro",
+  "quadros": [
+    {
+      "texto": "alerta",
+      "tipo": "descritivo",
+      "cena": "Criança interrompe a atividade ao perceber um aviso visual de alerta de inundação. Criança se dirige ao adulto de referência. Criança pega o objeto de conforto. Adulto e criança saem juntos, segurando as mãos.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "longe",
+      "tipo": "orientacao",
+      "cena": "Criança e adulto caminham até o ponto seguro, com uma área alagada ao fundo. Criança mantém distância da área alagada.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "respirar",
+      "tipo": "autorregulacao",
+      "cena": "Criança e adulto estão em um ponto seguro. A criança respira devagar e segura o objeto de conforto.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

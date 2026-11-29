@@ -1,0 +1,84 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02373",
+    "kappa": "PM-D0449C705EDE5D0E",
+    "nivel_previsto": 4,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 3,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 10.644,
+    "tempo_imagem_s": 7.448,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1330143658,
+      "tempo_s": 10.642463099997258,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro com a Água",
+        "quadros": [
+          {
+            "texto": "Alerta e adulto",
+            "tipo": "descritivo",
+            "cena": "A sirene da defesa civil soa. A criança vê a placa com desenho de água. O adulto está perto, com um abafador no ouvido.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Mochila e mão",
+            "tipo": "descritivo",
+            "cena": "A criança pega a mochila de emergência. Aperta a mão do adulto. A mochila contém brinquedo conhecido.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Fique longe da água",
+            "tipo": "orientacao",
+            "cena": "A área alagada está marcada com faixa vermelha. O adulto segura a mão da criança.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar devagar",
+            "tipo": "autorregulacao",
+            "cena": "O adulto e a criança estão no ponto seguro. O adulto coloca o abafador e a criança abraça o brinquedo.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.1952521999774035,
+    "cenas_traduzidas": [
+      "Emergency civil siren sounds. Child sees sign with water drawing. Adult nearby, wearing ear muff.",
+      "Child grabs emergency backpack. Holds adult's hand tightly. Backpack contains familiar toy.",
+      "Flooded area marked with red tape. Adult holds child's hand.",
+      "Adult and child at safe point. Adult puts on ear muff. Child hugs toy."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Emergency civil siren sounds. Child sees sign with water drawing. Adult nearby, wearing ear muff.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child grabs emergency backpack. Holds adult's hand tightly. Backpack contains familiar toy.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Flooded area marked with red tape. Adult holds child's hand.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Adult and child at safe point. Adult puts on ear muff. Child hugs toy."
+    ]
+  }
+}

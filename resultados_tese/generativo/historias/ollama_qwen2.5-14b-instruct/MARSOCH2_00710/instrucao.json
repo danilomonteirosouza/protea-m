@@ -1,0 +1,57 @@
+{
+  "sistema": "Você é especialista em comunicação alternativa e em Histórias Sociais para crianças com Transtorno do Espectro Autista. Escreve frases literais, positivas e curtas, e segue rigorosamente o formato pedido.",
+  "usuario": "Escreva uma História Social em português brasileiro sobre o tema: o que fazer quando a água sobe e é preciso ir para o ponto seguro (cenário: Inundação).\n\nRegras de Carol Gray que a história deve seguir:\n- um único tema por história\n- frases descritivas em maior número que as de orientação\n- linguagem positiva e literal, em 1ª ou 3ª pessoa, sem ironia nem metáforas\n- formato adequado à idade, à atenção e à habilidade da criança\n\nFormato definido para esta criança:\n- representação visual: pictogramas (símbolos abstratos) acompanhados da palavra escrita\n- texto: uma palavra-chave por quadro; o campo 'texto' tem exatamente UMA palavra-chave (sem artigo)\n- exatamente 5 quadros\n- cada frase de orientação tem no máximo 1 ação (um verbo de ação por ação)\n- mediação do adulto: leitura compartilhada: criança acompanha e responde\n\nTipos de frase (campo 'tipo'):\n- descritivo: descritiva (descreve a situação, o que acontece e o que as pessoas fazem)\n- orientacao: orientação (indica, de forma literal e positiva, o comportamento seguro esperado)\n- autorregulacao: autorregulação (descreve uma estratégia de calma)\n- a soma dos quadros 'descritivo' e 'autorregulacao' deve ser MAIOR que o número de quadros 'orientacao'\n\nAdaptações obrigatórias:\n- não representar sons por onomatopeias nem balões de som; mostrar alertas e avisos do cenário por estímulo visual calmo; antecipar que os sons reais podem ser altos e que pode usar abafador\n  - estímulo do cenário: sirene da defesa civil e alerta sonoro do celular: mostrar o alerta como um aviso visual calmo (placa ou tela com desenho de água) e antecipar que o som real pode ser alto e que pode usar abafador\n  - estímulo do cenário: chuva forte e trovão: não representar o som; mostrar chuva leve vista pela janela\n- sem luzes piscando, clarões ou cores saturadas; paleta suave, fundo limpo, um foco por quadro\n  - estímulo do cenário: luzes de veículos de emergência e relâmpagos: luz contínua e suave; sem relâmpagos nem luzes piscando; paleta suave, fundo limpo, um foco por quadro\n  - estímulo do cenário: cores saturadas e cenas com muitos elementos: cores suaves e poucos elementos por quadro\n- antecipar os contatos táteis próprios do cenário (ex.: roupa molhada, equipamento de proteção, ser segurado) e incluir uma estratégia de conforto\n  - estímulo do cenário: roupa ou sapato molhado, ser segurado no colo, colete: antecipar que a roupa pode ficar molhada e que o adulto pode segurar no colo; incluir uma estratégia de conforto\n- antecipar os cheiros e sabores próprios do cenário (ex.: fumaça, lama, produtos de limpeza, comida diferente) e incluir uma estratégia de conforto (objeto ou alimento conhecido, afastar-se do cheiro com o adulto)\n  - estímulo do cenário: cheiro de lama e de água suja; comida diferente no abrigo: antecipar os cheiros e incluir uma estratégia de conforto (objeto ou alimento conhecido; afastar-se do cheiro com o adulto)\n- incluir um quadro com estratégia de calma (respirar, objeto de conforto, fone, lugar seguro); use um quadro do tipo 'autorregulacao', redigido como descrição da estratégia de calma\n- não escreva nenhuma onomatopeia (por exemplo, sons de sirene, de chuva ou de água)\n- não descreva luzes que piscam, relâmpagos, clarões nem cores fortes nas cenas\n\nPassos do cenário, na ordem (todos os 6 devem aparecer, distribuídos nos 5 quadros, sem voltar a um passo anterior):\n1. Interromper a atividade ao perceber o alerta.\n2. Ir até o adulto de referência.\n3. Pegar o objeto de conforto ou a mochila de emergência indicada.\n4. Acompanhar o adulto até o ponto seguro, segurando sua mão.\n5. Não se aproximar da área marcada como alagada.\n6. Permanecer no ponto seguro com o adulto até o sinal de encerramento.\nNo campo 'passos' de cada quadro, liste os números dos passos que o quadro mostra; a 'cena' deve mostrar cada um desses passos explicitamente.\n\nPlano dos 5 quadros (siga exatamente o tipo e os passos de cada quadro):\n- quadro 1: tipo 'descritivo', passos [1, 2] (interromper a atividade ao perceber o alerta; ir até o adulto de referência); texto: exatamente 1 palavra (sem artigo); a cena deve citar: alerta, adulto\n- quadro 2: tipo 'descritivo', passos [3] (pegar o objeto de conforto ou a mochila de emergência indicada); texto: exatamente 1 palavra (sem artigo); a cena deve citar: mochila\n- quadro 3: tipo 'descritivo', passos [4] (acompanhar o adulto até o ponto seguro, segurando sua mão); texto: exatamente 1 palavra (sem artigo); a cena deve citar: mão\n- quadro 4: tipo 'orientacao', passos [5] (não se aproximar da área marcada como alagada); texto: exatamente 1 palavra (sem artigo); frase de orientação literal e positiva, com no máximo 1 ação; a cena deve citar: água\n- quadro 5: tipo 'autorregulacao', passos [6] (permanecer no ponto seguro com o adulto até o sinal de encerramento); texto: exatamente 1 palavra (sem artigo); estratégia de calma (respirar devagar, abraçar o objeto de conforto, abafador); a cena deve citar: ponto seguro\n\nInformações da criança para esta situação:\n- pessoa que estará com a criança: o adulto\n- objeto de conforto: o objeto de conforto\n\nCampo 'cena': descrição visual do quadro para o ilustrador (o que aparece, onde e quem), em uma ou duas frases, sem texto escrito dentro da imagem.\nCampo 'titulo': título curto e positivo.\n\nResponda SOMENTE com um objeto JSON neste formato: {\"titulo\": \"...\", \"quadros\": [{\"texto\": \"...\", \"tipo\": \"descritivo\", \"cena\": \"...\", \"passos\": [1]}]}",
+  "esquema": {
+    "type": "object",
+    "properties": {
+      "titulo": {
+        "type": "string"
+      },
+      "quadros": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "texto": {
+              "type": "string"
+            },
+            "tipo": {
+              "type": "string",
+              "enum": [
+                "descritivo",
+                "orientacao",
+                "autorregulacao"
+              ]
+            },
+            "cena": {
+              "type": "string"
+            },
+            "passos": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 6
+              }
+            }
+          },
+          "required": [
+            "texto",
+            "tipo",
+            "cena",
+            "passos"
+          ],
+          "additionalProperties": false
+        },
+        "minItems": 5,
+        "maxItems": 5
+      }
+    },
+    "required": [
+      "titulo",
+      "quadros"
+    ],
+    "additionalProperties": false
+  },
+  "hash": "8e7dfa5c8902"
+}

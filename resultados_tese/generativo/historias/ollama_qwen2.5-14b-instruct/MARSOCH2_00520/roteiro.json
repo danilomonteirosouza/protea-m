@@ -1,0 +1,46 @@
+{
+  "titulo": "Fugindo da Inundação",
+  "quadros": [
+    {
+      "texto": "alerta",
+      "tipo": "descritivo",
+      "cena": "A criança está brincando e percebe um aviso de inundação.",
+      "passos": [
+        1
+      ]
+    },
+    {
+      "texto": "adulto",
+      "tipo": "descritivo",
+      "cena": "A criança vai até o adulto responsável quando ouve o alerta.",
+      "passos": [
+        2
+      ]
+    },
+    {
+      "texto": "mochila",
+      "tipo": "descritivo",
+      "cena": "A criança pega a mochila de emergência indicada pelo adulto.",
+      "passos": [
+        3
+      ]
+    },
+    {
+      "texto": "mão",
+      "tipo": "descritivo",
+      "cena": "A criança segura na mão do adulto e segue até o local seguro.",
+      "passos": [
+        4
+      ]
+    },
+    {
+      "texto": "seguro",
+      "tipo": "orientacao",
+      "cena": "A criança permanece no ponto seguro com o adulto, longe da água.",
+      "passos": [
+        5,
+        6
+      ]
+    }
+  ]
+}

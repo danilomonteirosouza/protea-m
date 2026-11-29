@@ -1,0 +1,48 @@
+{
+  "vetor": {
+    "hs_representacao_visual": 2,
+    "hs_texto": 1,
+    "hs_acoes_por_instrucao": 2,
+    "hs_numero_quadros": 4,
+    "hs_mediacao_adulto": 0,
+    "hs_restricao_auditiva": 1,
+    "hs_restricao_visual": 1,
+    "hs_restricao_tatil": 1,
+    "hs_restricao_vestibular": 1,
+    "hs_restricao_oral": 1,
+    "hs_reforco_seguranca": 1,
+    "hs_quadro_autorregulacao": 1
+  },
+  "descricao": {
+    "representacao_visual": "fotografias ou desenhos realistas (símbolos concretos: parecem com o que representam)",
+    "texto": "uma palavra-chave por quadro",
+    "acoes_por_instrucao": "até 2 ações por instrução",
+    "numero_quadros": "4 quadros",
+    "mediacao_adulto": "adulto lê, modela e conduz fisicamente cada passo",
+    "restricoes_ativas": [
+      "auditiva",
+      "visual",
+      "tátil",
+      "vestibular",
+      "oral/olfativa"
+    ],
+    "reforco_seguranca": true,
+    "quadro_autorregulacao": true,
+    "nivel_efetivo": 5,
+    "formato": "conservador"
+  },
+  "hs_representacao_visual": 2,
+  "hs_texto": 1,
+  "hs_acoes_por_instrucao": 2,
+  "hs_numero_quadros": 4,
+  "hs_mediacao_adulto": 0,
+  "hs_restricao_auditiva": 1,
+  "hs_restricao_visual": 1,
+  "hs_restricao_tatil": 1,
+  "hs_restricao_vestibular": 1,
+  "hs_restricao_oral": 1,
+  "hs_reforco_seguranca": 1,
+  "hs_quadro_autorregulacao": 1,
+  "nivel_efetivo": 5,
+  "conservador": true
+}

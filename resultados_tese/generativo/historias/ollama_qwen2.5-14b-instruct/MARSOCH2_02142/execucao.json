@@ -1,0 +1,158 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02142",
+    "kappa": "PM-71AA0EEB01A284DD",
+    "nivel_previsto": 7,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 7,
+    "conservador": false,
+    "n_tentativas": 2,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 35.989,
+    "tempo_imagem_s": 9.313,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "vii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2069234042,
+      "tempo_s": 18.31628259998979,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 1: passo 2 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Ir Para o Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "Vê o aviso",
+            "tipo": "descritivo",
+            "cena": "Uma criança interrompe o que está fazendo e vê uma placa de aviso de inundação.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pega a mochila",
+            "tipo": "descritivo",
+            "cena": "A criança se dirige ao adulto e pega a mochila de emergência.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "Mãos juntas",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mão do adulto enquanto caminham para o ponto seguro.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "Não entre na água",
+            "tipo": "orientacao",
+            "cena": "A água está alta e o adulto mostra o caminho para o ponto seguro.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respira devagar",
+            "tipo": "autorregulacao",
+            "cena": "A criança está no ponto seguro, segura o objeto de conforto e usa um abafador.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 2069234043,
+      "tempo_s": 17.66949879997992,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Quando a Água Sobe",
+        "quadros": [
+          {
+            "texto": "Vejo o alerta",
+            "tipo": "descritivo",
+            "cena": "Uma criança vê um aviso visual na parede e interrompe o que está fazendo. Um adulto está próximo.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pego a mochila",
+            "tipo": "descritivo",
+            "cena": "A criança pega uma mochila de emergência indicada e a segura.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "Seguro a mão do adulto",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mão do adulto e caminha com ele.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "Evito a água",
+            "tipo": "orientacao",
+            "cena": "O adulto e a criança caminham ao redor de uma área marcada como alagada.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respiro devagar",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto estão em um local seguro, a criança respira devagar e abraça seu objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.135565900010988,
+    "cenas_traduzidas": [
+      "Child sees sign, stops. Adult nearby.",
+      "Child grabs emergency bag, holds it.",
+      "Child holds adult's hand, walks.",
+      "Adult and child walk around flooded area.",
+      "Child and adult in safe spot, child breathes slowly, hugs comfort item."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child sees sign, stops. Adult nearby.",
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child grabs emergency bag, holds it.",
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child holds adult's hand, walks.",
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Adult and child walk around flooded area.",
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult in safe spot, child breathes slowly, hugs comfort item."
+    ]
+  }
+}

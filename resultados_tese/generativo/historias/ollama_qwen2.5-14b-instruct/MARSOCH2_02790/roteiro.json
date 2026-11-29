@@ -1,0 +1,46 @@
+{
+  "titulo": "Siga o Plano de Segurança",
+  "quadros": [
+    {
+      "texto": "Alerta!",
+      "tipo": "descritivo",
+      "cena": "Criança brincando quando ouve um alarme.",
+      "passos": [
+        1
+      ]
+    },
+    {
+      "texto": "Adulto!",
+      "tipo": "descritivo",
+      "cena": "Criança caminha até o adulto de referência.",
+      "passos": [
+        2
+      ]
+    },
+    {
+      "texto": "Mochila!",
+      "tipo": "descritivo",
+      "cena": "Criança pegando a mochila de emergência.",
+      "passos": [
+        3
+      ]
+    },
+    {
+      "texto": "Mão!",
+      "tipo": "descritivo",
+      "cena": "Criança segura a mão do adulto caminhando.",
+      "passos": [
+        4
+      ]
+    },
+    {
+      "texto": "Perto!",
+      "tipo": "orientacao",
+      "cena": "Área alagada com criança e adulto no ponto seguro.",
+      "passos": [
+        5,
+        6
+      ]
+    }
+  ]
+}

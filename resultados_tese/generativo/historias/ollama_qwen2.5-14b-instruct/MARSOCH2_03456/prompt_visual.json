@@ -1,0 +1,45 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 3 quadros numerados da esquerda para a direita e de cima para baixo; a última célula fica vazia.\nQuadro 1: A criança interrompe uma atividade ao perceber um aviso visual calmo de água. Ela se dirige ao adulto de referência e pega a mochila de emergência. A criança segura a mão do adulto e caminha..\nQuadro 2: A criança e o adulto observam uma área marcada como alagada. O adulto indica que é importante não se aproximar..\nQuadro 3: A criança e o adulto estão em um local seguro. A criança segura um objeto de conforto e respira profundamente..\nSem texto na página (o adulto narra).",
+  "estilo": "fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 2,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      }
+    ],
+    "celulas_vazias": [
+      {
+        "linha": 2,
+        "coluna": 2
+      }
+    ]
+  },
+  "cenas": [
+    "A criança interrompe uma atividade ao perceber um aviso visual calmo de água. Ela se dirige ao adulto de referência e pega a mochila de emergência. A criança segura a mão do adulto e caminha.",
+    "A criança e o adulto observam uma área marcada como alagada. O adulto indica que é importante não se aproximar.",
+    "A criança e o adulto estão em um local seguro. A criança segura um objeto de conforto e respira profundamente."
+  ],
+  "textos": [
+    "Ir até adulto",
+    "Evite água",
+    "Respire calmo"
+  ],
+  "titulo": "Seguro na Inundação",
+  "imprimir_texto": false,
+  "estilo_en": "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}

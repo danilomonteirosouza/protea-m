@@ -1,0 +1,39 @@
+{
+  "titulo": "Ir para o Ponto Seguro",
+  "quadros": [
+    {
+      "texto": "Parar e procurar",
+      "tipo": "descritivo",
+      "cena": "Um adulto e uma criança olhando para uma placa de alerta com um desenho de água, interrompendo suas atividades.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Pegar mochila",
+      "tipo": "descritivo",
+      "cena": "A criança segura a mão do adulto e pega uma mochila de emergência no caminho.",
+      "passos": [
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Ficar longe da água",
+      "tipo": "orientacao",
+      "cena": "A criança e o adulto olhando para uma área alagada sinalizada com uma faixa amarela.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respirar calmo",
+      "tipo": "autorregulacao",
+      "cena": "A criança e o adulto sentados em um ponto seguro, a criança abraçando seu objeto de conforto e respirando profundamente.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

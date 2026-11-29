@@ -1,0 +1,126 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_03456",
+    "kappa": "PM-EEC155603DDA79A7",
+    "nivel_previsto": 2,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 2,
+    "conservador": false,
+    "n_tentativas": 2,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 29.036,
+    "tempo_imagem_s": 7.896,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "vii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1779216439,
+      "tempo_s": 14.955897700012429,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 1: passo 4 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Vamos para o Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "Percebe o alerta.",
+            "tipo": "descritivo",
+            "cena": "A criança interrompe a atividade ao ver um aviso visual calmo e vai até o adulto. O adulto aponta para a mochila de emergência.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Evite a água.",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto caminham juntos, segurando as mãos, e evitam uma área marcada com fita amarela.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respire calmo.",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto estão em um local seguro, a criança segura o objeto de conforto e respira profundamente.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 1779216440,
+      "tempo_s": 14.076972699986072,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro na Inundação",
+        "quadros": [
+          {
+            "texto": "Ir até adulto",
+            "tipo": "descritivo",
+            "cena": "A criança interrompe uma atividade ao perceber um aviso visual calmo de água. Ela se dirige ao adulto de referência e pega a mochila de emergência. A criança segura a mão do adulto e caminha.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Evite água",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto observam uma área marcada como alagada. O adulto indica que é importante não se aproximar.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respire calmo",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto estão em um local seguro. A criança segura um objeto de conforto e respira profundamente.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.444585499993991,
+    "cenas_traduzidas": [
+      "Child stops activity, notices calm water warning, goes to adult, grabs emergency bag, holds adult's hand, walks.",
+      "Child and adult observe marked flooded area, adult points out danger, stay back.",
+      "Child and adult in safe area, child holds comfort item, takes deep breaths."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stops activity, notices calm water warning, goes to adult, grabs emergency bag, holds adult's hand, walks.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult observe marked flooded area, adult points out danger, stay back.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult in safe area, child holds comfort item, takes deep breaths."
+    ]
+  }
+}

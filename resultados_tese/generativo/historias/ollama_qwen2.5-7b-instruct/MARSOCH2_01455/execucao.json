@@ -1,0 +1,142 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_01455",
+    "kappa": "PM-FBFA68B6AD9231C6",
+    "nivel_previsto": 6,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 5,
+    "conservador": true,
+    "n_tentativas": 2,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 20.372,
+    "tempo_imagem_s": 8.882,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "viii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 950325557,
+      "tempo_s": 10.992142100003548,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "viii"
+      ],
+      "detalhes": {
+        "viii": [
+          "hs_restricao_visual: ['piscando']"
+        ]
+      },
+      "resposta": {
+        "titulo": "Seguro na Chuva",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança está brincando quando vê a placa com o desenho de água piscando. O adulto de referência está parado próximo, segurando o fone.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança vê a mochila de emergência com o desenho do seu objeto de conforto. O adulto estende a mão, segurando a mão da criança.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "A água está alagando o pátio. O adulto segura a mão da criança e aponta o local marcado como alagado.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "O ponto seguro é um cômodo tranquilo, com o objeto de conforto no chão. A criança abraça o objeto enquanto o adulto segura sua mão.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 950325558,
+      "tempo_s": 9.375902900006622,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Vamos para o Lugar Seguro",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança está brincando quando vê uma placa com uma sirene desenhada. Ela olha para a casa onde o adulto está.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança vê a mochila de emergência com o objeto de conforto dentro. Ela segura a mão do adulto.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "perto",
+            "tipo": "orientacao",
+            "cena": "A área marcada com água é cercada por uma faixa amarela. A criança está perto do adulto, segurando sua mão.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "A criança está no ponto seguro, segurando o objeto de conforto. Ela está abraçando o objeto com as mãos.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.594708000018727,
+    "cenas_traduzidas": [
+      "A criança brinca e nota uma placa com uma sirene desenhada. Olha para a casa onde o adulto está.",
+      "A criança vê uma mochila de emergência com um objeto de conforto dentro. Ela segura a mão do adulto.",
+      "Área marcada com água cercada por uma faixa amarela. A criança está perto do adulto, segurando sua mão.",
+      "A criança está no ponto seguro, segurando o objeto de conforto. Ela abraça o objeto com as mãos."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. A criança brinca e nota uma placa com uma sirene desenhada. Olha para a casa onde o adulto está.",
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. A criança vê uma mochila de emergência com um objeto de conforto dentro. Ela segura a mão do adulto.",
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Área marcada com água cercada por uma faixa amarela. A criança está perto do adulto, segurando sua mão.",
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. A criança está no ponto seguro, segurando o objeto de conforto. Ela abraça o objeto com as mãos."
+    ]
+  }
+}

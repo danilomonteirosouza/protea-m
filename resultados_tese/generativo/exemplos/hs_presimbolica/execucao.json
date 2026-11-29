@@ -1,0 +1,124 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00070",
+    "kappa": "PM-3059A74BA512410E",
+    "nivel_previsto": 1,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 1,
+    "conservador": false,
+    "n_tentativas": 2,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 25.11,
+    "tempo_imagem_s": 6.953,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "vii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2188266523,
+      "tempo_s": 12.890189500001725,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "passos ausentes: [5, 6]"
+        ]
+      },
+      "resposta": {
+        "titulo": "Segurança na Inundação",
+        "quadros": [
+          {
+            "texto": "Parar a brincadeira",
+            "tipo": "descritivo",
+            "cena": "A criança brincando e de repente interrompe a brincadeira ao ouvir um alarme.",
+            "passos": [
+              1
+            ]
+          },
+          {
+            "texto": "Ir até o adulto",
+            "tipo": "descritivo",
+            "cena": "A criança caminha até um adulto que está perto, após parar a brincadeira.",
+            "passos": [
+              2
+            ]
+          },
+          {
+            "texto": "Mão do adulto",
+            "tipo": "orientacao",
+            "cena": "A criança segura na mão do adulto e levam a mochila de emergência.",
+            "passos": [
+              3,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 2188266524,
+      "tempo_s": 12.218860900000436,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Quando a água sobe",
+        "quadros": [
+          {
+            "texto": "Parar",
+            "tipo": "descritivo",
+            "cena": "A criança interrompe uma atividade ao perceber um alerta sonoro e se aproxima de um adulto.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Mochila",
+            "tipo": "descritivo",
+            "cena": "A criança pega a mochila de emergência indicada e caminha junto ao adulto, segurando a mão dele.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Ficar seguro",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto estão em um ponto seguro, longe da água, aguardando o sinal de encerramento.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.467878099996597,
+    "cenas_traduzidas": [
+      "Child stops activity, hears alert, approaches adult.",
+      "Child grabs emergency bag, walks with adult, holding hand.",
+      "Child and adult at safe point, away from water, waiting for all clear."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child stops activity, hears alert, approaches adult.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child grabs emergency bag, walks with adult, holding hand.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult at safe point, away from water, waiting for all clear."
+    ]
+  }
+}

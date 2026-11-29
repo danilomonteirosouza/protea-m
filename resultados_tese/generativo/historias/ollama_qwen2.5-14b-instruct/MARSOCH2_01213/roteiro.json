@@ -1,0 +1,32 @@
+{
+  "titulo": "Vá para um lugar seguro",
+  "quadros": [
+    {
+      "texto": "Adulto, mochila, mão",
+      "tipo": "descritivo",
+      "cena": "A criança interrompe a atividade ao ouvir um alerta e vai até o adulto. Ela pega a mochila de emergência e segura a mão do adulto.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Longe da água",
+      "tipo": "orientacao",
+      "cena": "A criança e o adulto caminham juntos, evitando a água alagada e permanecendo perto um do outro.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respire calmo",
+      "tipo": "autorregulacao",
+      "cena": "A criança e o adulto estão no ponto seguro. A criança respira devagar e conforta-se com seu objeto de conforto.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

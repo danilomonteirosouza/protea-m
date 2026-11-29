@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_03456",
+    "kappa": "PM-20DE8EAA06DCA17D",
+    "nivel_previsto": 2,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 2,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 8.747,
+    "tempo_imagem_s": 6.714,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1779216439,
+      "tempo_s": 8.745012600003975,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Ficar Seguro",
+        "quadros": [
+          {
+            "texto": "Alerta e mochila",
+            "tipo": "descritivo",
+            "cena": "Um adulto segura um celular com alerta visual. A criança segura um colete de emergência. A casa está com as janelas abertas e chove levemente.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Manter distância da água",
+            "tipo": "orientacao",
+            "cena": "Água está subindo na rua, marcada com faixa amarela. A criança segura a mão do adulto.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar devagar",
+            "tipo": "autorregulacao",
+            "cena": "A família está sentada em uma cadeira de plástico, em um local seguro, olhando para um abafador. O objeto de conforto está ao lado.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.240515199984657,
+    "cenas_traduzidas": [
+      "An adult holds a cellphone with a visual alert. A child holds an emergency vest. Windows are open and it's lightly raining.",
+      "Water is rising on the street, marked with a yellow tape. A child holds an adult's hand.",
+      "A family sits on plastic chairs in a safe area, looking at a siren. A comfort object is nearby."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. An adult holds a cellphone with a visual alert. A child holds an emergency vest. Windows are open and it's lightly raining.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Water is rising on the street, marked with a yellow tape. A child holds an adult's hand.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. A family sits on plastic chairs in a safe area, looking at a siren. A comfort object is nearby."
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "titulo": "Seguro e Feliz",
+  "quadros": [
+    {
+      "texto": "Alerta e adulto",
+      "tipo": "descritivo",
+      "cena": "A placa com o alerta visual calmo está na parede. O adulto está no sofá, segurando o objeto de conforto.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Fique longe da água",
+      "tipo": "orientacao",
+      "cena": "Área alagada marcada por faixa amarela. Adulto segura criança pela mão.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respire devagar",
+      "tipo": "autorregulacao",
+      "cena": "Ponto seguro com sofá e cadeira. Criança abraçando o objeto de conforto.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

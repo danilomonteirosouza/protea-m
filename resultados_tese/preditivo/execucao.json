@@ -1,0 +1,24 @@
+{
+ "config_hash": "ab750bc61db1200634e2a5315b2b7d32aa459ae3e1d0d7e4c56afad9c0a1e303",
+ "config": "configs/preditivo_full.yaml",
+ "perfil": "full",
+ "concluida": true,
+ "etapas": {
+  "preditivo": true,
+  "cefc": true,
+  "exportar": true,
+  "operacao": true
+ },
+ "atualizado_em": "2026-11-29T20:00:08-03:00",
+ "caminhos": {
+  "diretorio": "resultados_tese/preditivo",
+  "valores": "resultados_tese/preditivo/valores.json",
+  "manifesto": "resultados_tese/preditivo/manifesto.json",
+  "predicoes": "resultados_tese/preditivo/predicoes_teste.csv",
+  "tabelas": "resultados_tese/preditivo/tabelas",
+  "figuras": "resultados_tese/preditivo/figuras",
+  "csv": "resultados_tese/preditivo/csv",
+  "modelo_operacao": "resultados_tese/preditivo/modelo_operacao",
+  "execucao": "resultados_tese/preditivo/execucao.json"
+ }
+}

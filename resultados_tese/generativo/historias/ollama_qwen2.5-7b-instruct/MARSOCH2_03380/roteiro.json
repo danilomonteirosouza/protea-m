@@ -1,0 +1,39 @@
+{
+  "titulo": "Seguro na Chuva",
+  "quadros": [
+    {
+      "texto": "Parei e fui",
+      "tipo": "descritivo",
+      "cena": "A criança está olhando um alerta de chuva forte e corre até o adulto de referência.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Peguei a mochila",
+      "tipo": "descritivo",
+      "cena": "A criança segura a mochila de emergência e segura a mão do adulto.",
+      "passos": [
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Fique longe da água",
+      "tipo": "orientacao",
+      "cena": "A área alagada está marcada com faixas vermelhas. A criança e o adulto estão parados a uma distância segura.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respire devagar",
+      "tipo": "autorregulacao",
+      "cena": "A criança está no ponto seguro, abraçando o objeto de conforto e respirando devagar.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

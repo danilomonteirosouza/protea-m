@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02124",
+    "kappa": "PM-639127DF3F0E0A2D",
+    "nivel_previsto": 5,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 5,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 15.804,
+    "tempo_imagem_s": 7.479,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2362511879,
+      "tempo_s": 15.8027543000062,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Ficar seguro em inundações",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança interrompe uma atividade ao perceber um alerta visual e vai até o adulto de referência. A criança pega o objeto de conforto e segue o adulto, segurando sua mão.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto evitam a área alagada e mantêm distância da água. O adulto indica a área alagada.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto estão em um ponto seguro, respirando devagar e seguros. A criança abraça seu objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.016894800006412,
+    "cenas_traduzidas": [
+      "Child stops activity, sees alert, goes to adult. Child takes comfort item, holds adult's hand.",
+      "Child and adult avoid flooded area, adult points to water.",
+      "Child and adult in safe spot, breathing calmly. Child hugs comfort item."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic illustration that looks like the real objects and place; calm and safe scene, people with relaxed expressions, no text, no letters. Child stops activity, sees alert, goes to adult. Child takes comfort item, holds adult's hand.",
+      "realistic illustration that looks like the real objects and place; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult avoid flooded area, adult points to water.",
+      "realistic illustration that looks like the real objects and place; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult in safe spot, breathing calmly. Child hugs comfort item."
+    ]
+  }
+}

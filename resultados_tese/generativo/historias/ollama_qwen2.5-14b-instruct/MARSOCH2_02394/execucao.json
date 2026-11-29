@@ -1,0 +1,93 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02394",
+    "kappa": "PM-251F25EAE4158D08",
+    "nivel_previsto": 7,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 6,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 17.377,
+    "tempo_imagem_s": 9.822,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 3707899843,
+      "tempo_s": 17.375060000020312,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Segurança na Inundação",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "Um aviso visual calmo aparece na tela, indicando que a água está subindo. A criança interrompe a atividade e se dirige para o adulto.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança pega a mochila de emergência indicada pelo adulto.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "mão",
+            "tipo": "descritivo",
+            "cena": "A criança segura na mão do adulto enquanto caminha até o ponto seguro.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "A área alagada é marcada, e o adulto orienta a criança a ficar longe dela.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "A criança permanece no ponto seguro, respirando devagar e abraçando o objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.699265500006732,
+    "cenas_traduzidas": [
+      "WATER RISING warning on screen, kid stops and goes to adult.",
+      "Kid takes emergency backpack as adult points.",
+      "Kid holds adult's hand, walking to safe spot.",
+      "Flooded area marked, adult tells kid to stay away.",
+      "Kid stays safe, breathing slow, hugging comfort item."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. WATER RISING warning on screen, kid stops and goes to adult.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Kid takes emergency backpack as adult points.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Kid holds adult's hand, walking to safe spot.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Flooded area marked, adult tells kid to stay away.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Kid stays safe, breathing slow, hugging comfort item."
+    ]
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00710",
+    "kappa": "PM-D99AE7FBC9614C76",
+    "nivel_previsto": 6,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 6,
+    "conservador": false,
+    "n_tentativas": 3,
+    "valido_primeira": false,
+    "contingencia": true,
+    "tempo_roteiro_s": 34.451,
+    "tempo_imagem_s": 9.846,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "iii"
+      ],
+      [
+        "iii"
+      ],
+      [
+        "iii",
+        "viii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 3879840002,
+      "tempo_s": 12.369427300000098,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "iii"
+      ],
+      "detalhes": {
+        "iii": [
+          "quadro 4: 2 palavras (limite 1)"
+        ]
+      },
+      "resposta": {
+        "titulo": "Ir para o Lugar Seguro",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança vê uma placa vermelha com um sinal de água, indicando alerta. Ao lado, o adulto está sentado, pronta para ajudar.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança vê uma mochila vermelha com um símbolo de conforto, pronta para ser pegada. O adulto segura a mão da criança, indicando que é hora de se preparar.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "mão",
+            "tipo": "descritivo",
+            "cena": "A criança vê a mão do adulto, segurando firme para caminhar juntos até o ponto seguro. A mochila está ao lado, pronta para o uso.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "não entrar",
+            "tipo": "orientacao",
+            "cena": "A água alaga o caminho em frente ao ponto seguro, marcada por um sinal vermelho. A criança vê a água, mas o adulto segura a mão dela, indicando para não se aproximar.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto estão no ponto seguro, olhando para o horizonte. O adulto passa um abafador para a criança, que respira devagar, sentindo-se confortável.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 3879840003,
+      "tempo_s": 10.068229500000598,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "iii"
+      ],
+      "detalhes": {
+        "iii": [
+          "quadro 4: 3 palavras (limite 1)",
+          "quadro 5: 2 palavras (limite 1)"
+        ]
+      },
+      "resposta": {
+        "titulo": "Vamos para lugar seguro",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança vê uma placa com um símbolo de água correndo e olha para o adulto.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança vê a mochila de emergência com o símbolo de um abafador e caminha para pegá-la.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "mão",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mão do adulto enquanto caminham juntos.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "não se aproximar",
+            "tipo": "orientacao",
+            "cena": "A área marcada pela placa com água correndo está separada por uma faixa amarela.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar devagar",
+            "tipo": "autorregulacao",
+            "cena": "O adulto e a criança estão sentados em um lugar seguro, o adulto abraça a criança que está respirando devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 3,
+      "semente": 3879840004,
+      "tempo_s": 12.003420199995162,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "iii",
+        "viii"
+      ],
+      "detalhes": {
+        "iii": [
+          "quadro 5: 2 palavras (limite 1)"
+        ],
+        "viii": [
+          "hs_restricao_visual: ['piscando']"
+        ]
+      },
+      "resposta": {
+        "titulo": "Sob a Chuva",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança está brincando na sala quando vê a placa com o desenho de água piscando. Ela olha para a janela e vê a sirene da defesa civil. A criança corre para o adulto.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mochila de emergência com a ajuda do adulto. A mochila contém itens como um abafador e um objeto de conforto.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "mão",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mão do adulto enquanto caminha pela casa. Ela caminha devagar, segurando firme.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "água",
+            "tipo": "orientacao",
+            "cena": "A água está subindo no quintal do vizinho. O adulto segura a criança afastando-a da área alagada. Ele faz sinal para que ela não se aproxime.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "ponto seguro",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto estão no parque local, sentados em um banco. A criança está abraçando o objeto de conforto, respirando devagar. Ela sente-se segura e confortável.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.709419599996181,
+    "cenas_traduzidas": [
+      "child playing; a calm visual alert (water drawing on a sign) stops the child; child goes to adult who smiles; adult shows loud real sound and offers earplug",
+      "child grabs emergency backpack and comfort object",
+      "adult holds child's hand as they walk to safe spot; adult warns of wet shoes and offers to carry child",
+      "adult holds child close; child stays away from flooded area marked with a tape; flooded area is far; child and adult walk around it",
+      "at safe spot, child hugs comfort object, takes slow breaths; adult stays beside child with known snack in backpack"
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. child playing; a calm visual alert (water drawing on a sign) stops the child; child goes to adult who smiles; adult shows loud real sound and offers earplug",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. child grabs emergency backpack and comfort object",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. adult holds child's hand as they walk to safe spot; adult warns of wet shoes and offers to carry child",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. adult holds child close; child stays away from flooded area marked with a tape; flooded area is far; child and adult walk around it",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. at safe spot, child hugs comfort object, takes slow breaths; adult stays beside child with known snack in backpack"
+    ]
+  }
+}

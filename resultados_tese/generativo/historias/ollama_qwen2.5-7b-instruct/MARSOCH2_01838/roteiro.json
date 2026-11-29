@@ -1,0 +1,39 @@
+{
+  "titulo": "Ir para o Lugar Seguro",
+  "quadros": [
+    {
+      "texto": "Alerta, vai procurar adulto.",
+      "tipo": "descritivo",
+      "cena": "A criança vê o alerta do sistema de alarme e vai em direção ao adulto responsável.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Pega mochila de emergência.",
+      "tipo": "descritivo",
+      "cena": "A criança encontra a mochila de emergência e a pega.",
+      "passos": [
+        3
+      ]
+    },
+    {
+      "texto": "Segura mão do adulto.",
+      "tipo": "descritivo",
+      "cena": "A criança segura a mão do adulto enquanto eles caminham juntos.",
+      "passos": [
+        4
+      ]
+    },
+    {
+      "texto": "Fique no ponto seguro.",
+      "tipo": "orientacao",
+      "cena": "A criança e o adulto chegam no ponto seguro, longe da água.",
+      "passos": [
+        5,
+        6
+      ]
+    }
+  ]
+}

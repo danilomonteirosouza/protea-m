@@ -1,0 +1,84 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_03380",
+    "kappa": "PM-EFDE7152A17B7688",
+    "nivel_previsto": 3,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 3,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 16.139,
+    "tempo_imagem_s": 8.116,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1830098501,
+      "tempo_s": 16.137926700001117,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Segurança na Inundação",
+        "quadros": [
+          {
+            "texto": "Pare e vá",
+            "tipo": "descritivo",
+            "cena": "A criança interrompe a brincadeira e vai até o adulto quando percebe o alerta da inundação.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pegue e vá",
+            "tipo": "descritivo",
+            "cena": "A criança pega o objeto de conforto e segue o adulto até o ponto seguro, segurando sua mão.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Não se aproxime",
+            "tipo": "orientacao",
+            "cena": "A criança observa a área alagada e não se aproxima dela.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respire e aguarde",
+            "tipo": "autorregulacao",
+            "cena": "A criança permanece no ponto seguro com o adulto, respirando profundamente e abraçando o objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.818740399990929,
+    "cenas_traduzidas": [
+      "Child stops play, goes to adult upon flood alert.",
+      "Child takes comfort object, follows adult holding hand.",
+      "Child watches flooded area, stays away from it.",
+      "Child stays safe with adult, breathes deeply, hugs object."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stops play, goes to adult upon flood alert.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child takes comfort object, follows adult holding hand.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child watches flooded area, stays away from it.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stays safe with adult, breathes deeply, hugs object."
+    ]
+  }
+}

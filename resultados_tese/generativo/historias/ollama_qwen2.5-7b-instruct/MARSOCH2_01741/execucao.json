@@ -1,0 +1,84 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_01741",
+    "kappa": "PM-4C77C07AC03DF835",
+    "nivel_previsto": 6,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 5,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 9.583,
+    "tempo_imagem_s": 7.559,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 4134268467,
+      "tempo_s": 9.580825599987293,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro com a Nossa Família",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A sirene da defesa civil e a placa com desenho de água. A criança está brincando com brinquedos. O adulto está sentado na cadeira, olhando-a com um sorriso.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mochila de emergência. O adulto segura a mão da criança. Um relógio de parede marca 15 minutos.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "A área marcada com água. O adulto segura a mão da criança, mantendo distância da água.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "O ponto seguro com o adulto. A criança abraça o objeto de conforto e respira devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.244440999988001,
+    "cenas_traduzidas": [
+      "Civil defense siren and water drawing sign. Child playing with toys. Adult sitting in chair, smiling at her.",
+      "Child holding emergency backpack. Adult holding child's hand. Wall clock shows 15 minutes.",
+      "Watermarked area. Adult holding child's hand, keeping distance from water.",
+      "Safe point with adult. Child hugging comfort object, breathing slowly."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Civil defense siren and water drawing sign. Child playing with toys. Adult sitting in chair, smiling at her.",
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child holding emergency backpack. Adult holding child's hand. Wall clock shows 15 minutes.",
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Watermarked area. Adult holding child's hand, keeping distance from water.",
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Safe point with adult. Child hugging comfort object, breathing slowly."
+    ]
+  }
+}

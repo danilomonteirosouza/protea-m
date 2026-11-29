@@ -1,0 +1,45 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: desenho realista, que se parece com o objeto e a situação reais; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 3 quadros numerados da esquerda para a direita e de cima para baixo; a última célula fica vazia.\nQuadro 1: A criança está na sala, brincando com blocos. De repente, ouve a sirene da defesa civil e o alerta sonoro do celular. Aparecem placas com desenho de água e um adulto se aproxima com uma mochila. A criança olha para o adulto e recebe a mochila. Ela segura a mão do adulto..\nQuadro 2: A água começa a subir, formando uma área alagada. O adulto está perto do local, segurando a mão da criança. O adulto faz um sinal com as mãos indicando para a criança ficar perto dele..\nQuadro 3: A criança e o adulto estão em um ponto seguro, longe da água alagada. A criança está sentada em um lugar confortável, com o objeto de conforto abraçado. Ela está respirando devagar, sentindo o abafador na mão..\nTexto do quadro 1, abaixo da imagem: \"alerta\".\nTexto do quadro 2, abaixo da imagem: \"perto\".\nTexto do quadro 3, abaixo da imagem: \"respirar\".",
+  "estilo": "desenho realista, que se parece com o objeto e a situação reais; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 2,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      }
+    ],
+    "celulas_vazias": [
+      {
+        "linha": 2,
+        "coluna": 2
+      }
+    ]
+  },
+  "cenas": [
+    "A criança está na sala, brincando com blocos. De repente, ouve a sirene da defesa civil e o alerta sonoro do celular. Aparecem placas com desenho de água e um adulto se aproxima com uma mochila. A criança olha para o adulto e recebe a mochila. Ela segura a mão do adulto.",
+    "A água começa a subir, formando uma área alagada. O adulto está perto do local, segurando a mão da criança. O adulto faz um sinal com as mãos indicando para a criança ficar perto dele.",
+    "A criança e o adulto estão em um ponto seguro, longe da água alagada. A criança está sentada em um lugar confortável, com o objeto de conforto abraçado. Ela está respirando devagar, sentindo o abafador na mão."
+  ],
+  "textos": [
+    "alerta",
+    "perto",
+    "respirar"
+  ],
+  "titulo": "Saindo para o Ponto Seguro",
+  "imprimir_texto": true,
+  "estilo_en": "realistic illustration that looks like the real objects and place; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}

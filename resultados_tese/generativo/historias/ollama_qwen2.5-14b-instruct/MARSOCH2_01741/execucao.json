@@ -1,0 +1,142 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_01741",
+    "kappa": "PM-16564EA8B02DEA1B",
+    "nivel_previsto": 6,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 5,
+    "conservador": true,
+    "n_tentativas": 2,
+    "valido_primeira": false,
+    "contingencia": false,
+    "tempo_roteiro_s": 28.444,
+    "tempo_imagem_s": 8.743,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "vii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 4134268467,
+      "tempo_s": 15.481826699979138,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 2: passo 4 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Vá para o Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "Uma criança interrompe a atividade na sala de aula e vê o alerta na tela do celular do adulto.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança vai até o adulto e pega a mochila de emergência indicada.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto caminham juntos, a criança segura a mão do adulto e não se aproxima da área alagada.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto estão no ponto seguro e a criança respira devagar, abraçando o objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 4134268468,
+      "tempo_s": 12.95882819997496,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Segurança em Inundação",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "Uma criança interrompe o que está fazendo ao ver um aviso visual sobre água e vai até o adulto.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança pega a mochila de emergência e segura a mão do adulto enquanto caminha.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "O adulto mostra a área alagada e indica para a criança ficar longe.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto estão em um ponto seguro, a criança abraça o objeto de conforto e respira devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.431108099990524,
+    "cenas_traduzidas": [
+      "Child stops to read a warning sign about water, approaches an adult.",
+      "Child grabs emergency backpack, holds adult's hand as they walk.",
+      "Adult points to flooded area, gestures for child to stay back.",
+      "Child and adult at a safe spot, child hugs comfort item, breathes slowly."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stops to read a warning sign about water, approaches an adult.",
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child grabs emergency backpack, holds adult's hand as they walk.",
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Adult points to flooded area, gestures for child to stay back.",
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult at a safe spot, child hugs comfort item, breathes slowly."
+    ]
+  }
+}

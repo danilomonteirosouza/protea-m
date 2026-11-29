@@ -1,0 +1,4 @@
+{
+ "explicador": "finite_difference",
+ "regra": "maior cobertura média entre os explicadores com risco aceito agregado <= alpha e ao menos uma dobra certificada; empate -> menor UVEFR"
+}

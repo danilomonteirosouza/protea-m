@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_00229",
+    "kappa": "PM-F5F3722456656D35",
+    "nivel_previsto": 1,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 1,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 13.725,
+    "tempo_imagem_s": 7.259,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1292087985,
+      "tempo_s": 13.725091500004055,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro da Inundação",
+        "quadros": [
+          {
+            "texto": "Adulto alerta",
+            "tipo": "descritivo",
+            "cena": "Imagem da criança interrompendo a atividade e indo até o adulto de referência quando percebe o alerta de inundação.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Mochila mão",
+            "tipo": "descritivo",
+            "cena": "Imagem da criança pegando a mochila de emergência indicada e segurando a mão do adulto para ir ao ponto seguro.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Perto adulto",
+            "tipo": "orientacao",
+            "cena": "Imagem da criança e do adulto no ponto seguro, longe da água alagada e aguardando o sinal de encerramento.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.768862700002501,
+    "cenas_traduzidas": [
+      "Child interrupts activity, goes to adult upon noticing flood alert.",
+      "Child grabs emergency backpack, holds adult's hand to go to safe point.",
+      "Child and adult at safe point, away from flooding water, waiting for all-clear signal."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child interrupts activity, goes to adult upon noticing flood alert.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child grabs emergency backpack, holds adult's hand to go to safe point.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult at safe point, away from flooding water, waiting for all-clear signal."
+    ]
+  }
+}

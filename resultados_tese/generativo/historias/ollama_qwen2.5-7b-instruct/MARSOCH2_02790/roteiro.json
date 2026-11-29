@@ -1,0 +1,46 @@
+{
+  "titulo": "Sair para o Ponto Seguro",
+  "quadros": [
+    {
+      "texto": "Alerta sonoro",
+      "tipo": "descritivo",
+      "cena": "Criança brinca no jardim. Ouve sirene. Criança olha para adulto.",
+      "passos": [
+        1
+      ]
+    },
+    {
+      "texto": "Ir até adulto",
+      "tipo": "descritivo",
+      "cena": "Criança caminha para adulto. Adulto está do lado de fora casa.",
+      "passos": [
+        2
+      ]
+    },
+    {
+      "texto": "Pegar mochila",
+      "tipo": "descritivo",
+      "cena": "Criança pega mochila. Adulto segura mão da criança.",
+      "passos": [
+        3
+      ]
+    },
+    {
+      "texto": "Manter mão",
+      "tipo": "descritivo",
+      "cena": "Criança e adulto caminham juntos. Criança segura mão do adulto.",
+      "passos": [
+        4
+      ]
+    },
+    {
+      "texto": "Ficar perto",
+      "tipo": "orientacao",
+      "cena": "Área alagada marcada. Criança e adulto no ponto seguro. Água alta perto casa.",
+      "passos": [
+        5,
+        6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: fotografia realista, com o adulto modelando um gesto convencional (apontar, acenar); paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 3 quadros numerados da esquerda para a direita e de cima para baixo; a última célula fica vazia.\nQuadro 1: A criança está brincando quando vê o alerta sonoro do celular. Ela corre para o adulto, que segura a mão dela. Em seu colo, a criança tem a mochila de emergência aberta..\nQuadro 2: A área alagada está marcada com uma placa. O adulto indica que a criança deve ficar perto dele..\nQuadro 3: O adulto e a criança estão sentados no ponto seguro. Ele oferece ao pequeno um brinquedo de concha para abraçar. Eles respiram devagar juntos..\nSem texto na página (o adulto narra).",
+  "estilo": "fotografia realista, com o adulto modelando um gesto convencional (apontar, acenar); paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 2,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      }
+    ],
+    "celulas_vazias": [
+      {
+        "linha": 2,
+        "coluna": 2
+      }
+    ]
+  },
+  "cenas": [
+    "A criança está brincando quando vê o alerta sonoro do celular. Ela corre para o adulto, que segura a mão dela. Em seu colo, a criança tem a mochila de emergência aberta.",
+    "A área alagada está marcada com uma placa. O adulto indica que a criança deve ficar perto dele.",
+    "O adulto e a criança estão sentados no ponto seguro. Ele oferece ao pequeno um brinquedo de concha para abraçar. Eles respiram devagar juntos."
+  ],
+  "textos": [
+    "Alerta, adulto, mochila, mão",
+    "Perto, longe",
+    "Respirar devagar"
+  ],
+  "titulo": "Segurança na Inundação",
+  "imprimir_texto": false,
+  "estilo_en": "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}

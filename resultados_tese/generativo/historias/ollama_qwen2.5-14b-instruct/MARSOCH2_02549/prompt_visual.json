@@ -1,0 +1,47 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: desenho realista, que se parece com o objeto e a situação reais; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 4 quadros numerados da esquerda para a direita e de cima para baixo.\nQuadro 1: Uma criança interrompe sua atividade ao ver um aviso visual de alerta sobre água e caminha até o adulto de referência..\nQuadro 2: A criança pega sua mochila de emergência e segura a mão do adulto enquanto caminham juntos..\nQuadro 3: O adulto mostra à criança a área alagada e a orienta a ficar longe da água..\nQuadro 4: A criança permanece no ponto seguro, abraçando seu objeto de conforto e respirando devagar..\nTexto do quadro 1, abaixo da imagem: \"alerta\".\nTexto do quadro 2, abaixo da imagem: \"mochila\".\nTexto do quadro 3, abaixo da imagem: \"perto\".\nTexto do quadro 4, abaixo da imagem: \"respirar\".",
+  "estilo": "desenho realista, que se parece com o objeto e a situação reais; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 2,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      },
+      {
+        "quadro": 4,
+        "linha": 2,
+        "coluna": 2
+      }
+    ],
+    "celulas_vazias": []
+  },
+  "cenas": [
+    "Uma criança interrompe sua atividade ao ver um aviso visual de alerta sobre água e caminha até o adulto de referência.",
+    "A criança pega sua mochila de emergência e segura a mão do adulto enquanto caminham juntos.",
+    "O adulto mostra à criança a área alagada e a orienta a ficar longe da água.",
+    "A criança permanece no ponto seguro, abraçando seu objeto de conforto e respirando devagar."
+  ],
+  "textos": [
+    "alerta",
+    "mochila",
+    "perto",
+    "respirar"
+  ],
+  "titulo": "Segurança em Inundações",
+  "imprimir_texto": true,
+  "estilo_en": "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}

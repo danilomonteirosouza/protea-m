@@ -1,0 +1,32 @@
+{
+  "titulo": "Siga ao Adulto",
+  "quadros": [
+    {
+      "texto": "Alerta, adulto, mochila, mão",
+      "tipo": "descritivo",
+      "cena": "A criança está brincando em casa. Aparecem sirenes e um alerta visual no celular. O adulto está à porta, com a mochila de emergência pronta.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Manter longe da água",
+      "tipo": "orientacao",
+      "cena": "Área alagada com sinalização. Criança e adulto segurando mãos.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Breathing slow and deep",
+      "tipo": "autorregulacao",
+      "cena": "Ponto seguro na casa. Criança abraçando o objeto de conforto.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

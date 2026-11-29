@@ -1,0 +1,11 @@
+# PROTEA-M - optional GPU dependencies (NVIDIA GPU with CUDA).
+# Used for local image generation (stabilityai/sdxl-turbo via diffusers) and to accelerate the CEFC stage.
+#
+# 1) Install PyTorch with CUDA from the PyTorch index (not from PyPI):
+#      pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
+# 2) Then install the rest:
+#      pip install -r requirements-gpu.txt
+diffusers==0.43.0
+transformers==5.24.1
+accelerate==1.16.0
+safetensors==0.8.0

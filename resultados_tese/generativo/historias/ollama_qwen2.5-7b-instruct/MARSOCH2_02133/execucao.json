@@ -1,0 +1,191 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02133",
+    "kappa": "PM-702D2C7B3D370AD4",
+    "nivel_previsto": 5,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 5,
+    "conservador": false,
+    "n_tentativas": 3,
+    "valido_primeira": false,
+    "contingencia": true,
+    "tempo_roteiro_s": 29.042,
+    "tempo_imagem_s": 9.419,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "iii",
+        "viii"
+      ],
+      [
+        "vii"
+      ],
+      [
+        "iii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2828510065,
+      "tempo_s": 10.55801939999219,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "iii",
+        "viii"
+      ],
+      "detalhes": {
+        "iii": [
+          "quadro 3: 2 palavras (limite 1)"
+        ],
+        "viii": [
+          "hs_restricao_visual: ['piscando']"
+        ]
+      },
+      "resposta": {
+        "titulo": "Ficar Longe da Água",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A sirene da defesa civil e o alerta sonoro do celular estão piscando, indicando que a inundação está próxima. O adulto está perto, segurando a mochila de emergência. A criança está sentada, observando a tela com a placa de alerta visual calmo.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "A água alaga o chão, formando uma linha clara de onde não se deve se aproximar. O adulto segura a mão da criança, mantendo distância da água.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "ponto seguro",
+            "tipo": "autorregulacao",
+            "cena": "O adulto e a criança estão em um local seguro, sentados no chão, com o objeto de conforto abraçado. O abafador está ligado, fazendo o barulho baixo. O ponto seguro está marcou com um sinal de segurança.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 2828510066,
+      "tempo_s": 8.040468999999575,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "vii"
+      ],
+      "detalhes": {
+        "vii": [
+          "quadro 1: passo 3 indicado, mas não mostrado na cena",
+          "quadro 1: passo 4 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Seguro no Lugar Bom",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança está brincando em casa. De repente, vê uma placa com um ícone de água. Ao lado, o adulto está olhando o celular.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "perto",
+            "tipo": "orientacao",
+            "cena": "A água do alerta já está começando a subir. O adulto segura a mão da criança.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "A água continua subindo, mas a criança está no ponto seguro, abraçando o seu objeto de conforto. O adulto está perto, segurando a mão dela e usando um abafador.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 3,
+      "semente": 2828510067,
+      "tempo_s": 10.435532200004673,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "iii"
+      ],
+      "detalhes": {
+        "iii": [
+          "quadro 3: 2 palavras (limite 1)"
+        ]
+      },
+      "resposta": {
+        "titulo": "Saímos Pela Porta Segura",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança está no jardim, brincando. Súbito, o celular do adulto toca com o aviso do alerta. O adulto se aproxima, segurando o celular com o alerta visual. Criança vê a placa azul com o símbolo de água. Criança corre até o adulto, que entrega uma mochila de emergência. Crianha segura a mão do adulto e os dois saem juntos.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "longe",
+            "tipo": "orientacao",
+            "cena": "A cena mostra a água subindo ao fundo, com um sinal vermelho indicando a área alagada. Criança e adulto seguram a mão do adulto, parados na margem da água, longe dela.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "ponto seguro",
+            "tipo": "autorregulacao",
+            "cena": "Criança e adulto estão em uma cabana de madeira, segurando-se um ao outro. Criança está segurando seu objeto de conforto. Luzes suaves e som abafado.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 6.979371299996274,
+    "cenas_traduzidas": [
+      "child playing; a calm visual warning sign (water drawing on a sign) shows the alert and the child stops playing; the child goes to the adult, who is nearby and smiles calmly; the child grabs the emergency backpack and comfort object; the adult holds the child's hand and they walk together to the safe point; the adult demonstrates that real sounds can be loud and offers earplugs",
+      "the adult holds the child's hand, who stays close, away from the flooded area; the flooded area is marked off with a red tape; the child and adult pass by it",
+      "at the safe point, the child hugs the comfort object and breathes slowly, with the adult beside them; the child sits at the safe point, with the adult beside them, until the signal that it's over; the place has a different smell; the child has their familiar snack in the backpack"
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. child playing; a calm visual warning sign (water drawing on a sign) shows the alert and the child stops playing; the child goes to the adult, who is nearby and smiles calmly; the child grabs the emergency backpack and comfort object; the adult holds the child's hand and they walk together to the safe point; the adult demonstrates that real sounds can be loud and offers earplugs",
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. the adult holds the child's hand, who stays close, away from the flooded area; the flooded area is marked off with a red tape; the child and adult pass by it",
+      "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. at the safe point, the child hugs the comfort object and breathes slowly, with the adult beside them; the child sits at the safe point, with the adult beside them, until the signal that it's over; the place has a different smell; the child has their familiar snack in the backpack"
+    ]
+  }
+}

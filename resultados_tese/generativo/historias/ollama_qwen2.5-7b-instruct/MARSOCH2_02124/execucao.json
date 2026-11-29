@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02124",
+    "kappa": "PM-0F9FB4464114187B",
+    "nivel_previsto": 5,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 5,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 11.261,
+    "tempo_imagem_s": 7.256,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2362511879,
+      "tempo_s": 11.25962990001426,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Saindo para o Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança está na sala, brincando com blocos. De repente, ouve a sirene da defesa civil e o alerta sonoro do celular. Aparecem placas com desenho de água e um adulto se aproxima com uma mochila. A criança olha para o adulto e recebe a mochila. Ela segura a mão do adulto.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "perto",
+            "tipo": "orientacao",
+            "cena": "A água começa a subir, formando uma área alagada. O adulto está perto do local, segurando a mão da criança. O adulto faz um sinal com as mãos indicando para a criança ficar perto dele.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "respirar",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto estão em um ponto seguro, longe da água alagada. A criança está sentada em um lugar confortável, com o objeto de conforto abraçado. Ela está respirando devagar, sentindo o abafador na mão.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.81051369998022,
+    "cenas_traduzidas": [
+      "Child in living room playing with blocks. Suddenly, civil defense siren and phone alert sound. Water warning signs appear. Adult approaches with backpack. Child looks at adult and receives backpack. Holds adult's hand.",
+      "Water starts rising, creating flooded area. Adult near water, holding child's hand. Adult makes hand signal for child to stay close.",
+      "Child and adult in safe spot away from flood. Child sitting comfortably, hugging comfort item. Breathing slowly, feeling mask in hand."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic illustration that looks like the real objects and place; calm and safe scene, people with relaxed expressions, no text, no letters. Child in living room playing with blocks. Suddenly, civil defense siren and phone alert sound. Water warning signs appear. Adult approaches with backpack. Child looks at adult and receives backpack. Holds adult's hand.",
+      "realistic illustration that looks like the real objects and place; calm and safe scene, people with relaxed expressions, no text, no letters. Water starts rising, creating flooded area. Adult near water, holding child's hand. Adult makes hand signal for child to stay close.",
+      "realistic illustration that looks like the real objects and place; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult in safe spot away from flood. Child sitting comfortably, hugging comfort item. Breathing slowly, feeling mask in hand."
+    ]
+  }
+}

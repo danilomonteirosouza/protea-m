@@ -1,0 +1,93 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02142",
+    "kappa": "PM-2D193FB5E9A01198",
+    "nivel_previsto": 7,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 7,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 10.05,
+    "tempo_imagem_s": 7.702,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2069234042,
+      "tempo_s": 10.048223499994492,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Nosso Lugar Seguro",
+        "quadros": [
+          {
+            "texto": "Alerta e adulto",
+            "tipo": "descritivo",
+            "cena": "Sirene e placa de alerta. Adulto olhando.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pegar mochila",
+            "tipo": "descritivo",
+            "cena": "Mochila de emergência ao lado. Criança pegando mochila.",
+            "passos": [
+              3
+            ]
+          },
+          {
+            "texto": "Segurar mão",
+            "tipo": "descritivo",
+            "cena": "Criança segurando mão do adulto. Caminhando.",
+            "passos": [
+              4
+            ]
+          },
+          {
+            "texto": "Não se aproximar",
+            "tipo": "orientacao",
+            "cena": "Área alagada marcada. Água visível.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar devagar",
+            "tipo": "autorregulacao",
+            "cena": "Ponto seguro. Criança abraçando objeto de conforto. Criança respirando devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 3.6304598999849986,
+    "cenas_traduzidas": [
+      "Siren and alert sign. Adult looking.",
+      "Emergency backpack beside. Child grabbing backpack.",
+      "Child holding adult's hand. Walking.",
+      "Flooded area marked. Water visible.",
+      "Safe zone. Child hugging comfort object. Child breathing slowly."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Siren and alert sign. Adult looking.",
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Emergency backpack beside. Child grabbing backpack.",
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child holding adult's hand. Walking.",
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Flooded area marked. Water visible.",
+      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Safe zone. Child hugging comfort object. Child breathing slowly."
+    ]
+  }
+}

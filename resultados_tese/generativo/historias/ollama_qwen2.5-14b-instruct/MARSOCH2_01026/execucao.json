@@ -1,0 +1,84 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_01026",
+    "kappa": "PM-8F44C325B762B11F",
+    "nivel_previsto": 5,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 4,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 17.574,
+    "tempo_imagem_s": 9.14,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1157658202,
+      "tempo_s": 17.572412199981045,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Segurança na Inundação",
+        "quadros": [
+          {
+            "texto": "Alerta aparece",
+            "tipo": "descritivo",
+            "cena": "Um alerta visual calmo aparece na tela. Um adulto estende a mão para uma criança.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pegue mochila",
+            "tipo": "descritivo",
+            "cena": "A criança pega uma mochila de emergência indicada pelo adulto. Ambos seguram as mãos.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Fique longe",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto caminham juntos, apontando para a água que está alagada e marcada com fita adesiva.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respire calmo",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto estão no ponto seguro, com a criança abraçando seu objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.880154200014658,
+    "cenas_traduzidas": [
+      "A quiet visual alert appears on the screen. An adult extends a hand to a child.",
+      "The child takes an emergency backpack pointed out by the adult. They hold hands.",
+      "The child and adult walk together, pointing at flooded water marked with tape.",
+      "The child and adult are at the safe point, child hugging a comfort item."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. A quiet visual alert appears on the screen. An adult extends a hand to a child.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. The child takes an emergency backpack pointed out by the adult. They hold hands.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. The child and adult walk together, pointing at flooded water marked with tape.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. The child and adult are at the safe point, child hugging a comfort item."
+    ]
+  }
+}

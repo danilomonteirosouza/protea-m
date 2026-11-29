@@ -1,0 +1,283 @@
+{
+  "provisorio": false,
+  "data": "2026-11-29T23:36:16+00:00",
+  "comando": "python -m protea_m reproduzir --provedor ollama",
+  "tempo_execucao_s": 2152.5,
+  "codigo": {
+    "protea_m": "2.0.0.dev0",
+    "python": "3.11.9",
+    "plataforma": "Windows-10-10.0.26200-SP0",
+    "bibliotecas": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "pyyaml": "6.0.4",
+      "pillow": "13.0.0",
+      "requests": "2.34.2",
+      "torch": "2.14.1+cu126",
+      "diffusers": "0.43.0",
+      "transformers": "5.24.1",
+      "accelerate": "1.16.0",
+      "scipy": "1.17.0",
+      "statsmodels": "0.15.0",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "provedores": [
+    {
+      "slug": "ollama_qwen2.5-14b-instruct",
+      "configuracao": {
+        "texto": {
+          "provedor": "ollama",
+          "modelo": "qwen2.5:14b-instruct",
+          "base_url": "http://localhost:11434",
+          "timeout": 180.0,
+          "extra": {
+            "temperatura": 0.7,
+            "json_mode": "schema",
+            "effort": null,
+            "num_gpu": null
+          },
+          "api_key_configurada": false
+        },
+        "imagem": {
+          "provedor": "diffusers",
+          "modelo": "stabilityai/sdxl-turbo",
+          "base_url": "",
+          "timeout": 300.0,
+          "extra": {
+            "tamanho": "512x512",
+            "modo": "quadros",
+            "passos": 2,
+            "guidance": 0.0,
+            "traduzir": "en",
+            "response_format": null,
+            "cpu_offload": false
+          },
+          "api_key_configurada": false
+        },
+        "semente": 20261128,
+        "max_tentativas": 3,
+        "idioma": "pt-BR",
+        "cenario": "inundacao"
+      },
+      "texto": {
+        "provedor": "ollama",
+        "modelo": "qwen2.5:14b-instruct",
+        "versao": "digest=7cdf5a0187d5;ollama=0.40.19",
+        "base_url": "http://localhost:11434"
+      },
+      "imagem": {
+        "provedor": "diffusers",
+        "modelo": "stabilityai/sdxl-turbo",
+        "versao": "diffusers=0.43.0;torch=2.14.1+cu126",
+        "modo": "quadros",
+        "base_url": "",
+        "tamanho": "512x512"
+      }
+    },
+    {
+      "slug": "ollama_qwen2.5-7b-instruct",
+      "configuracao": {
+        "texto": {
+          "provedor": "ollama",
+          "modelo": "qwen2.5:7b-instruct",
+          "base_url": "http://localhost:11434",
+          "timeout": 180.0,
+          "extra": {
+            "temperatura": 0.7,
+            "json_mode": "schema",
+            "effort": null,
+            "num_gpu": null
+          },
+          "api_key_configurada": false
+        },
+        "imagem": {
+          "provedor": "diffusers",
+          "modelo": "stabilityai/sdxl-turbo",
+          "base_url": "",
+          "timeout": 300.0,
+          "extra": {
+            "tamanho": "512x512",
+            "modo": "quadros",
+            "passos": 2,
+            "guidance": 0.0,
+            "traduzir": "en",
+            "response_format": null,
+            "cpu_offload": false
+          },
+          "api_key_configurada": false
+        },
+        "semente": 20261128,
+        "max_tentativas": 3,
+        "idioma": "pt-BR",
+        "cenario": "inundacao"
+      },
+      "texto": {
+        "provedor": "ollama",
+        "modelo": "qwen2.5:7b-instruct",
+        "versao": "digest=845dbda0ea48;ollama=0.40.19",
+        "base_url": "http://localhost:11434"
+      },
+      "imagem": {
+        "provedor": "diffusers",
+        "modelo": "stabilityai/sdxl-turbo",
+        "versao": "diffusers=0.43.0;torch=2.14.1+cu126",
+        "modo": "quadros",
+        "base_url": "",
+        "tamanho": "512x512"
+      }
+    }
+  ],
+  "provedor_principal": "ollama_qwen2.5-14b-instruct",
+  "cenario": {
+    "id": "inundacao",
+    "versao": "1.0",
+    "hash": "3114dd490140"
+  },
+  "idioma": "pt-BR",
+  "entradas": {
+    "predicoes": "resultados_tese/preditivo/predicoes_teste.csv",
+    "predicoes_sha256": "2bb19c8ddb747f4fc4ef2f5f876c5553feb79b9ef2043174a571f438d485ff35",
+    "explicador": "finite_difference",
+    "marsoch": "../marsoch/v2/marsoch_v2.csv",
+    "marsoch_sha256": "d049c006a7b1a201cc76f7d3d488fe95b0d01358748f2c9dcdeea869a6e6606e"
+  },
+  "amostra": {
+    "semente": 20261128,
+    "n_por_estrato": 3,
+    "ids": [
+      "MARSOCH2_00566",
+      "MARSOCH2_02186",
+      "MARSOCH2_03362",
+      "MARSOCH2_00070",
+      "MARSOCH2_00229",
+      "MARSOCH2_03076",
+      "MARSOCH2_01404",
+      "MARSOCH2_01431",
+      "MARSOCH2_02498",
+      "MARSOCH2_01213",
+      "MARSOCH2_01957",
+      "MARSOCH2_03456",
+      "MARSOCH2_00258",
+      "MARSOCH2_00945",
+      "MARSOCH2_02893",
+      "MARSOCH2_00418",
+      "MARSOCH2_01838",
+      "MARSOCH2_03380",
+      "MARSOCH2_00879",
+      "MARSOCH2_02314",
+      "MARSOCH2_02373",
+      "MARSOCH2_00427",
+      "MARSOCH2_01699",
+      "MARSOCH2_02377",
+      "MARSOCH2_00529",
+      "MARSOCH2_01026",
+      "MARSOCH2_02369",
+      "MARSOCH2_02124",
+      "MARSOCH2_02133",
+      "MARSOCH2_03043",
+      "MARSOCH2_01455",
+      "MARSOCH2_01741",
+      "MARSOCH2_02549",
+      "MARSOCH2_00520",
+      "MARSOCH2_00710",
+      "MARSOCH2_02956",
+      "MARSOCH2_01206",
+      "MARSOCH2_02394",
+      "MARSOCH2_03496",
+      "MARSOCH2_00200",
+      "MARSOCH2_02142",
+      "MARSOCH2_02790"
+    ],
+    "estratos": {
+      "1|ABSTER": 3,
+      "1|EXPLICAR": 3,
+      "2|ABSTER": 3,
+      "2|EXPLICAR": 3,
+      "3|ABSTER": 3,
+      "3|EXPLICAR": 3,
+      "4|ABSTER": 3,
+      "4|EXPLICAR": 3,
+      "5|ABSTER": 3,
+      "5|EXPLICAR": 3,
+      "6|ABSTER": 3,
+      "6|EXPLICAR": 3,
+      "7|ABSTER": 3,
+      "7|EXPLICAR": 3
+    }
+  },
+  "exemplos": {
+    "hs_presimbolica": {
+      "id": "MARSOCH2_00070",
+      "kappa": "PM-3059A74BA512410E",
+      "nivel_previsto": 1,
+      "decisao_cefc": "EXPLICAR",
+      "contingencia": false,
+      "n_tentativas": 2,
+      "especificacao": {
+        "representacao_visual": "fotografias reais do próprio ambiente da criança + objeto de referência concreto apresentado junto",
+        "texto": "sem texto na página: o adulto narra",
+        "acoes_por_instrucao": "1 ação por instrução",
+        "numero_quadros": "3 quadros",
+        "mediacao_adulto": "adulto lê, modela e conduz fisicamente cada passo",
+        "restricoes_ativas": [],
+        "reforco_seguranca": false,
+        "quadro_autorregulacao": false,
+        "nivel_efetivo": 1,
+        "formato": "padrão"
+      }
+    },
+    "hs_simbolica": {
+      "id": "MARSOCH2_00200",
+      "kappa": "PM-83BF22EC0A8EA412",
+      "nivel_previsto": 7,
+      "decisao_cefc": "EXPLICAR",
+      "contingencia": false,
+      "n_tentativas": 1,
+      "especificacao": {
+        "representacao_visual": "ilustrações com frases curtas (linguagem: combinação de símbolos)",
+        "texto": "frase curta por quadro (até 5 palavras)",
+        "acoes_por_instrucao": "até 3 ações por instrução",
+        "numero_quadros": "5 quadros",
+        "mediacao_adulto": "leitura compartilhada: criança acompanha e responde",
+        "restricoes_ativas": [
+          "auditiva",
+          "visual",
+          "tátil",
+          "oral/olfativa"
+        ],
+        "reforco_seguranca": false,
+        "quadro_autorregulacao": true,
+        "nivel_efetivo": 7,
+        "formato": "padrão"
+      }
+    },
+    "hs_conservadora": {
+      "id": "MARSOCH2_00258",
+      "kappa": "PM-F766403E91E5A139",
+      "nivel_previsto": 3,
+      "decisao_cefc": "ABSTER",
+      "contingencia": false,
+      "n_tentativas": 1,
+      "especificacao": {
+        "representacao_visual": "fotografias reais do próprio ambiente da criança + objeto de referência concreto apresentado junto",
+        "texto": "sem texto na página: o adulto narra",
+        "acoes_por_instrucao": "1 ação por instrução",
+        "numero_quadros": "3 quadros",
+        "mediacao_adulto": "adulto lê, modela e conduz fisicamente cada passo",
+        "restricoes_ativas": [
+          "auditiva",
+          "visual",
+          "tátil",
+          "vestibular",
+          "oral/olfativa"
+        ],
+        "reforco_seguranca": true,
+        "quadro_autorregulacao": true,
+        "nivel_efetivo": 2,
+        "formato": "conservador"
+      }
+    }
+  },
+  "regra_exemplos": "primeiro id da amostra em cada critério (provedor principal): I–IV+EXPLICAR; V–VII+EXPLICAR; ABSTER"
+}

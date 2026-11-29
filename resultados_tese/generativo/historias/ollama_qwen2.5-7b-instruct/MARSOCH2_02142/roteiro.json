@@ -1,0 +1,46 @@
+{
+  "titulo": "Nosso Lugar Seguro",
+  "quadros": [
+    {
+      "texto": "Alerta e adulto",
+      "tipo": "descritivo",
+      "cena": "Sirene e placa de alerta. Adulto olhando.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Pegar mochila",
+      "tipo": "descritivo",
+      "cena": "Mochila de emergência ao lado. Criança pegando mochila.",
+      "passos": [
+        3
+      ]
+    },
+    {
+      "texto": "Segurar mão",
+      "tipo": "descritivo",
+      "cena": "Criança segurando mão do adulto. Caminhando.",
+      "passos": [
+        4
+      ]
+    },
+    {
+      "texto": "Não se aproximar",
+      "tipo": "orientacao",
+      "cena": "Área alagada marcada. Água visível.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respirar devagar",
+      "tipo": "autorregulacao",
+      "cena": "Ponto seguro. Criança abraçando objeto de conforto. Criança respirando devagar.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

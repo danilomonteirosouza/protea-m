@@ -1,0 +1,47 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: desenho realista, que se parece com o objeto e a situação reais; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 4 quadros numerados da esquerda para a direita e de cima para baixo.\nQuadro 1: A criança vê uma placa vermelha com sinalização de alerta na parede. O adulto está sentado na poltrona, olhando para a placa..\nQuadro 2: A criança segura a mochila de emergência. O adulto segura a mão da criança e caminha para a porta de saída..\nQuadro 3: A área alagada está marcada com fita amarela. O adulto está perto da fita..\nQuadro 4: O ponto seguro é uma sala com poltronas confortáveis. A criança abraça o objeto de conforto e respira devagar..\nTexto do quadro 1, abaixo da imagem: \"alerta\".\nTexto do quadro 2, abaixo da imagem: \"mochila\".\nTexto do quadro 3, abaixo da imagem: \"perto\".\nTexto do quadro 4, abaixo da imagem: \"respirar\".",
+  "estilo": "desenho realista, que se parece com o objeto e a situação reais; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 2,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      },
+      {
+        "quadro": 4,
+        "linha": 2,
+        "coluna": 2
+      }
+    ],
+    "celulas_vazias": []
+  },
+  "cenas": [
+    "A criança vê uma placa vermelha com sinalização de alerta na parede. O adulto está sentado na poltrona, olhando para a placa.",
+    "A criança segura a mochila de emergência. O adulto segura a mão da criança e caminha para a porta de saída.",
+    "A área alagada está marcada com fita amarela. O adulto está perto da fita.",
+    "O ponto seguro é uma sala com poltronas confortáveis. A criança abraça o objeto de conforto e respira devagar."
+  ],
+  "textos": [
+    "alerta",
+    "mochila",
+    "perto",
+    "respirar"
+  ],
+  "titulo": "Seguro no Lugar Certo",
+  "imprimir_texto": true,
+  "estilo_en": "realistic illustration that looks like the real objects and place; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}

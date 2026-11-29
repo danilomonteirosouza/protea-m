@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02498",
+    "kappa": "PM-67DBE3843FA57ADB",
+    "nivel_previsto": 2,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 1,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 14.671,
+    "tempo_imagem_s": 7.848,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 3585018372,
+      "tempo_s": 14.66873669999768,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Vamos para o Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "Pega mochila",
+            "tipo": "descritivo",
+            "cena": "A criança interrompe a atividade ao perceber o alerta visual de um aviso de inundação. Aproxima-se do adulto, pega a mochila de emergência e segura a mão do adulto para ir ao ponto seguro.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Longe da água",
+            "tipo": "orientacao",
+            "cena": "O adulto segura a mão da criança e a conduz para longe da área marcada como alagada, mostrando a criança a área perigosa.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respira calmo",
+            "tipo": "autorregulacao",
+            "cena": "A criança está no ponto seguro, abraçando o objeto de conforto e respirando devagar enquanto aguarda o sinal de encerramento.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.393587800004752,
+    "cenas_traduzidas": [
+      "Child stops activity, sees flood warning, approaches adult, grabs emergency bag, holds adult's hand to safe point.",
+      "Adult holds child's hand, leads away from flooded area, shows child the danger.",
+      "Child at safe point, holding comfort object, breathing slowly while waiting for all-clear signal."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stops activity, sees flood warning, approaches adult, grabs emergency bag, holds adult's hand to safe point.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Adult holds child's hand, leads away from flooded area, shows child the danger.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child at safe point, holding comfort object, breathing slowly while waiting for all-clear signal."
+    ]
+  }
+}

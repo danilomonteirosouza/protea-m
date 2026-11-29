@@ -1,0 +1,39 @@
+{
+  "titulo": "Seguro na Chuva",
+  "quadros": [
+    {
+      "texto": "Alerta e adulto",
+      "tipo": "descritivo",
+      "cena": "A criança vê a placa de alerta visual. O adulto está à sua frente.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Mochila e mão",
+      "tipo": "descritivo",
+      "cena": "A criança pega a mochila de emergência. Acompanha o adulto segurando sua mão.",
+      "passos": [
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Fique longe da água",
+      "tipo": "orientacao",
+      "cena": "A água alaga a área em frente. O adulto aponta para a água.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respirar devagar",
+      "tipo": "autorregulacao",
+      "cena": "A criança está no ponto seguro, abraçando o objeto de conforto. O adulto lhe oferece o abafador.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

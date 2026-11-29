@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_01213",
+    "kappa": "PM-4F89985515C7C3BB",
+    "nivel_previsto": 2,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 2,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 9.682,
+    "tempo_imagem_s": 8.169,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2845740499,
+      "tempo_s": 9.68171530001564,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Ir para o Ponto Seguro",
+        "quadros": [
+          {
+            "texto": "Alerta, adulto, mochila, mão",
+            "tipo": "descritivo",
+            "cena": "A criança está brincando na sala quando vê o alerta de inundações. Corre para o adulto, que está na porta, e pega a mochila de emergência. Juntos, segurando a mão do adulto, saem para o pátio seguro.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Ficar longe da água",
+            "tipo": "orientacao",
+            "cena": "A água está subindo no pátio. A criança e o adulto estão na área segura, longe da água.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Abraçar o objeto",
+            "tipo": "autorregulacao",
+            "cena": "A criança está sentada no sofá no pátio, abraçando o objeto de conforto. O adulto está sentado ao lado, segurando a mão da criança.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.727271300012944,
+    "cenas_traduzidas": [
+      "A criança está brincando na sala. Vê o alerta de inundações e corre para o adulto na porta. Juntos, segurando a mão do adulto, saem para o pátio seguro e pegam a mochila de emergência.",
+      "A água está subindo no pátio. A criança e o adulto estão na área segura, longe da água.",
+      "A criança está sentada no sofá no pátio, abraçando o objeto de conforto. O adulto está sentado ao lado, segurando a mão da criança."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. A criança está brincando na sala. Vê o alerta de inundações e corre para o adulto na porta. Juntos, segurando a mão do adulto, saem para o pátio seguro e pegam a mochila de emergência.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. A água está subindo no pátio. A criança e o adulto estão na área segura, longe da água.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; calm and safe scene, people with relaxed expressions, no text, no letters. A criança está sentada no sofá no pátio, abraçando o objeto de conforto. O adulto está sentado ao lado, segurando a mão da criança."
+    ]
+  }
+}

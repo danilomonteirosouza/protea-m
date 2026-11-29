@@ -1,0 +1,190 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_03043",
+    "kappa": "PM-A782B7E4558451FE",
+    "nivel_previsto": 5,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 5,
+    "conservador": false,
+    "n_tentativas": 3,
+    "valido_primeira": false,
+    "contingencia": true,
+    "tempo_roteiro_s": 24.688,
+    "tempo_imagem_s": 7.588,
+    "erro_imagem": null,
+    "violadas": [
+      [
+        "iii"
+      ],
+      [
+        "iii"
+      ],
+      [
+        "iii",
+        "vii"
+      ]
+    ],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2393799563,
+      "tempo_s": 9.168098699999973,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "iii"
+      ],
+      "detalhes": {
+        "iii": [
+          "quadro 3: 2 palavras (limite 1)"
+        ]
+      },
+      "resposta": {
+        "titulo": "Passos de Segurança",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança está brincando quando vê um sino tocando, indicando o alerta de inundação. Um adulto está perto, segurando a mão da criança.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança caminha até o adulto, que está segurando uma mochila vermelha. Eles andam juntos em direção a uma casa alta, onde a água ainda não chegou.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "ponto seguro",
+            "tipo": "orientacao",
+            "cena": "A água já subiu e está em volta da casa baixa. A criança e o adulto estão seguros na casa alta. O adulto segura a mão da criança, olhando para a água que está lá fora.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 2,
+      "semente": 2393799564,
+      "tempo_s": 7.83363769997959,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "iii"
+      ],
+      "detalhes": {
+        "iii": [
+          "quadro 3: 2 palavras (limite 1)"
+        ]
+      },
+      "resposta": {
+        "titulo": "Ir para o Lugar Seguro",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A criança está brincando e de repente vê um sinal vermelho que diz 'alerta' na parede. O adulto está sentado na mesa, lendo um livro.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança caminha até a mesa do adulto e vê uma mochila pronta com um objeto de conforto dentro. Ela pegou a mochila e está segurando a mão do adulto.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "ponto seguro",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto estão caminhando para uma casa elevada, onde há cadeiras e uma cortina fechada. A água está sob a ponte elevada.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "r": 3,
+      "semente": 2393799565,
+      "tempo_s": 7.68557889998192,
+      "erro": null,
+      "valido": false,
+      "violadas": [
+        "iii",
+        "vii"
+      ],
+      "detalhes": {
+        "iii": [
+          "quadro 3: 3 palavras (limite 1)"
+        ],
+        "vii": [
+          "quadro 3: passo 6 indicado, mas não mostrado na cena"
+        ]
+      },
+      "resposta": {
+        "titulo": "Vamos ao Lugar Seguro",
+        "quadros": [
+          {
+            "texto": "alerta",
+            "tipo": "descritivo",
+            "cena": "A água começa a subir no quintal. Um adulto está parado ao lado de uma criança, segurando um objeto de conforto.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "mochila",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mão do adulto e caminha para uma mochila de emergência. O adulto segura a mão da criança.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "não se aproximar",
+            "tipo": "orientacao",
+            "cena": "A água continua subindo. A criança e o adulto estão em um ponto elevado, longe da água alagada.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.14517760000308,
+    "cenas_traduzidas": [
+      "child playing; calm visual alert sign (water drawing sign) indicates the warning; child stops playing; child goes to adult, who is nearby and smiles calmly",
+      "child grabs emergency backpack and comfort object; adult holds child's hand and walks together to the safe point",
+      "adult holds child's hand; child stays close, away from flooded area; flooded area marked with a tape far away; child and adult walk past it; child sits at the safe point with adult beside them until the end signal"
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic illustration that looks like the real objects and place; calm and safe scene, people with relaxed expressions, no text, no letters. child playing; calm visual alert sign (water drawing sign) indicates the warning; child stops playing; child goes to adult, who is nearby and smiles calmly",
+      "realistic illustration that looks like the real objects and place; calm and safe scene, people with relaxed expressions, no text, no letters. child grabs emergency backpack and comfort object; adult holds child's hand and walks together to the safe point",
+      "realistic illustration that looks like the real objects and place; calm and safe scene, people with relaxed expressions, no text, no letters. adult holds child's hand; child stays close, away from flooded area; flooded area marked with a tape far away; child and adult walk past it; child sits at the safe point with adult beside them until the end signal"
+    ]
+  }
+}

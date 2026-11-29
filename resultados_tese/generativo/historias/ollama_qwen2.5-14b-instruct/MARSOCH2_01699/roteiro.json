@@ -1,0 +1,32 @@
+{
+  "titulo": "Ficar Seguro em Inundação",
+  "quadros": [
+    {
+      "texto": "Ir ao adulto",
+      "tipo": "descritivo",
+      "cena": "Criança vê um aviso de alerta e se dirige ao adulto. Criança pega uma mochila indicada e segura a mão do adulto.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Ficar longe da água",
+      "tipo": "orientacao",
+      "cena": "Criança e adulto caminham juntos, mostrando a área alagada e indicando que é para ficar longe.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respirar calmo",
+      "tipo": "autorregulacao",
+      "cena": "Criança e adulto no ponto seguro, criança abraça um objeto de conforto e respira devagar.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

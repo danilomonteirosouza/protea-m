@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02369",
+    "kappa": "PM-F20CA4019F1EBA01",
+    "nivel_previsto": 5,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 4,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 16.867,
+    "tempo_imagem_s": 7.912,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 3495466437,
+      "tempo_s": 16.86544799999683,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Segurança em Inundação",
+        "quadros": [
+          {
+            "texto": "Adulto alerta",
+            "tipo": "descritivo",
+            "cena": "Uma criança interrompe sua atividade ao perceber um aviso visual sobre a inundação e se dirige ao adulto. A criança pega a mochila de emergência indicada e segura a mão do adulto.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Longe d'água",
+            "tipo": "orientacao",
+            "cena": "O adulto e a criança caminham longe da área marcada como alagada, o adulto faz um gesto de mão indicando distância da água.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar calmo",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto estão no ponto seguro, a criança respira fundo e conforta-se com o objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.4202702999755275,
+    "cenas_traduzidas": [
+      "Child stops activity, sees flood warning, goes to adult. Child grabs emergency bag, holds adult's hand.",
+      "Adult and child walk away from flooded area, adult gestures to show distance from water.",
+      "Child and adult at safe point, child takes deep breath, clutches comfort item."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stops activity, sees flood warning, goes to adult. Child grabs emergency bag, holds adult's hand.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Adult and child walk away from flooded area, adult gestures to show distance from water.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult at safe point, child takes deep breath, clutches comfort item."
+    ]
+  }
+}

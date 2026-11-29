@@ -1,0 +1,32 @@
+{
+  "titulo": "Quando a água sobe",
+  "quadros": [
+    {
+      "texto": "Parar",
+      "tipo": "descritivo",
+      "cena": "A criança interrompe uma atividade ao perceber um alerta sonoro e se aproxima de um adulto.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Mochila",
+      "tipo": "descritivo",
+      "cena": "A criança pega a mochila de emergência indicada e caminha junto ao adulto, segurando a mão dele.",
+      "passos": [
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Ficar seguro",
+      "tipo": "orientacao",
+      "cena": "A criança e o adulto estão em um ponto seguro, longe da água, aguardando o sinal de encerramento.",
+      "passos": [
+        5,
+        6
+      ]
+    }
+  ]
+}

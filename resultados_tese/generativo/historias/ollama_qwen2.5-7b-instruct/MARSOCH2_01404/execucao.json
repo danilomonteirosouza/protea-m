@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_01404",
+    "kappa": "PM-E6FF05B22F6521B0",
+    "nivel_previsto": 2,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 1,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 8.492,
+    "tempo_imagem_s": 6.182,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 2225803598,
+      "tempo_s": 8.490059700008715,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Siga ao Adulto",
+        "quadros": [
+          {
+            "texto": "Alerta, adulto, mochila, mão",
+            "tipo": "descritivo",
+            "cena": "A criança está brincando em casa. Aparecem sirenes e um alerta visual no celular. O adulto está à porta, com a mochila de emergência pronta.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Manter longe da água",
+            "tipo": "orientacao",
+            "cena": "Área alagada com sinalização. Criança e adulto segurando mãos.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Breathing slow and deep",
+            "tipo": "autorregulacao",
+            "cena": "Ponto seguro na casa. Criança abraçando o objeto de conforto.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 3.738351700012572,
+    "cenas_traduzidas": [
+      "Child playing at home. Sirens and visual alert on the phone appear. Adult at the door with emergency bag ready.",
+      "Flooded area with signage. Child and adult holding hands.",
+      "Safe point in the house. Child hugging a comfort toy."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child playing at home. Sirens and visual alert on the phone appear. Adult at the door with emergency bag ready.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Flooded area with signage. Child and adult holding hands.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Safe point in the house. Child hugging a comfort toy."
+    ]
+  }
+}

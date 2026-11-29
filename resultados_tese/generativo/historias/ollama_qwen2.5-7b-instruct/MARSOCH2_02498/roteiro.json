@@ -1,0 +1,32 @@
+{
+  "titulo": "Seguro com o Papai",
+  "quadros": [
+    {
+      "texto": "Alerta e adulto",
+      "tipo": "descritivo",
+      "cena": "Placa com alerta de inundação e adulto segurando criança na porta da casa. Criança segura o objeto de conforto.",
+      "passos": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "texto": "Fique longe da água",
+      "tipo": "orientacao",
+      "cena": "Área marcada com água alagada. Criança segura mão do adulto.",
+      "passos": [
+        5
+      ]
+    },
+    {
+      "texto": "Respire devagar",
+      "tipo": "autorregulacao",
+      "cena": "Ponto seguro na casa, adulto segurando criança. Criança abraça objeto de conforto.",
+      "passos": [
+        6
+      ]
+    }
+  ]
+}

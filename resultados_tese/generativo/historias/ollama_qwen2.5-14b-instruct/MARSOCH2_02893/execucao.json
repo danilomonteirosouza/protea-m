@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02893",
+    "kappa": "PM-AB5D945949AD02EB",
+    "nivel_previsto": 3,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 2,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 13.6,
+    "tempo_imagem_s": 7.906,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 3026491165,
+      "tempo_s": 13.598546399996849,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Vamos para o ponto seguro",
+        "quadros": [
+          {
+            "texto": "Alerta aparece",
+            "tipo": "descritivo",
+            "cena": "A criança brincando quando vê um alerta visual de inundação na tela do celular do adulto. A criança para de brincar e vai até o adulto. A criança pega a mochila de emergência e o adulto segura a mão da criança.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Ficar longe",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto caminhando em direção ao ponto seguro. A área alagada está marcada com fita adesiva amarela e vermelha.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar calmo",
+            "tipo": "autorregulacao",
+            "cena": "A criança e o adulto no ponto seguro, a criança está abraçando um objeto de conforto e respirando devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 5.472544999996899,
+    "cenas_traduzidas": [
+      "Kid playing, sees flood warning on adult's phone, stops, takes emergency bag, adult holds kid's hand.",
+      "Kid and adult walking to safe point, flooded area marked with yellow and red tape.",
+      "Kid and adult at safe point, kid hugging comfort item, breathing slowly."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Kid playing, sees flood warning on adult's phone, stops, takes emergency bag, adult holds kid's hand.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Kid and adult walking to safe point, flooded area marked with yellow and red tape.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Kid and adult at safe point, kid hugging comfort item, breathing slowly."
+    ]
+  }
+}

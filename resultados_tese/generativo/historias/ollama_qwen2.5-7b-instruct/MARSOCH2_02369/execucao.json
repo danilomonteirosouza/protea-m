@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02369",
+    "kappa": "PM-87E7906D1CF4C894",
+    "nivel_previsto": 5,
+    "decisao_cefc": "ABSTER",
+    "nivel_efetivo": 4,
+    "conservador": true,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 9.849,
+    "tempo_imagem_s": 6.364,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 3495466437,
+      "tempo_s": 9.846713200007798,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Segurança na Inundação",
+        "quadros": [
+          {
+            "texto": "Alerta, adulto, mochila, mão",
+            "tipo": "descritivo",
+            "cena": "A criança está brincando quando vê o alerta sonoro do celular. Ela corre para o adulto, que segura a mão dela. Em seu colo, a criança tem a mochila de emergência aberta.",
+            "passos": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Perto, longe",
+            "tipo": "orientacao",
+            "cena": "A área alagada está marcada com uma placa. O adulto indica que a criança deve ficar perto dele.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respirar devagar",
+            "tipo": "autorregulacao",
+            "cena": "O adulto e a criança estão sentados no ponto seguro. Ele oferece ao pequeno um brinquedo de concha para abraçar. Eles respiram devagar juntos.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 3.942022300005192,
+    "cenas_traduzidas": [
+      "Child playing, hears phone alert sound, runs to adult who holds her hand. Child has emergency backpack open on lap.",
+      "Flooded area marked with sign, adult points to child staying close.",
+      "Adult and child sit at safe point. Adult offers child a conch toy to hug. They breathe slowly together."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child playing, hears phone alert sound, runs to adult who holds her hand. Child has emergency backpack open on lap.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Flooded area marked with sign, adult points to child staying close.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Adult and child sit at safe point. Adult offers child a conch toy to hug. They breathe slowly together."
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_03380",
+    "kappa": "PM-780FC01DD24647B4",
+    "nivel_previsto": 3,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 3,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 9.586,
+    "tempo_imagem_s": 7.012,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1830098501,
+      "tempo_s": 9.5849101000058,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro na Chuva",
+        "quadros": [
+          {
+            "texto": "Parei e fui",
+            "tipo": "descritivo",
+            "cena": "A criança está olhando um alerta de chuva forte e corre até o adulto de referência.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Peguei a mochila",
+            "tipo": "descritivo",
+            "cena": "A criança segura a mochila de emergência e segura a mão do adulto.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Fique longe da água",
+            "tipo": "orientacao",
+            "cena": "A área alagada está marcada com faixas vermelhas. A criança e o adulto estão parados a uma distância segura.",
+            "passos": [
+              5
+            ]
+          },
+          {
+            "texto": "Respire devagar",
+            "tipo": "autorregulacao",
+            "cena": "A criança está no ponto seguro, abraçando o objeto de conforto e respirando devagar.",
+            "passos": [
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 3.717906000005314,
+    "cenas_traduzidas": [
+      "Child looks at severe rain alert, runs to reference adult.",
+      "Child holds emergency backpack, grabs adult's hand.",
+      "Waterlogged area marked with red tape. Child and adult stand at safe distance.",
+      "Child at safe point, hugs comfort object, breathes slowly."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child looks at severe rain alert, runs to reference adult.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child holds emergency backpack, grabs adult's hand.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Waterlogged area marked with red tape. Child and adult stand at safe distance.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child at safe point, hugs comfort object, breathes slowly."
+    ]
+  }
+}

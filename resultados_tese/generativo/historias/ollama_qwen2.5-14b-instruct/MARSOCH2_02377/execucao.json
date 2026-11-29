@@ -1,0 +1,75 @@
+{
+  "resumo": {
+    "id": "MARSOCH2_02377",
+    "kappa": "PM-D2FF6C684263165B",
+    "nivel_previsto": 4,
+    "decisao_cefc": "EXPLICAR",
+    "nivel_efetivo": 4,
+    "conservador": false,
+    "n_tentativas": 1,
+    "valido_primeira": true,
+    "contingencia": false,
+    "tempo_roteiro_s": 15.973,
+    "tempo_imagem_s": 7.354,
+    "erro_imagem": null,
+    "violadas": [],
+    "erros_provedor": []
+  },
+  "tentativas": [
+    {
+      "r": 1,
+      "semente": 1268861278,
+      "tempo_s": 15.971492900018347,
+      "erro": null,
+      "valido": true,
+      "violadas": [],
+      "detalhes": {},
+      "resposta": {
+        "titulo": "Seguro em Inundação",
+        "quadros": [
+          {
+            "texto": "Ir para adulto",
+            "tipo": "descritivo",
+            "cena": "Uma criança interrompe o que está fazendo e vai até o adulto de referência. Há um aviso visual calmo na parede.",
+            "passos": [
+              1,
+              2
+            ]
+          },
+          {
+            "texto": "Pegar mochila",
+            "tipo": "descritivo",
+            "cena": "A criança pega a mochila de emergência indicada pelo adulto e segura a mão do adulto para ir ao ponto seguro.",
+            "passos": [
+              3,
+              4
+            ]
+          },
+          {
+            "texto": "Ficar perto",
+            "tipo": "orientacao",
+            "cena": "A criança e o adulto permanecem em um local seguro, longe da área alagada, com o adulto segurando a mão da criança.",
+            "passos": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "meta_imagem": {
+    "tempo_traducao_s": 4.902993499999866,
+    "cenas_traduzidas": [
+      "Child stops and goes to adult. Calm warning sign on wall.",
+      "Child takes emergency backpack, holds adult's hand to safe spot.",
+      "Child and adult stay safe, away from flood area, holding hands."
+    ],
+    "modo": "quadros",
+    "prompts_quadros": [
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stops and goes to adult. Calm warning sign on wall.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child takes emergency backpack, holds adult's hand to safe spot.",
+      "realistic photograph, adult modeling a conventional gesture such as pointing; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult stay safe, away from flood area, holding hands."
+    ]
+  }
+}

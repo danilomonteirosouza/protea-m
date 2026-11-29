@@ -1,0 +1,62 @@
+# Idioma ℓ = pt-BR: língua do texto e vocabulário controlado usado na instrução Γ e na validação V.
+codigo: pt-BR
+nome: português brasileiro
+
+tipos: [descritivo, orientacao, autorregulacao]
+rotulo_tipo:
+  descritivo: "descritiva (descreve a situação, o que acontece e o que as pessoas fazem)"
+  orientacao: "orientação (indica, de forma literal e positiva, o comportamento seguro esperado)"
+  autorregulacao: "autorregulação (descreve uma estratégia de calma)"
+
+# Regras de Gray (Social Stories 10.2), na redação da Metodologia.
+regras_gray:
+  - "um único tema por história"
+  - "frases descritivas em maior número que as de orientação"
+  - "linguagem positiva e literal, em 1ª ou 3ª pessoa, sem ironia nem metáforas"
+  - "formato adequado à idade, à atenção e à habilidade da criança"
+
+# Instruções gerais por indicador ativo (texto do codebook da MARSOCH, seção 15.2).
+instrucoes_restricao:
+  hs_restricao_auditiva: "não representar sons por onomatopeias nem balões de som; mostrar alertas e avisos do cenário por estímulo visual calmo; antecipar que os sons reais podem ser altos e que pode usar abafador"
+  hs_restricao_visual: "sem luzes piscando, clarões ou cores saturadas; paleta suave, fundo limpo, um foco por quadro"
+  hs_restricao_tatil: "antecipar os contatos táteis próprios do cenário (ex.: roupa molhada, equipamento de proteção, ser segurado) e incluir uma estratégia de conforto"
+  hs_restricao_vestibular: "antecipar os deslocamentos e movimentos próprios do cenário (ex.: veículo, ser carregado no colo) e mostrar onde segurar e quem acompanha"
+  hs_restricao_oral: "antecipar os cheiros e sabores próprios do cenário (ex.: fumaça, lama, produtos de limpeza, comida diferente) e incluir uma estratégia de conforto (objeto ou alimento conhecido, afastar-se do cheiro com o adulto)"
+  hs_reforco_seguranca: "incluir frase de orientação explícita e literal sobre o comportamento seguro ou esperado no cenário (ex.: não se aproximar do perigo, não tocar no que é perigoso) e ficar perto do adulto"
+  hs_quadro_autorregulacao: "incluir um quadro com estratégia de calma (respirar, objeto de conforto, fone, lugar seguro)"
+
+# Onomatopeias gerais (proibidas sob restrição auditiva, além dos termos dos estímulos do cenário).
+onomatopeias: [uiu, uiuiu, fiu, bip, biip, bibi, bi-bi, fom, fonfon, fon-fon, trim, plim, dlim, ding, dong, dlem, blem,
+               tchibum, splash, chua, glub, ploc, plof, vrum, vrumm, bum, buum, cabrum, kabum, pow, crash, tic-tac,
+               toc-toc, zum, zzz, nhac, au-au, miau, ai-ai, aaah, ahhh, uau, balao de som, onomatopeia]
+termos_proibidos_visual: [piscando, pisca-pisca, piscante, clarao, claroes, relampago, relampagos, flash,
+                          estroboscopica, neon, cores saturadas, cores vibrantes, cores fortes, brilho intenso]
+
+# Palavras que, até 3 tokens antes de um termo proibido, indicam negação ("sem luzes piscando").
+negadores: [sem, nao, nenhum, nenhuma, nunca, evitar, evite, evita, nada, nem]
+
+# Frase de reforço de segurança: orientação que contém ao menos um destes termos.
+termos_reforco: [perto, junto, junta, juntos, mao, longe, adulto, seguro, segura, ponto seguro, lugar seguro,
+                 nao se aproxim, afastad, ao lado]
+# Quadro de autorregulação: texto ou cena com ao menos um destes termos.
+termos_autorregulacao: [respir, calma, calmo, acalm, abraco, abraca, abracar, conforto, ursinho, fone, abafador,
+                        lugar seguro, ponto seguro, devagar, tranquil, aconcheg]
+
+# Contagem de ações (condição iv): a frase é dividida nestes separadores, e cada segmento com
+# ao menos uma forma verbal do léxico conta uma ação.
+separadores_acao: [",", ";", ":", ".", "!", " e ", " depois ", " entao ", " em seguida ", " para depois ", " e depois "]
+# Verbos regulares (formas geradas: presente 1s/3s/1p/3p, imperativo/subjuntivo, gerúndio, infinitivo).
+verbos_regulares: [parar, brincar, andar, caminhar, ficar, esperar, segurar, pegar, levar, procurar, chamar,
+                   olhar, escutar, entrar, sentar, respirar, abraçar, acompanhar, guardar, usar, colocar,
+                   desligar, avisar, tocar, apontar, pular, nadar, correr, mexer, beber, comer, abrir,
+                   subir, permanecer, afastar, aproximar, calçar, vestir, juntar, levantar, deitar,
+                   descansar, mostrar, falar, gritar, chorar, voltar, buscar, carregar, tirar, cobrir, fechar,
+                   seguir, interromper]
+# Formas irregulares ou não geradas pela regra.
+formas_irregulares: [ir, vou, vai, va, vamos, vao, indo, vá, vem, venha, venho, vir, vindo, dar, dou, da, de, dê, dao,
+                     ter, tenho, tem, temos, tenha, fazer, faco, faz, faca, fazemos, fazem, por, ponha, pomos,
+                     poe, sobe, suba, sai, saia, saio, segue, siga, sigo, veste, vista, visto, sou, estou, esta,
+                     fique, fiquem, pegue, peguem, abrace, abracem, procure, toque, toquem, busque, calce, coloque,
+                     desligue, chegue, chegar, chega, chegamos, chegam]
+# Formas excluídas por coincidirem com palavras de outras classes (ex.: "para" preposição, "segura" adjetivo).
+formas_excluidas: [para, como, sao, uso, seguro, segura, seguros, seguras, calma, calmo, junto, junta, longe, esta, de, da, por, visto, ponto]

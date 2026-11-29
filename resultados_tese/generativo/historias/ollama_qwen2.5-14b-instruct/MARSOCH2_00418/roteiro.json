@@ -1,0 +1,39 @@
+{
+  "titulo": "Ir para o Ponto Seguro",
+  "quadros": [
+    {
+      "texto": "Vai até adulto",
+      "tipo": "descritivo",
+      "cena": "A criança interrompe uma atividade ao perceber um alerta e vai até o adulto.",
+      "passos": [
+        1,
+        2
+      ]
+    },
+    {
+      "texto": "Pega mochila",
+      "tipo": "descritivo",
+      "cena": "A criança pega a mochila de emergência indicada pelo adulto.",
+      "passos": [
+        3
+      ]
+    },
+    {
+      "texto": "Mão na mão",
+      "tipo": "descritivo",
+      "cena": "A criança segura a mão do adulto e caminha até o ponto seguro.",
+      "passos": [
+        4
+      ]
+    },
+    {
+      "texto": "Perto do adulto",
+      "tipo": "orientacao",
+      "cena": "A criança permanece junto ao adulto no ponto seguro, longe da água alagada.",
+      "passos": [
+        5,
+        6
+      ]
+    }
+  ]
+}

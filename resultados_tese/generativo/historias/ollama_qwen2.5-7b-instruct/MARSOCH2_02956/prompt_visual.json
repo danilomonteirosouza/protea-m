@@ -1,0 +1,59 @@
+{
+  "texto": "Página única de história em quadrinhos. Estilo: pictogramas simples de contorno preto sobre fundo branco, com a palavra escrita; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 3 linhas, 5 quadros numerados da esquerda para a direita e de cima para baixo; a última célula fica vazia.\nQuadro 1: A água começa a subir rapidamente na praça. Um sinal sonoro alto é ouvido, indicando um alerta de inundação. O adulto está sentado na grama, observando o nível da água..\nQuadro 2: A criança corre até o adulto e entrega a mochila de emergência. O adulto agradece e examina o conteúdo..\nQuadro 3: O adulto estende a mão e a criança segura firmemente. Juntos, eles saem caminhando pela grama, evitando a área mais alagada..\nQuadro 4: O adulto aponta para a área alagada e diz: ‘Vamos ficar longe da água. Não se aproximem dela.’.\nQuadro 5: O adulto faz respirações profundas e lentas, ensinando a criança a fazer o mesmo. Eles se abraçam, sentados em uma área elevada..\nTexto do quadro 1, abaixo da imagem: \"alerta\".\nTexto do quadro 2, abaixo da imagem: \"mochila\".\nTexto do quadro 3, abaixo da imagem: \"mão\".\nTexto do quadro 4, abaixo da imagem: \"longe\".\nTexto do quadro 5, abaixo da imagem: \"respirar\".",
+  "estilo": "pictogramas simples de contorno preto sobre fundo branco, com a palavra escrita; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
+  "grade": {
+    "colunas": 2,
+    "linhas": 3,
+    "celulas": [
+      {
+        "quadro": 1,
+        "linha": 1,
+        "coluna": 1
+      },
+      {
+        "quadro": 2,
+        "linha": 1,
+        "coluna": 2
+      },
+      {
+        "quadro": 3,
+        "linha": 2,
+        "coluna": 1
+      },
+      {
+        "quadro": 4,
+        "linha": 2,
+        "coluna": 2
+      },
+      {
+        "quadro": 5,
+        "linha": 3,
+        "coluna": 1
+      }
+    ],
+    "celulas_vazias": [
+      {
+        "linha": 3,
+        "coluna": 2
+      }
+    ]
+  },
+  "cenas": [
+    "A água começa a subir rapidamente na praça. Um sinal sonoro alto é ouvido, indicando um alerta de inundação. O adulto está sentado na grama, observando o nível da água.",
+    "A criança corre até o adulto e entrega a mochila de emergência. O adulto agradece e examina o conteúdo.",
+    "O adulto estende a mão e a criança segura firmemente. Juntos, eles saem caminhando pela grama, evitando a área mais alagada.",
+    "O adulto aponta para a área alagada e diz: ‘Vamos ficar longe da água. Não se aproximem dela.’",
+    "O adulto faz respirações profundas e lentas, ensinando a criança a fazer o mesmo. Eles se abraçam, sentados em uma área elevada."
+  ],
+  "textos": [
+    "alerta",
+    "mochila",
+    "mão",
+    "longe",
+    "respirar"
+  ],
+  "titulo": "Saia para Lugar Seguro",
+  "imprimir_texto": true,
+  "estilo_en": "simple flat pictogram, bold black outline, plain white background, AAC symbol style; calm and safe scene, people with relaxed expressions, no text, no letters",
+  "negativo_en": "text, letters, watermark, flashing lights, lightning, scary, dark, saturated colors, blood, injury, crowded"
+}
