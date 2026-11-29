@@ -14,7 +14,7 @@ from protea_m.preditivo.elm import ELU_ALPHA, LEAKY_ALPHA, SELU_ALPHA, SELU_LAMB
 
 class PreditorBinarioELM(Predictor):
     def __init__(self, W: np.ndarray, b: np.ndarray, B: np.ndarray, ativ: str, T: float,
-                 backend: str = "numpy", lote: int = 8192, device: str = "cuda:0"):
+                 backend: str = "numpy", lote: int = 4096, device: str = "cuda:0"):
         self.W = np.asarray(W, float)       # (M, L, d)
         self.b = np.asarray(b, float)       # (M, L)
         self.B = np.asarray(B, float)       # (M, L, C)
@@ -83,11 +83,15 @@ class PreditorBinarioELM(Predictor):
 
     def _proba7_torch(self, X):
         t = self._torch
+        # Um membro por vez: o pico de memória fica em n x L (evita paginação da memória da GPU
+        # quando vários processos compartilham a placa).
         with t.inference_mode():
             Xt = t.as_tensor(X, dtype=t.float32, device=self.device)
-            Z = t.einsum("nd,mld->mnl", Xt, self._Wt) + self._bt[:, None, :]
-            S = t.bmm(self._ativ_torch(Z), self._Bt)            # (M, n, C)
-            P = t.softmax(S, dim=2).mean(dim=0)
+            P = t.zeros((Xt.shape[0], self._Bt.shape[2]), dtype=t.float32, device=self.device)
+            for m in range(self._Wt.shape[0]):
+                H = self._ativ_torch(t.addmm(self._bt[m], Xt, self._Wt[m].T))
+                P += t.softmax(H @ self._Bt[m], dim=1)
+            P /= self._Wt.shape[0]
             z = t.log(t.clamp(P, min=1e-30)) / self.T
             return t.softmax(z, dim=1).double().cpu().numpy()
 
