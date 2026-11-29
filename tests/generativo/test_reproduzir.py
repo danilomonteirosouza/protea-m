@@ -132,3 +132,25 @@ def test_argv_mascarado():
 def test_relatorio_sem_mapa(tmp_path):
     r = gerar_relatorio(tmp_path / "nao_existe.yaml", {}, tmp_path / "R.md")
     assert r["mapa"] is False and "ainda não disponível" in (tmp_path / "R.md").read_text(encoding="utf-8")
+
+
+def test_relatorio_resolve_adotado_e_fonte_usuario(tmp_path):
+    pred = tmp_path / "preditivo"
+    pred.mkdir()
+    (pred / "valores.json").write_text(json.dumps({"cefc.lime_official.cobertura": {"texto": "0,129"}}),
+                                       encoding="utf-8")
+    (pred / "cefc_explicador_adotado.json").write_text(json.dumps({"explicador": "lime_official"}),
+                                                       encoding="utf-8")
+    mapa = tmp_path / "coordenacao" / "MAPA.yaml"
+    mapa.parent.mkdir()
+    mapa.write_text(
+        "versao: 1\nplaceholders:\n"
+        "  - {id: a, arquivo: x.tex, linha: 1, contexto: '', fonte: preditivo, chave: 'cefc.{adotado}.cobertura'}\n"
+        "  - {id: b, arquivo: x.tex, linha: 2, contexto: '', fonte: usuario}\n"
+        "  - {id: c, arquivo: x.tex, linha: 3, contexto: '', fonte: clinico, chave: h1_kappa}\n",
+        encoding="utf-8")
+    r = gerar_relatorio(mapa, {"preditivo": pred}, tmp_path / "R.md")
+    texto = (tmp_path / "R.md").read_text(encoding="utf-8")
+    assert r["total"] == 3 and r["preenchidos"] == 1
+    assert "0,129" in texto and "cefc.lime_official.cobertura" in texto
+    assert "dado do autor" in texto and "estudo clínico ainda não realizado" in texto

@@ -101,7 +101,16 @@ def construir_modelo_operacao(cfg: dict, base: BaseMarsoch, logger, destino: Pat
     versao = ("protea-m-preditivo-" + ("provisorio-" if perfil != "full" else "") + h.hexdigest()[:12])
     padrao = explicador_padrao or cfg["operacao"].get("explicador")
     if padrao in (None, "auto"):
-        padrao = explicadores[0]
+        # regra de escolha do explicador adotado (Metodologia): resultado gravado pela exportação
+        adotado = destino.parent / "cefc_explicador_adotado.json"
+        if adotado.exists():
+            padrao = json.loads(adotado.read_text(encoding="utf-8"))["explicador"]
+        else:
+            padrao = explicadores[0]
+            logger.warning(f"[operacao] {adotado.name} ausente: explicador padrão provisório = {padrao}; "
+                           "rode a exportação e reconstrua o modelo de operação")
+        if padrao not in explicadores:
+            raise ValueError(f"explicador adotado {padrao} não está entre os calibrados: {explicadores}")
     meta = {
         "versao": versao,
         "provisorio": perfil != "full",

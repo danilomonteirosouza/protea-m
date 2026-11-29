@@ -155,7 +155,7 @@ def ece_topo(P, y, n_bins: int = 15) -> float:
     return float(e)
 
 
-def curva_confiabilidade(conf, acerto, n_bins: int = 10) -> list[dict]:
+def curva_confiabilidade(conf, acerto, n_bins: int = 15) -> list[dict]:
     conf, acerto = np.asarray(conf, float), np.asarray(acerto, float)
     out = []
     bordas = np.linspace(0, 1, n_bins + 1)
