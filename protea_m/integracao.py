@@ -316,6 +316,7 @@ def reproduzir(provedor: str, api_key: str | None = None, *, modelo: str | None 
     from datetime import datetime, timezone
 
     from . import __version__
+    from .caminhos import comando_publico, publico
     from .generativo.config import carregar_config
     from .generativo.experimento import executar as executar_experimento
     from .generativo.pipeline import Gerador
@@ -361,7 +362,7 @@ def reproduzir(provedor: str, api_key: str | None = None, *, modelo: str | None 
         t0 = time.perf_counter()
         dir_gen = saida / "generativo"
         executar_experimento(predicoes, None, n_por_estrato, semente_amostra, dir_gen, geradores,
-                             provisorio=not definitivo, comando=" ".join(sys.argv))
+                             provisorio=not definitivo, comando=comando_publico(sys.argv))
         tempos["generativo_s"] = round(time.perf_counter() - t0, 1)
         # 5. conferências automáticas das saídas exigidas
         try:
@@ -382,7 +383,7 @@ def reproduzir(provedor: str, api_key: str | None = None, *, modelo: str | None 
         man_pred, man_gen = dir_pred / "manifesto.json", dir_gen / "manifesto.json"
         manifesto = {
             "data": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-            "comando": " ".join(sys.argv),
+            "comando": comando_publico(sys.argv),
             "codigo": {"protea_m": __version__, "git_commit": _commit_git(raiz), "python": platform.python_version(),
                        "plataforma": platform.platform()},
             "provedor": {"escolhido": provedor, "texto": g.ptxt.descricao(), "imagem": g.pimg.descricao(),
@@ -391,11 +392,11 @@ def reproduzir(provedor: str, api_key: str | None = None, *, modelo: str | None 
                          "api_key": "fornecida (mascarada)" if chave else "não fornecida"},
             "sementes": {"geracao": int(sob["PROTEA_SEED"]), "amostra": semente_amostra,
                          "n_por_estrato": n_por_estrato, "max_tentativas_R": g.cfg.max_tentativas},
-            "preditivo": {"config": str(config_preditivo), "config_hash": pred["estado"].get("config_hash"),
+            "preditivo": {"config": publico(config_preditivo), "config_hash": pred["estado"].get("config_hash"),
                           "perfil": pred.get("perfil"), "reutilizado": pred.get("reutilizado"),
-                          "diretorio": str(dir_pred), "manifesto_sha256": _sha_arquivo(man_pred),
+                          "diretorio": publico(dir_pred), "manifesto_sha256": _sha_arquivo(man_pred),
                           "predicoes_sha256": _sha_arquivo(predicoes)},
-            "generativo": {"diretorio": str(dir_gen), "manifesto_sha256": _sha_arquivo(man_gen),
+            "generativo": {"diretorio": publico(dir_gen), "manifesto_sha256": _sha_arquivo(man_gen),
                            "provisorio": not definitivo},
             "placeholders": rel,
             "tempos_s": tempos,

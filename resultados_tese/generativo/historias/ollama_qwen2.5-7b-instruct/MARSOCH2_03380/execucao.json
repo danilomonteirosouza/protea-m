@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 9.392,
-    "tempo_imagem_s": 7.011,
+    "tempo_roteiro_s": 9.586,
+    "tempo_imagem_s": 7.012,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 1830098501,
-      "tempo_s": 9.391553200024646,
+      "tempo_s": 9.5849101000058,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -66,7 +66,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 3.713861399999587,
+    "tempo_traducao_s": 3.717906000005314,
     "cenas_traduzidas": [
       "Child looks at severe rain alert, runs to reference adult.",
       "Child holds emergency backpack, grabs adult's hand.",

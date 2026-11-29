@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 19.652,
-    "tempo_imagem_s": 10.261,
+    "tempo_roteiro_s": 18.182,
+    "tempo_imagem_s": 9.625,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 2487211255,
-      "tempo_s": 19.650581599998986,
+      "tempo_s": 18.178633900010027,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -73,7 +73,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.840489099995466,
+    "tempo_traducao_s": 5.556330999999773,
     "cenas_traduzidas": [
       "Child stops activity, sees water rising, goes to adult.",
       "Child grabs emergency backpack with essentials.",

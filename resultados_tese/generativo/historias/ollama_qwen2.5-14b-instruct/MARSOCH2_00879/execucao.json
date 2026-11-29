@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 14.164,
-    "tempo_imagem_s": 7.789,
+    "tempo_roteiro_s": 13.064,
+    "tempo_imagem_s": 7.398,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 618518418,
-      "tempo_s": 14.162325300014345,
+      "tempo_s": 13.062204799993197,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -59,7 +59,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.1458304000261705,
+    "tempo_traducao_s": 4.942177799995989,
     "cenas_traduzidas": [
       "Child interrupts activity, goes to adult, takes emergency backpack, holds adult's hand.",
       "Water rises, adult shows child to stay away from flooded area.",

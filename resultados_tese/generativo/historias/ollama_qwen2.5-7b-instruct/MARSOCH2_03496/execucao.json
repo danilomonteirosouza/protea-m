@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 10.101,
-    "tempo_imagem_s": 8.176,
+    "tempo_roteiro_s": 10.076,
+    "tempo_imagem_s": 8.171,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 3646583813,
-      "tempo_s": 10.099557800014736,
+      "tempo_s": 10.074500799993984,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -73,7 +73,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.0454104999953415,
+    "tempo_traducao_s": 4.096035099995788,
     "cenas_traduzidas": [
       "Child sees a warning sign with water drawing. Adult nearby, worried expression.",
       "Child sees prepared emergency backpack. Picks up comfort object.",

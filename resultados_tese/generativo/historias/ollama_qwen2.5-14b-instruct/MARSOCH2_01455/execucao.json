@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 19.512,
-    "tempo_imagem_s": 9.162,
+    "tempo_roteiro_s": 18.035,
+    "tempo_imagem_s": 8.46,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 950325557,
-      "tempo_s": 19.510666499991203,
+      "tempo_s": 18.033552300010342,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -66,7 +66,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.612976200005505,
+    "tempo_traducao_s": 5.231096700008493,
     "cenas_traduzidas": [
       "Warning sign on wall. Child stops and goes to adult.",
       "Child grabs emergency backpack. Adult holds hand, leading child.",

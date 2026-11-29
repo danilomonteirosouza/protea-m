@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 16.315,
-    "tempo_imagem_s": 9.285,
+    "tempo_roteiro_s": 15.206,
+    "tempo_imagem_s": 8.771,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 3006756654,
-      "tempo_s": 16.31442650000099,
+      "tempo_s": 15.206183800008148,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -73,7 +73,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.905084600002738,
+    "tempo_traducao_s": 4.702129999990575,
     "cenas_traduzidas": [
       "Child sees flood warning while playing.",
       "Child goes to responsible adult upon alert.",

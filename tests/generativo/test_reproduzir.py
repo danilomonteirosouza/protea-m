@@ -171,3 +171,15 @@ def test_reproduzir_com_modelo_de_comparacao(tmp_path, preditivo_falso, monkeypa
 def test_comparacao_padrao_ollama():
     assert integracao.COMPARACAO_PADRAO["ollama"] == ["qwen2.5:7b-instruct"]
     assert "openai" not in integracao.COMPARACAO_PADRAO  # pagos: só o principal, salvo --comparar
+
+
+def test_caminhos_publicos_sem_dados_da_maquina():
+    from protea_m.caminhos import RAIZ_REPO, comando_publico, publico
+    assert publico(RAIZ_REPO / "configs" / "preditivo_full.yaml") == "configs/preditivo_full.yaml"
+    assert publico(RAIZ_REPO.parent / "marsoch" / "v2" / "marsoch_v2.csv") == "../marsoch/v2/marsoch_v2.csv"
+    assert publico("configs/x.yaml") == "configs/x.yaml" and publico(None) is None
+    main = str(RAIZ_REPO / "protea_m" / "__main__.py")
+    assert comando_publico([main, "reproduzir", "--provedor", "offline"]) == \
+        "python -m protea_m reproduzir --provedor offline"
+    main_p = str(RAIZ_REPO / "protea_m" / "preditivo" / "__main__.py")
+    assert comando_publico([main_p, "exportar"]).startswith("python -m protea_m.preditivo exportar")

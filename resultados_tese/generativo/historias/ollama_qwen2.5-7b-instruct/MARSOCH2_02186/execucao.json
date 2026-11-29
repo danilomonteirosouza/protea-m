@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 8.197,
-    "tempo_imagem_s": 6.447,
+    "tempo_roteiro_s": 7.705,
+    "tempo_imagem_s": 6.298,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 1091138971,
-      "tempo_s": 8.195285599998897,
+      "tempo_s": 7.7031465000181925,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -59,7 +59,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 3.940612799982773,
+    "tempo_traducao_s": 3.8162174000171944,
     "cenas_traduzidas": [
       "Water sign plaque, adult holding child, emergency backpack beside them",
       "Flooded area with water marks, adult pulling child away",

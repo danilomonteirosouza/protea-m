@@ -1,10 +1,10 @@
 {
-  "titulo": "Quando a Água Sobe",
+  "titulo": "Ficar Seguro em Inundações",
   "quadros": [
     {
-      "texto": "Ir para adulto",
+      "texto": "Vai para adulto",
       "tipo": "descritivo",
-      "cena": "Imagem da criança interrompendo a atividade ao ver um aviso visual de perigo. A criança se aproxima de um adulto, que segura a mão da criança e mostra a mochila de emergência.",
+      "cena": "A criança interrompe uma atividade ao ver um aviso visual de perigo, se aproxima de um adulto, pega uma mochila e segura a mão do adulto enquanto se deslocam juntos.",
       "passos": [
         1,
         2,
@@ -15,15 +15,15 @@
     {
       "texto": "Longe da água",
       "tipo": "orientacao",
-      "cena": "Imagem da criança e do adulto se mantendo longe de uma área alagada, marcada com fita amarela.",
+      "cena": "A criança e o adulto chegam a um local seguro, onde há um sinal indicando uma área alagada e devem permanecer longe dela.",
       "passos": [
         5
       ]
     },
     {
-      "texto": "Respirar devagar",
+      "texto": "Respira devagar",
       "tipo": "autorregulacao",
-      "cena": "Imagem da criança e do adulto em um local seguro, a criança segura seu objeto de conforto e respira devagar.",
+      "cena": "A criança está em um ponto seguro, sentada com o adulto, segurando um objeto de conforto e respirando profundamente.",
       "passos": [
         6
       ]

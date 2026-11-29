@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 19.859,
-    "tempo_imagem_s": 11.056,
+    "tempo_roteiro_s": 18.95,
+    "tempo_imagem_s": 11.062,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 2296277788,
-      "tempo_s": 19.857451099989703,
+      "tempo_s": 18.948389600001974,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -66,7 +66,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 7.497584500000812,
+    "tempo_traducao_s": 7.758253899984993,
     "cenas_traduzidas": [
       "Adulto e criança olhando placa de alerta de água, interrompendo atividades.",
       "Criança segura mão de adulto, pega mochila de emergência.",

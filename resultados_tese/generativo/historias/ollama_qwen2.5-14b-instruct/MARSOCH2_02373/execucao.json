@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 19.517,
-    "tempo_imagem_s": 8.826,
+    "tempo_roteiro_s": 18.084,
+    "tempo_imagem_s": 8.319,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 1330143658,
-      "tempo_s": 19.51504759999807,
+      "tempo_s": 18.082148699992104,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -66,7 +66,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.295917699986603,
+    "tempo_traducao_s": 5.071521899983054,
     "cenas_traduzidas": [
       "Child stops activity, sees flood warning. Adult nearby.",
       "Child grabs emergency backpack, adult holds hand.",

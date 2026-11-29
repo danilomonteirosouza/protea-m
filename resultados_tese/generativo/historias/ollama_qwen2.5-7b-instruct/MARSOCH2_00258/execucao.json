@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 9.319,
-    "tempo_imagem_s": 6.711,
+    "tempo_roteiro_s": 8.731,
+    "tempo_imagem_s": 6.609,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 3976620172,
-      "tempo_s": 9.317766699998174,
+      "tempo_s": 8.72956459998386,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -59,7 +59,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.251291699998546,
+    "tempo_traducao_s": 4.167785300000105,
     "cenas_traduzidas": [
       "Child in the living room looking at the adult. Wall has a cell phone with a visual alert sign. Adult holds a comfort object.",
       "Water flooding the street marked with tape. Child holds the adult's hand.",

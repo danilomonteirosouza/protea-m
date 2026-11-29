@@ -9,8 +9,8 @@
     "n_tentativas": 2,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 20.149,
-    "tempo_imagem_s": 8.817,
+    "tempo_roteiro_s": 20.372,
+    "tempo_imagem_s": 8.882,
     "erro_imagem": null,
     "violadas": [
       [
@@ -23,7 +23,7 @@
     {
       "r": 1,
       "semente": 950325557,
-      "tempo_s": 10.916282099991804,
+      "tempo_s": 10.992142100003548,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -77,7 +77,7 @@
     {
       "r": 2,
       "semente": 950325558,
-      "tempo_s": 9.228788900014479,
+      "tempo_s": 9.375902900006622,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -124,7 +124,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.56620109998039,
+    "tempo_traducao_s": 5.594708000018727,
     "cenas_traduzidas": [
       "A criança brinca e nota uma placa com uma sirene desenhada. Olha para a casa onde o adulto está.",
       "A criança vê uma mochila de emergência com um objeto de conforto dentro. Ela segura a mão do adulto.",

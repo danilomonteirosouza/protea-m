@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 15.855,
-    "tempo_imagem_s": 9.156,
+    "tempo_roteiro_s": 14.676,
+    "tempo_imagem_s": 8.799,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 4094345429,
-      "tempo_s": 15.855230399989523,
+      "tempo_s": 14.675945899973158,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -73,7 +73,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.728050199977588,
+    "tempo_traducao_s": 4.608691200002795,
     "cenas_traduzidas": [
       "Child playing, hears alarm.",
       "Child walks to adult.",

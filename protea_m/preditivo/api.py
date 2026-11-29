@@ -20,6 +20,7 @@ import sys
 from datetime import UTC, datetime
 from pathlib import Path
 
+from ..caminhos import comando_publico, publico
 from .executar import (
     dir_saida,
     etapa_cefc,
@@ -87,9 +88,9 @@ def _registrar(cfg: dict, h: str, etapas: dict, concluida: bool) -> None:
     out = dir_saida(cfg)
     out.mkdir(parents=True, exist_ok=True)
     (out / "execucao.json").write_text(json.dumps({
-        "config_hash": h, "config": cfg.get("_arquivo"), "perfil": cfg.get("perfil"), "concluida": concluida,
+        "config_hash": h, "config": publico(cfg.get("_arquivo")), "perfil": cfg.get("perfil"), "concluida": concluida,
         "etapas": etapas, "atualizado_em": datetime.now(UTC).astimezone().isoformat(timespec="seconds"),
-        "caminhos": caminhos_saida(cfg)}, ensure_ascii=False, indent=1), encoding="utf-8")
+        "caminhos": {k: publico(v) for k, v in caminhos_saida(cfg).items()}}, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def executar(config, *, etapas=ETAPAS, logger=None, explicador: str | None = None) -> dict[str, str]:
@@ -102,7 +103,7 @@ def executar(config, *, etapas=ETAPAS, logger=None, explicador: str | None = Non
     _carimbar(cfg, h)
     lg = logger or logger_principal(cfg)
     feitas = dict(st["etapas"]) if st["mesmo_hash"] else {}
-    comando = " ".join(sys.argv)
+    comando = comando_publico(sys.argv)
     if "preditivo" in etapas:
         etapa_preditiva(cfg, lg)
         feitas["preditivo"] = True
@@ -137,5 +138,5 @@ def exportar(config, *, logger=None) -> dict[str, str]:
     from .exportar import exportar_tudo
     cfg = _carregar(config)
     lg = logger or logger_principal(cfg)
-    exportar_tudo(cfg, lg, comando=" ".join(sys.argv))
+    exportar_tudo(cfg, lg, comando=comando_publico(sys.argv))
     return caminhos_saida(cfg)

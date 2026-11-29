@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 11.208,
-    "tempo_imagem_s": 7.325,
+    "tempo_roteiro_s": 11.261,
+    "tempo_imagem_s": 7.256,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 2362511879,
-      "tempo_s": 11.204147600015858,
+      "tempo_s": 11.25962990001426,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -59,7 +59,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.886741599999368,
+    "tempo_traducao_s": 4.81051369998022,
     "cenas_traduzidas": [
       "Child in living room playing with blocks. Suddenly, civil defense siren and phone alert sound. Water warning signs appear. Adult approaches with backpack. Child looks at adult and receives backpack. Holds adult's hand.",
       "Water starts rising, creating flooded area. Adult near water, holding child's hand. Adult makes hand signal for child to stay close.",

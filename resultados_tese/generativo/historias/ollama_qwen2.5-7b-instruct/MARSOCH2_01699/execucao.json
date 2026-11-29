@@ -9,8 +9,8 @@
     "n_tentativas": 2,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 17.851,
-    "tempo_imagem_s": 8.043,
+    "tempo_roteiro_s": 17.815,
+    "tempo_imagem_s": 8.049,
     "erro_imagem": null,
     "violadas": [
       [
@@ -23,7 +23,7 @@
     {
       "r": 1,
       "semente": 2633436261,
-      "tempo_s": 8.924277700018138,
+      "tempo_s": 8.929099399974803,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -70,7 +70,7 @@
     {
       "r": 2,
       "semente": 2633436262,
-      "tempo_s": 8.924770499987062,
+      "tempo_s": 8.88240840000799,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -110,7 +110,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.5971754000056535,
+    "tempo_traducao_s": 5.62563450000016,
     "cenas_traduzidas": [
       "A criança brinca no jardim, vê a sirene da defesa civil e corre para o adulto segurando uma mochila. Ela pega a mochila e segura a mão do adulto, que a leva para dentro da casa.",
       "A casa está segura, com a criança perto do adulto. A água alaga o jardim, mas não entra na casa.",

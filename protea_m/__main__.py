@@ -50,6 +50,7 @@ def _cmd_prever(a):
 
 
 def _cmd_experimento(a):
+    from .caminhos import comando_publico
     from .generativo.config import carregar_config
     from .generativo.experimento import SAIDA_PADRAO, executar
     from .generativo.pipeline import Gerador
@@ -61,7 +62,7 @@ def _cmd_experimento(a):
             sob = {"PROTEA_LLM_PROVIDER": prov, "PROTEA_LLM_MODEL": modelo or None}
         geradores.append(Gerador(carregar_config(a.config, sob)))
     m = executar(a.predicoes, a.explicador, a.n_por_estrato, a.semente_amostra, a.saida or SAIDA_PADRAO,
-                 geradores, provisorio=a.provisorio, comando=" ".join(sys.argv))
+                 geradores, provisorio=a.provisorio, comando=comando_publico(sys.argv))
     print(json.dumps({"historias": len(m["amostra"]["ids"]), "estratos": m["amostra"]["estratos"],
                       "tempo_s": m["tempo_execucao_s"]}, ensure_ascii=False))
 

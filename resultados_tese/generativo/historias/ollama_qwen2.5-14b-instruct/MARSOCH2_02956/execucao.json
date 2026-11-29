@@ -9,8 +9,8 @@
     "n_tentativas": 2,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 33.475,
-    "tempo_imagem_s": 10.124,
+    "tempo_roteiro_s": 30.986,
+    "tempo_imagem_s": 9.554,
     "erro_imagem": null,
     "violadas": [
       [
@@ -23,7 +23,7 @@
     {
       "r": 1,
       "semente": 2100804664,
-      "tempo_s": 18.025098999991314,
+      "tempo_s": 16.669504399993457,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -84,7 +84,7 @@
     {
       "r": 2,
       "semente": 2100804665,
-      "tempo_s": 15.448926199984271,
+      "tempo_s": 14.315990800008876,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -138,7 +138,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.713083000009647,
+    "tempo_traducao_s": 5.437088100006804,
     "cenas_traduzidas": [
       "Child stops playing, hears flood alarm, walks to adult.",
       "Child grabs emergency backpack pointed by adult.",

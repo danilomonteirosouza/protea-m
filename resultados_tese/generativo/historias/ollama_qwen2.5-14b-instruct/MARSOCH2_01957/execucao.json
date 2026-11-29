@@ -9,8 +9,8 @@
     "n_tentativas": 3,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 41.329,
-    "tempo_imagem_s": 7.583,
+    "tempo_roteiro_s": 37.883,
+    "tempo_imagem_s": 7.187,
     "erro_imagem": null,
     "violadas": [
       [
@@ -26,7 +26,7 @@
     {
       "r": 1,
       "semente": 197546431,
-      "tempo_s": 14.604493499995442,
+      "tempo_s": 13.173079800006235,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -73,7 +73,7 @@
     {
       "r": 2,
       "semente": 197546432,
-      "tempo_s": 12.513263600005303,
+      "tempo_s": 11.565386800008127,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -121,7 +121,7 @@
     {
       "r": 3,
       "semente": 197546433,
-      "tempo_s": 14.210919300006935,
+      "tempo_s": 13.143889099999797,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -161,7 +161,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.929302500007907,
+    "tempo_traducao_s": 4.745240799995372,
     "cenas_traduzidas": [
       "Child stops activity, sees flood warning, walks to adult.",
       "Child goes to emergency bag, takes it, follows adult holding hand.",

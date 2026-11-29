@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 10.383,
-    "tempo_imagem_s": 8.448,
+    "tempo_roteiro_s": 9.682,
+    "tempo_imagem_s": 8.169,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 2845740499,
-      "tempo_s": 10.382524399989052,
+      "tempo_s": 9.68171530001564,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -59,7 +59,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.985490399994887,
+    "tempo_traducao_s": 5.727271300012944,
     "cenas_traduzidas": [
       "A criança está brincando na sala. Vê o alerta de inundações e corre para o adulto na porta. Juntos, segurando a mão do adulto, saem para o pátio seguro e pegam a mochila de emergência.",
       "A água está subindo no pátio. A criança e o adulto estão na área segura, longe da água.",

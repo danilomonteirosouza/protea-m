@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 8.693,
-    "tempo_imagem_s": 7.167,
+    "tempo_roteiro_s": 8.738,
+    "tempo_imagem_s": 7.169,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 1157658202,
-      "tempo_s": 8.691848000016762,
+      "tempo_s": 8.736441699991701,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -66,7 +66,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 3.9249767000146676,
+    "tempo_traducao_s": 3.8923060999950394,
     "cenas_traduzidas": [
       "Child sees visual alert sign. Adult is in front.",
       "Child grabs emergency backpack. Follows adult holding their hand.",

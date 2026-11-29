@@ -1,8 +1,8 @@
 {
   "provisorio": false,
-  "data": "2026-11-29T20:14:43+00:00",
-  "comando": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\protea_m\\__main__.py reproduzir --provedor ollama",
-  "tempo_execucao_s": 2235.2,
+  "data": "2026-11-29T23:36:16+00:00",
+  "comando": "python -m protea_m reproduzir --provedor ollama",
+  "tempo_execucao_s": 2152.5,
   "codigo": {
     "protea_m": "2.0.0.dev0",
     "python": "3.11.9",
@@ -136,10 +136,10 @@
   },
   "idioma": "pt-BR",
   "entradas": {
-    "predicoes": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\resultados_tese\\preditivo\\predicoes_teste.csv",
+    "predicoes": "resultados_tese/preditivo/predicoes_teste.csv",
     "predicoes_sha256": "2bb19c8ddb747f4fc4ef2f5f876c5553feb79b9ef2043174a571f438d485ff35",
     "explicador": "finite_difference",
-    "marsoch": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\marsoch\\v2\\marsoch_v2.csv",
+    "marsoch": "../marsoch/v2/marsoch_v2.csv",
     "marsoch_sha256": "d049c006a7b1a201cc76f7d3d488fe95b0d01358748f2c9dcdeea869a6e6606e"
   },
   "amostra": {

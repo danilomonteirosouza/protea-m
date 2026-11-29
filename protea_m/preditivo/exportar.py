@@ -16,6 +16,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
+from ..caminhos import publico
 from .comparadores import NOMES_MODELOS, NOMES_TEX
 from .dados import carregar_marsoch, sha256_arquivo
 from .executar import RAIZ_REPO, caminho_dados, ckpt_preditivo, dir_saida
@@ -889,14 +890,14 @@ def escrever_manifesto(cfg, out: Path, comando: str, escolhido):
     man = {
         "gerado_em": datetime.now(UTC).astimezone().isoformat(timespec="seconds"),
         "comando": comando,
-        "config": cfg["_arquivo"], "config_sha256": sha256_arquivo(Path(cfg["_arquivo"])),
+        "config": publico(cfg["_arquivo"]), "config_sha256": sha256_arquivo(Path(cfg["_arquivo"])),
         "perfil": cfg.get("perfil"), "semente": cfg["semente"],
         "codigo_commit": commit,
-        "dados": {"arquivo": str(caminho_dados(cfg)), "sha256": sha256_arquivo(caminho_dados(cfg)),
+        "dados": {"arquivo": publico(caminho_dados(cfg)), "sha256": sha256_arquivo(caminho_dados(cfg)),
                   "versao": "MARSOCH v2.2.1"},
         "bibliotecas": {p: _versao(p) for p in ("numpy", "pandas", "scikit-learn", "scipy", "matplotlib",
                                                  "lime", "shap", "torch", "joblib", "threadpoolctl")},
-        "dependable_xai": {"versao": dependable_xai.__version__, "caminho": dependable_xai.__file__},
+        "dependable_xai": {"versao": dependable_xai.__version__, "caminho": publico(dependable_xai.__file__)},
         "python": sys.version, "plataforma": platform.platform(), "processador": platform.processor(),
         "gpu": gpu, "backend_cefc": cfg.get("cefc", {}).get("backend"),
         "explicador_adotado": escolhido,

@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 8.324,
-    "tempo_imagem_s": 7.592,
+    "tempo_roteiro_s": 8.524,
+    "tempo_imagem_s": 7.621,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 618518418,
-      "tempo_s": 8.322370699985186,
+      "tempo_s": 8.522532300004968,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -59,7 +59,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.086539899988566,
+    "tempo_traducao_s": 5.147419399989303,
     "cenas_traduzidas": [
       "A criança corre para o adulto segurando a mão da criança, que vê um aviso visual calmo. A mochila de emergência é entregue.",
       "Uma faixa amarela marca a área alagada. A criança segura a mão do adulto, mantendo distância da água.",

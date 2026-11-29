@@ -9,8 +9,8 @@
     "n_tentativas": 3,
     "valido_primeira": false,
     "contingencia": true,
-    "tempo_roteiro_s": 34.126,
-    "tempo_imagem_s": 9.777,
+    "tempo_roteiro_s": 34.451,
+    "tempo_imagem_s": 9.846,
     "erro_imagem": null,
     "violadas": [
       [
@@ -30,7 +30,7 @@
     {
       "r": 1,
       "semente": 3879840002,
-      "tempo_s": 12.284422800003085,
+      "tempo_s": 12.369427300000098,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -91,7 +91,7 @@
     {
       "r": 2,
       "semente": 3879840003,
-      "tempo_s": 9.999993699981133,
+      "tempo_s": 10.068229500000598,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -153,7 +153,7 @@
     {
       "r": 3,
       "semente": 3879840004,
-      "tempo_s": 11.82852670000284,
+      "tempo_s": 12.003420199995162,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -217,7 +217,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.689923500001896,
+    "tempo_traducao_s": 5.709419599996181,
     "cenas_traduzidas": [
       "child playing; a calm visual alert (water drawing on a sign) stops the child; child goes to adult who smiles; adult shows loud real sound and offers earplug",
       "child grabs emergency backpack and comfort object",

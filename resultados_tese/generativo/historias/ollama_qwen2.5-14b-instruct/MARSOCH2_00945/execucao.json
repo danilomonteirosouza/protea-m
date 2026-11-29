@@ -9,8 +9,8 @@
     "n_tentativas": 2,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 30.522,
-    "tempo_imagem_s": 8.128,
+    "tempo_roteiro_s": 28.254,
+    "tempo_imagem_s": 7.721,
     "erro_imagem": null,
     "violadas": [
       [
@@ -23,7 +23,7 @@
     {
       "r": 1,
       "semente": 1905881585,
-      "tempo_s": 14.49237059999723,
+      "tempo_s": 13.426830499985954,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -70,7 +70,7 @@
     {
       "r": 2,
       "semente": 1905881586,
-      "tempo_s": 16.025733999995282,
+      "tempo_s": 14.823176100006094,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -110,7 +110,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.499794400006067,
+    "tempo_traducao_s": 5.289867199986475,
     "cenas_traduzidas": [
       "Child stops activity, sees civil defense siren, goes to adult, gets emergency backpack, holds adult's hand.",
       "Yellow ribbons mark flooded water. Adult points opposite flood, child stands beside adult.",

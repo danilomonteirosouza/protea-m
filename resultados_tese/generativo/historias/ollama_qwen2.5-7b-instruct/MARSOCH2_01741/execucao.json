@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 9.465,
-    "tempo_imagem_s": 7.579,
+    "tempo_roteiro_s": 9.583,
+    "tempo_imagem_s": 7.559,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 4134268467,
-      "tempo_s": 9.462899600010132,
+      "tempo_s": 9.580825599987293,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -66,7 +66,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.292885699978797,
+    "tempo_traducao_s": 4.244440999988001,
     "cenas_traduzidas": [
       "Civil defense siren and water drawing sign. Child playing with toys. Adult sitting in chair, smiling at her.",
       "Child holding emergency backpack. Adult holding child's hand. Wall clock shows 15 minutes.",

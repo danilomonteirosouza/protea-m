@@ -1,13 +1,13 @@
 {
- "gerado_em": "2026-11-29T16:37:15-03:00",
- "comando": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\protea_m\\preditivo\\__main__.py exportar --config configs/preditivo_full.yaml",
- "config": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\protea-m\\configs\\preditivo_full.yaml",
+ "gerado_em": "2026-11-29T20:00:07-03:00",
+ "comando": "python -m protea_m.preditivo exportar --config configs/preditivo_full.yaml",
+ "config": "configs/preditivo_full.yaml",
  "config_sha256": "880507ba562b6940ce2ad6e2476e7171e769c6986a1962de347527f38198a51d",
  "perfil": "full",
  "semente": 20261128,
- "codigo_commit": "f71b10dde3e63affa78ff06a0227be9a49008e76",
+ "codigo_commit": "d72b93f95a8c96b36bea4fc90c06267892e9e49a",
  "dados": {
-  "arquivo": "C:\\Users\\FamilyLDD\\OneDrive\\Doutorado\\Qualificaçao\\artigo_reproducao\\protea-m\\dados\\marsoch\\v2\\marsoch_v2.csv",
+  "arquivo": "../marsoch/v2/marsoch_v2.csv",
   "sha256": "d049c006a7b1a201cc76f7d3d488fe95b0d01358748f2c9dcdeea869a6e6606e",
   "versao": "MARSOCH v2.2.1"
  },
@@ -25,7 +25,7 @@
  },
  "dependable_xai": {
   "versao": "0.25.24",
-  "caminho": "C:\\Users/FamilyLDD/OneDrive/Doutorado/Qualificaçao/artigo_reproducao/protea-m/modulo_preditivo/src\\dependable_xai\\__init__.py"
+  "caminho": "../../modulo_preditivo/src/dependable_xai/__init__.py"
  },
  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
  "plataforma": "Windows-10-10.0.26200-SP0",
@@ -72,12 +72,12 @@
   "csv/resultados_ordinal_por_dobra.csv": "19b0ec763fe814e7bc6c0cfd0c7cc1eeadb077a2efca659a8bf4e6618c75cfe7",
   "csv/resultados_por_nivel.csv": "7e23480f09c59fd80feff4bb18dee3915e03b9dbead0f3af2218c5c4a83ee70e",
   "csv/testes_estatisticos.csv": "0fedb16b416d8f7d7c027b7cb5f312d2cbc6a74afe3fa0a9bc6fd0d5d6007fd2",
-  "execucao.json": "88efbade23c42eccf242fb62b7e9f9c2e6e7641aa5be74769e0b043499ef1262",
-  "figuras/diagrama_confiabilidade.pdf": "f4b05178ee564d125edc65a39a8cb2f2829cfb3c2494f4ac9184b97d780e5ab7",
-  "figuras/fronteira_custo.pdf": "052a85bb102ac08059e355d637976d0a839ab3f77069ff401962decd9a66a76a",
-  "figuras/matriz_confusao_ordinal.pdf": "a7f53f38a112471742ebffd6b6a5e17518961b2b12ff0dae19635deb6be3638e",
-  "figuras/risco_cobertura.pdf": "51122336d355405589a2c1d79a108c79ab8704e3832891b1588b9546f696a604",
-  "figuras/roc_binaria.pdf": "d4b2d577862b24c3fa75655c135c31515f1975b1e0b226ca000863fc93a54179",
+  "execucao.json": "19c4096534153361f09a3950f2ddd961f21127894176d5c9f6e95549b50b8c3d",
+  "figuras/diagrama_confiabilidade.pdf": "78a589ab57d33c2ab704dbba4178416c7212b11a38ea695e2f205161a30fa90c",
+  "figuras/fronteira_custo.pdf": "6ba8e6bcf542f9a32d68e13068e2218907d8376a66fa81328456987e9912d5e0",
+  "figuras/matriz_confusao_ordinal.pdf": "f9827aa7895b219a4cf2ffdb2404b98e791790ad9bee907ab325b97dcb049aa8",
+  "figuras/risco_cobertura.pdf": "b7b7b70ade4c76a5336b1cc2cb5530922470b726f6ea0f805ee35f83ec3adfa0",
+  "figuras/roc_binaria.pdf": "09bfac032705f1ee6101d11e12ab6287bfbd276d7dab2d731d3acdf67077a2d8",
   "modelo_operacao/cefc_finite_difference.joblib": "b5d3510c864d553521b25f8e7135d3978c277252cf6679736825d58606d0992b",
   "modelo_operacao/cefc_kernel_shap_official.joblib": "f70cb08a7a87f760390c57b774ec5da230ab5d84f57a1d59c20f5b6dd8702533",
   "modelo_operacao/cefc_lime_official.joblib": "8a4c927371f9c0bec9ebedee6cb62894666c3c3e4651635a89bde5fb288dfd22",

@@ -1,5 +1,5 @@
 {
-  "kappa": "PM-98DD8765513329E5",
+  "kappa": "PM-886E84C7F0E4B431",
   "componentes": {
     "registro": "MARSOCH2_00566",
     "especificacao": {
@@ -43,7 +43,7 @@
     "versao_codigo": "protea_m 2.0.0.dev0",
     "versao_modelo_preditivo": "arquivo:predicoes_teste.csv",
     "hash_instrucao": "526958ad9536",
-    "hash_roteiro": "dec83b82e738"
+    "hash_roteiro": "03764857ba56"
   },
-  "gerado_em": "2026-11-29T19:37:49+00:00"
+  "gerado_em": "2026-11-29T23:00:52+00:00"
 }

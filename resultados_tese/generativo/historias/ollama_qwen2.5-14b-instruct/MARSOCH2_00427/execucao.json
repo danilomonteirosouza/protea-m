@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 16.276,
-    "tempo_imagem_s": 7.921,
+    "tempo_roteiro_s": 15.064,
+    "tempo_imagem_s": 7.503,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 1236696933,
-      "tempo_s": 16.274984699994093,
+      "tempo_s": 15.062766399991233,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -59,7 +59,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.254740900010802,
+    "tempo_traducao_s": 5.070731100015109,
     "cenas_traduzidas": [
       "Child stops activity, goes to adult. Holding backpack, adult and child hold hands and leave.",
       "Flooded area marked with sign. Child and adult avoid area.",

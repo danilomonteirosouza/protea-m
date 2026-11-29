@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 18.878,
-    "tempo_imagem_s": 10.383,
+    "tempo_roteiro_s": 17.377,
+    "tempo_imagem_s": 9.822,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 3707899843,
-      "tempo_s": 18.876229499990586,
+      "tempo_s": 17.375060000020312,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -73,7 +73,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.983659799996531,
+    "tempo_traducao_s": 5.699265500006732,
     "cenas_traduzidas": [
       "WATER RISING warning on screen, kid stops and goes to adult.",
       "Kid takes emergency backpack as adult points.",

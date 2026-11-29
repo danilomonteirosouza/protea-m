@@ -9,8 +9,8 @@
     "n_tentativas": 2,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 26.286,
-    "tempo_imagem_s": 7.421,
+    "tempo_roteiro_s": 24.431,
+    "tempo_imagem_s": 7.085,
     "erro_imagem": null,
     "violadas": [
       [
@@ -23,7 +23,7 @@
     {
       "r": 1,
       "semente": 2393799563,
-      "tempo_s": 13.556291700020665,
+      "tempo_s": 12.619779000000563,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -70,7 +70,7 @@
     {
       "r": 2,
       "semente": 2393799564,
-      "tempo_s": 12.72911089999252,
+      "tempo_s": 11.811261299997568,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -110,7 +110,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.768144700006815,
+    "tempo_traducao_s": 4.612885699985782,
     "cenas_traduzidas": [
       "Child playing, adult showing warning sign.",
       "Child and adult walking together, child holding backpack, adult holding child's hand.",

@@ -27,6 +27,7 @@ from importlib import metadata
 from pathlib import Path
 
 from .. import __version__
+from ..caminhos import comando_publico, publico
 from ..clinico.saida import fmt
 from ..integracao import PreditorArquivo
 from .pipeline import Gerador
@@ -264,7 +265,7 @@ def executar(predicoes: str | Path, explicador: str | None = None, n_por_estrato
     manifesto = {
         "provisorio": provisorio,
         "data": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "comando": comando or " ".join(sys.argv),
+        "comando": comando or comando_publico(sys.argv),
         "tempo_execucao_s": round(time.perf_counter() - t_inicio, 1),
         "codigo": {"protea_m": __version__, "python": platform.python_version(), "plataforma": platform.platform(),
                    "bibliotecas": _versoes()},
@@ -273,8 +274,8 @@ def executar(predicoes: str | Path, explicador: str | None = None, n_por_estrato
         "provedor_principal": slug0,
         "cenario": {"id": g0.cenario.id, "versao": g0.cenario.versao, "hash": g0.cenario.hash()},
         "idioma": g0.idioma.codigo,
-        "entradas": {"predicoes": str(predicoes), "predicoes_sha256": _sha(predicoes), "explicador": explicador,
-                     "marsoch": str(MARSOCH), "marsoch_sha256": _sha(MARSOCH)},
+        "entradas": {"predicoes": publico(predicoes), "predicoes_sha256": _sha(predicoes), "explicador": explicador,
+                     "marsoch": publico(MARSOCH), "marsoch_sha256": _sha(MARSOCH)},
         "amostra": {"semente": semente_amostra, "n_por_estrato": n_por_estrato, "ids": ids, "estratos": estratos},
         "exemplos": exemplos,
         "regra_exemplos": "primeiro id da amostra em cada critério (provedor principal): I–IV+EXPLICAR; "

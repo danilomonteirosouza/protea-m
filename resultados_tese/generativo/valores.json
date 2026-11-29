@@ -54,12 +54,12 @@
       "texto": "1,26 $\\pm$ 0,50"
     },
     "gen_tempo_roteiro_s": {
-      "valor": 20.5,
-      "texto": "20,5 $\\pm$ 7,2"
+      "valor": 19.2,
+      "texto": "19,2 $\\pm$ 6,5"
     },
     "gen_tempo_pagina_s": {
-      "valor": 8.9,
-      "texto": "8,9 $\\pm$ 1,8"
+      "valor": 8.4,
+      "texto": "8,4 $\\pm$ 1,8"
     },
     "gen_tentativas_rejeitadas": {
       "valor": 11,
@@ -134,12 +134,12 @@
       "texto": "1,62 $\\pm$ 0,79"
     },
     "gen_ollama_qwen2.5-7b-instruct_tempo_roteiro_s": {
-      "valor": 15.3,
-      "texto": "15,3 $\\pm$ 7,9"
+      "valor": 15.1,
+      "texto": "15,1 $\\pm$ 7,9"
     },
     "gen_ollama_qwen2.5-7b-instruct_tempo_pagina_s": {
-      "valor": 7.9,
-      "texto": "7,9 $\\pm$ 1,7"
+      "valor": 7.8,
+      "texto": "7,8 $\\pm$ 1,7"
     },
     "gen_ollama_qwen2.5-7b-instruct_tentativas_rejeitadas": {
       "valor": 32,

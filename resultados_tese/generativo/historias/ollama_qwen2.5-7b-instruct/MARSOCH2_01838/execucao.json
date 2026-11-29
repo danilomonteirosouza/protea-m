@@ -9,8 +9,8 @@
     "n_tentativas": 2,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 17.643,
-    "tempo_imagem_s": 6.743,
+    "tempo_roteiro_s": 17.846,
+    "tempo_imagem_s": 6.733,
     "erro_imagem": null,
     "violadas": [
       [
@@ -24,7 +24,7 @@
     {
       "r": 1,
       "semente": 2150644798,
-      "tempo_s": 9.324966400017729,
+      "tempo_s": 9.459158299985575,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -82,7 +82,7 @@
     {
       "r": 2,
       "semente": 2150644799,
-      "tempo_s": 8.317864499986172,
+      "tempo_s": 8.386249100003624,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -129,7 +129,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 3.4620865999895614,
+    "tempo_traducao_s": 3.4535699000116438,
     "cenas_traduzidas": [
       "Child sees alarm system alert, approaches responsible adult.",
       "Child finds emergency backpack and picks it up.",

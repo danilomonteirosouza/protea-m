@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 16.792,
-    "tempo_imagem_s": 9.824,
+    "tempo_roteiro_s": 17.574,
+    "tempo_imagem_s": 9.14,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 1157658202,
-      "tempo_s": 16.79062869999325,
+      "tempo_s": 17.572412199981045,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -66,7 +66,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 6.291325700003654,
+    "tempo_traducao_s": 5.880154200014658,
     "cenas_traduzidas": [
       "A quiet visual alert appears on the screen. An adult extends a hand to a child.",
       "The child takes an emergency backpack pointed out by the adult. They hold hands.",

@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 17.074,
-    "tempo_imagem_s": 7.949,
+    "tempo_roteiro_s": 15.804,
+    "tempo_imagem_s": 7.479,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 2362511879,
-      "tempo_s": 17.073014499997953,
+      "tempo_s": 15.8027543000062,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -59,7 +59,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.296403399988776,
+    "tempo_traducao_s": 5.016894800006412,
     "cenas_traduzidas": [
       "Child stops activity, sees alert, goes to adult. Child takes comfort item, holds adult's hand.",
       "Child and adult avoid flooded area, adult points to water.",

@@ -9,8 +9,8 @@
     "n_tentativas": 2,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 30.049,
-    "tempo_imagem_s": 9.28,
+    "tempo_roteiro_s": 28.444,
+    "tempo_imagem_s": 8.743,
     "erro_imagem": null,
     "violadas": [
       [
@@ -23,7 +23,7 @@
     {
       "r": 1,
       "semente": 4134268467,
-      "tempo_s": 16.06472880000365,
+      "tempo_s": 15.481826699979138,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -77,7 +77,7 @@
     {
       "r": 2,
       "semente": 4134268468,
-      "tempo_s": 13.981526799994754,
+      "tempo_s": 12.95882819997496,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -124,7 +124,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.746014899981674,
+    "tempo_traducao_s": 5.431108099990524,
     "cenas_traduzidas": [
       "Child stops to read a warning sign about water, approaches an adult.",
       "Child grabs emergency backpack, holds adult's hand as they walk.",

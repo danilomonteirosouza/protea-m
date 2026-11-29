@@ -9,8 +9,8 @@
     "n_tentativas": 2,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 16.617,
-    "tempo_imagem_s": 6.27,
+    "tempo_roteiro_s": 15.706,
+    "tempo_imagem_s": 6.16,
     "erro_imagem": null,
     "violadas": [
       [
@@ -23,7 +23,7 @@
     {
       "r": 1,
       "semente": 3585018372,
-      "tempo_s": 8.639878899994073,
+      "tempo_s": 8.156664700014517,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -70,7 +70,7 @@
     {
       "r": 2,
       "semente": 3585018373,
-      "tempo_s": 7.9742968999780715,
+      "tempo_s": 7.54597019997891,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -110,7 +110,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 3.8233588000002783,
+    "tempo_traducao_s": 3.712139200011734,
     "cenas_traduzidas": [
       "Sign alerting flood. Adult holding child at front door. Child holding comfort toy.",
       "Flooded area. Child holding adult's hand.",

@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 9.04,
-    "tempo_imagem_s": 6.266,
+    "tempo_roteiro_s": 8.492,
+    "tempo_imagem_s": 6.182,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 2225803598,
-      "tempo_s": 9.038265100010904,
+      "tempo_s": 8.490059700008715,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -59,7 +59,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 3.8458502999856137,
+    "tempo_traducao_s": 3.738351700012572,
     "cenas_traduzidas": [
       "Child playing at home. Sirens and visual alert on the phone appear. Adult at the door with emergency bag ready.",
       "Flooded area with signage. Child and adult holding hands.",

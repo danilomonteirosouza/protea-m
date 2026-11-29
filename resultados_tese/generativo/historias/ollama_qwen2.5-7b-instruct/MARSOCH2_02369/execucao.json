@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 9.794,
-    "tempo_imagem_s": 6.408,
+    "tempo_roteiro_s": 9.849,
+    "tempo_imagem_s": 6.364,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 3495466437,
-      "tempo_s": 9.792117300006794,
+      "tempo_s": 9.846713200007798,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -59,7 +59,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 3.959725399996387,
+    "tempo_traducao_s": 3.942022300005192,
     "cenas_traduzidas": [
       "Child playing, hears phone alert sound, runs to adult who holds her hand. Child has emergency backpack open on lap.",
       "Flooded area marked with sign, adult points to child staying close.",

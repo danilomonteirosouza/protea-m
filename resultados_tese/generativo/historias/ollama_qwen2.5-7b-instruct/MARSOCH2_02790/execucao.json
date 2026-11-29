@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 10.622,
-    "tempo_imagem_s": 8.368,
+    "tempo_roteiro_s": 10.618,
+    "tempo_imagem_s": 8.422,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 4094345429,
-      "tempo_s": 10.621376700000837,
+      "tempo_s": 10.617817799997283,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -73,7 +73,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.306923500000266,
+    "tempo_traducao_s": 4.297595000010915,
     "cenas_traduzidas": [
       "Child plays in garden. Hear siren. Child looks at adult.",
       "Child walks to adult. Adult is outside house.",

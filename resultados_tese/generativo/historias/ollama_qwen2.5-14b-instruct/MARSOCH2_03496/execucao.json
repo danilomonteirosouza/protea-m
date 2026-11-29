@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 18.244,
-    "tempo_imagem_s": 10.258,
+    "tempo_roteiro_s": 16.821,
+    "tempo_imagem_s": 9.529,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 3646583813,
-      "tempo_s": 18.242839599988656,
+      "tempo_s": 16.819212300004438,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -73,7 +73,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.8274795999750495,
+    "tempo_traducao_s": 5.469564099999843,
     "cenas_traduzidas": [
       "Kid stops activity, goes to adult on seeing alert sign.",
       "Kid takes emergency backpack shown by adult.",
