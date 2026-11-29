@@ -38,36 +38,55 @@ def _sha(caminho: Path) -> str:
 def construir_modelo_operacao(cfg: dict, base: BaseMarsoch, logger, destino: Path | None = None,
                               explicadores: list[str] | None = None,
                               explicador_padrao: str | None = None) -> dict:
-    from protea_m.cefc.blocos import calibrar_operacao
-    from protea_m.cefc.preditor import PreditorBinarioELM
-
     destino = Path(destino or DIRETORIO_PADRAO)
     destino.mkdir(parents=True, exist_ok=True)
     semente = int(cfg["semente"])
     t0 = time.time()
     part = particao_operacao(base.y, int(cfg["k_in"]), semente)
     logger.info(f"[operacao] D_fit={len(part.fit)} D_temp={len(part.temp)} D_cefc={len(part.cefc)}")
-    tabela = selecionar_elm(base, part, cfg, semente, int(cfg.get("n_jobs", 1)))
-    theta = escolher(tabela)
-    res = ajustar_final("elm", base, part, cfg, theta, semente)
+    from .protocolo import ler_pickle, salvar_pickle
+    ck = destino.parent / "checkpoints" / f"operacao_{cfg.get('perfil', 'x')}"
+    if (ck / "elm.pkl").exists():
+        tabela, res = ler_pickle(ck / "elm.pkl")
+        logger.info("[operacao] ELM retomada do checkpoint")
+    else:
+        tabela = selecionar_elm(base, part, cfg, semente, int(cfg.get("n_jobs", 1)))
+        res = ajustar_final("elm", base, part, cfg, escolher(tabela), semente)
+        salvar_pickle((tabela, res), ck / "elm.pkl")
+    theta = res["theta"]
     logger.info(f"[operacao] theta*={theta} T*={res['elm_meta']['T']}")
     mean, scale = res["scaler_mean"], res["scaler_scale"]
     X_ref = (base.X[part.fit] - mean) / scale
     X_cefc = (base.X[part.cefc] - mean) / scale
-    pred = PreditorBinarioELM.de_checkpoint(res, backend="numpy")
     a = res["elm_arrays"]
     np.savez_compressed(destino / "elm.npz", W=a["W"], b=a["b"], B=a["B"], scaler_mean=mean,
                         scaler_scale=scale, referencia=X_ref)
     explicadores = list(explicadores or cfg["operacao"]["explicadores"])
+    backend = cfg["cefc"].get("backend", "numpy")
+    pendentes = [e for e in explicadores if not (ck / f"cefc_{e}.pkl").exists()]
+    if pendentes:
+        from concurrent.futures import ProcessPoolExecutor, as_completed
+        workers = max(1, min(int(cfg["cefc"].get("workers", 1)), len(pendentes)))
+        logger.info(f"[operacao] calibrando CEFC: {pendentes} ({workers} processos, backend {backend})")
+        with ProcessPoolExecutor(max_workers=workers) as ex:
+            fut = {ex.submit(_calibrar_um, res, X_ref, X_cefc, e, cfg, backend,
+                             str(destino.parent / "logs" / f"operacao_{e}.log"), str(ck)): e
+                   for e in pendentes}
+            for f in as_completed(fut):
+                f.result()
+                logger.info(f"[operacao] CEFC {fut[f]} concluído")
     cefc_meta = {}
     for e in explicadores:
-        cal = calibrar_operacao(preditor=pred, X_ref=X_ref, X_cefc=X_cefc, explicador=e,
-                                cfg_cefc=cfg["cefc"], semente=semente, logger=logger)
+        cal = dict(ler_pickle(ck / f"cefc_{e}.pkl"))
         joblib.dump({"estimador": cal.pop("estimador"), "calibrador": cal.pop("calibrador")},
                     destino / f"cefc_{e}.joblib")
+        cal["backend_calibracao"] = backend
         cefc_meta[e] = cal
         logger.info(f"[operacao] CEFC {e}: certificado={cal['certificado']} t*={cal['limiar']:.4f} "
                     f"U={cal['U']:.4f} n={cal['n']} k={cal['k']}")
+    for velho in destino.glob("cefc_*.joblib"):
+        if velho.stem[5:] not in explicadores:
+            velho.unlink()
     arquivos = sorted(destino.glob("elm.npz")) + sorted(destino.glob("cefc_*.joblib"))
     h = hashlib.sha256()
     for f in arquivos:
@@ -101,6 +120,20 @@ def construir_modelo_operacao(cfg: dict, base: BaseMarsoch, logger, destino: Pat
     (destino / "modelo.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     _CACHE.clear()
     return meta
+
+
+def _calibrar_um(res, X_ref, X_cefc, e, cfg, backend, log, ck):
+    from protea_m.cefc.blocos import calibrar_operacao
+    from protea_m.cefc.preditor import PreditorBinarioELM
+
+    from .progresso import criar_logger
+    from .protocolo import salvar_pickle
+    pred = PreditorBinarioELM.de_checkpoint(res, backend=backend)
+    lg = criar_logger(Path(log), nome=f"operacao.{e}")
+    cal = calibrar_operacao(preditor=pred, X_ref=X_ref, X_cefc=X_cefc, explicador=e, cfg_cefc=cfg["cefc"],
+                            semente=int(cfg["semente"]), logger=lg)
+    salvar_pickle(cal, Path(ck) / f"cefc_{e}.pkl")
+    return e
 
 
 # ------------------------------- inferência -----------------------------------
