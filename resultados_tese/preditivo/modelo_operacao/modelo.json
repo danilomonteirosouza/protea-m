@@ -1,8 +1,9 @@
 {
-  "versao": "protea-m-preditivo-provisorio-23012fcd6262",
-  "provisorio": true,
-  "perfil_config": "provisorio",
-  "criado_em": "2026-11-29T00:37:49-03:00",
+  "versao": "protea-m-preditivo-a06bd8de6897",
+  "provisorio": false,
+  "perfil_config": "full",
+  "config_hash": "ab750bc61db1200634e2a5315b2b7d32aa459ae3e1d0d7e4c56afad9c0a1e303",
+  "criado_em": "2026-11-29T11:31:52-03:00",
   "dados_sha256": "d049c006a7b1a201cc76f7d3d488fe95b0d01358748f2c9dcdeea869a6e6606e",
   "semente": 20261128,
   "variaveis": [
@@ -99,29 +100,129 @@
     "L": 1024,
     "ativ": "relu",
     "lam": 10.0,
-    "M": 10,
-    "eps": 0.0
+    "M": 20,
+    "eps": 0.2
   },
   "elm": {
     "L": 1024,
     "ativ": "relu",
     "lam": 10.0,
-    "M": 10,
-    "eps": 0.0,
+    "M": 20,
+    "eps": 0.2,
     "semente_base": 20261128,
-    "T": 0.09
+    "T": 0.07
   },
-  "kappa_w_interno": 0.9915389523191074,
-  "explicador_padrao": "occlusion",
+  "kappa_w_interno": 0.9916479157907833,
+  "explicador_padrao": "finite_difference",
   "cefc": {
     "occlusion": {
       "explicador": "occlusion",
+      "limiar": -1e-12,
+      "limiar_selecionado": -1e-12,
+      "certificado": false,
+      "U": 1.0,
+      "n": 0,
+      "k": 0,
+      "m_gate": 336,
+      "motivo": "NO_ELIGIBLE_SELECTION_THRESHOLD",
+      "instancias": {
+        "risk_fit": 112,
+        "risk_cal": 112,
+        "gate_cal": 336
+      },
+      "observacoes_calibracao": 3920,
+      "prevalencia_erro_calibracao": 0.10535714285714286,
+      "segundos": 244.60970269999234,
+      "parametros_explicador": {
+        "n_samples": 128,
+        "radius": 0.5,
+        "ridge": 1.0
+      },
+      "backend_calibracao": "torch"
+    },
+    "local_surrogate": {
+      "explicador": "local_surrogate",
+      "limiar": -1e-12,
+      "limiar_selecionado": -1e-12,
+      "certificado": false,
+      "U": 1.0,
+      "n": 0,
+      "k": 0,
+      "m_gate": 336,
+      "motivo": "NO_ELIGIBLE_SELECTION_THRESHOLD",
+      "instancias": {
+        "risk_fit": 112,
+        "risk_cal": 112,
+        "gate_cal": 336
+      },
+      "observacoes_calibracao": 7280,
+      "prevalencia_erro_calibracao": 0.2717032967032967,
+      "segundos": 471.73367770000186,
+      "parametros_explicador": {
+        "n_samples": 128,
+        "radius": 0.5,
+        "ridge": 1.0
+      },
+      "backend_calibracao": "torch"
+    },
+    "permutation_local": {
+      "explicador": "permutation_local",
+      "limiar": -1e-12,
+      "limiar_selecionado": -1e-12,
+      "certificado": false,
+      "U": 1.0,
+      "n": 0,
+      "k": 0,
+      "m_gate": 336,
+      "motivo": "NO_ELIGIBLE_SELECTION_THRESHOLD",
+      "instancias": {
+        "risk_fit": 112,
+        "risk_cal": 112,
+        "gate_cal": 336
+      },
+      "observacoes_calibracao": 5600,
+      "prevalencia_erro_calibracao": 0.17410714285714285,
+      "segundos": 630.4266916000051,
+      "parametros_explicador": {
+        "n_samples": 128,
+        "radius": 0.5,
+        "ridge": 1.0
+      },
+      "backend_calibracao": "torch"
+    },
+    "finite_difference": {
+      "explicador": "finite_difference",
+      "limiar": -1e-12,
+      "limiar_selecionado": -1e-12,
+      "certificado": false,
+      "U": 1.0,
+      "n": 0,
+      "k": 0,
+      "m_gate": 336,
+      "motivo": "NO_ELIGIBLE_SELECTION_THRESHOLD",
+      "instancias": {
+        "risk_fit": 112,
+        "risk_cal": 112,
+        "gate_cal": 336
+      },
+      "observacoes_calibracao": 2240,
+      "prevalencia_erro_calibracao": 0.16071428571428573,
+      "segundos": 127.48153619999357,
+      "parametros_explicador": {
+        "n_samples": 128,
+        "radius": 0.5,
+        "ridge": 1.0
+      },
+      "backend_calibracao": "torch"
+    },
+    "lime_official": {
+      "explicador": "lime_official",
       "limiar": 0.0,
       "limiar_selecionado": 0.0,
       "certificado": true,
-      "U": 0.13910834066826516,
-      "n": 20,
-      "k": 0,
+      "U": 0.0805417960630773,
+      "n": 57,
+      "k": 1,
       "m_gate": 336,
       "motivo": "CERTIFIED",
       "instancias": {
@@ -129,21 +230,52 @@
         "risk_cal": 112,
         "gate_cal": 336
       },
-      "observacoes_calibracao": 3920,
-      "prevalencia_erro_calibracao": 0.0951530612244898,
-      "segundos": 198.848456599997,
+      "observacoes_calibracao": 7280,
+      "prevalencia_erro_calibracao": 0.43502747252747254,
+      "segundos": 791.4403814999969,
       "parametros_explicador": {
         "n_samples": 128,
         "radius": 0.5,
         "ridge": 1.0
-      }
+      },
+      "backend_calibracao": "torch"
+    },
+    "kernel_shap_official": {
+      "explicador": "kernel_shap_official",
+      "limiar": -1e-12,
+      "limiar_selecionado": -1e-12,
+      "certificado": false,
+      "U": 1.0,
+      "n": 0,
+      "k": 0,
+      "m_gate": 336,
+      "motivo": "NO_ELIGIBLE_SELECTION_THRESHOLD",
+      "instancias": {
+        "risk_fit": 112,
+        "risk_cal": 112,
+        "gate_cal": 336
+      },
+      "observacoes_calibracao": 5600,
+      "prevalencia_erro_calibracao": 0.35482142857142857,
+      "segundos": 1108.8391214000003,
+      "parametros_explicador": {
+        "n_samples": 128,
+        "radius": 0.5,
+        "ridge": 1.0
+      },
+      "backend_calibracao": "torch"
     }
   },
   "alpha": 0.15,
   "delta": 0.05,
   "arquivos_sha256": {
-    "elm.npz": "0f60b4032887205246d73fd8763c70b04b15472d78eab0d4f194930eacebe790",
-    "cefc_occlusion.joblib": "ce64eda929875013dc9352dd3885b7a7612d03571756054f2d2fce8685d2705d"
+    "elm.npz": "4384bd50e925616eefb5b439835b1b99ca1f9cadcb46aeddca12ced73f389a31",
+    "cefc_finite_difference.joblib": "b5d3510c864d553521b25f8e7135d3978c277252cf6679736825d58606d0992b",
+    "cefc_kernel_shap_official.joblib": "f70cb08a7a87f760390c57b774ec5da230ab5d84f57a1d59c20f5b6dd8702533",
+    "cefc_lime_official.joblib": "8a4c927371f9c0bec9ebedee6cb62894666c3c3e4651635a89bde5fb288dfd22",
+    "cefc_local_surrogate.joblib": "03d87ab6624342558937e896dfcad3fcb14082ff268b4afaf5b4c6de3036c061",
+    "cefc_occlusion.joblib": "1980aeae5a88ac3be22b06d840f412c93c9aa1d55784998ef31205ee0a2cbe4c",
+    "cefc_permutation_local.joblib": "6a9a4750e5b371b115170ff7e478e7e65547f91e02ac98f93bc286697eb71e86"
   },
-  "segundos": 212.20954370498657
+  "segundos": 1448.42738199234
 }

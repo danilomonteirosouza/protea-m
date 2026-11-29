@@ -6,3 +6,5 @@ __pycache__/
 !.env.example
 resultados_tese/**/cache/
 resultados_tese/**/checkpoints/
+
+*.egg-info/

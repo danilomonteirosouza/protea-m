@@ -1,0 +1,22 @@
+% colunas: Modelo | Hiperparâmetro e espaço de busca | Selecionado (moda entre as dobras)
+\textit{Ensemble} de ELMs & neurônios ocultos $L$: 128; 256; 512; 1024; 2048 & 1024 (3/5) \\
+ & ativação $g$: ReLU; \textit{Leaky} ReLU; ELU; SELU; Swish & Swish (4/5) \\
+ & regularização $\lambda$: 0,001; 0,01; 0,1; 1; 10; 100 & 10 (4/5) \\
+ & número de modelos $M$: 5; 10; 20 & 20 (3/5) \\
+ & \textit{label smoothing} $\varepsilon$: 0; 0,05; 0,1; 0,2 & 0 (4/5) \\
+ & temperatura $T$: 0,01 a 10,00 (passo 0,01) & $T^\star$ por dobra na Tabela~\ref{tab:calibracao} \\
+Regressão logística & custo $C$: 0,001; 0,01; 0,1; 1; 10; 100 & 1 (4/5) \\
+Floresta aleatória & número de árvores: 200; 500 & 500 (5/5) \\
+ & profundidade máxima: sem limite; 10; 20 & 20 (3/5) \\
+ & variáveis por divisão: $\sqrt{d}$; 0,33 & $\sqrt{d}$ (4/5) \\
+\textit{HistGradientBoosting} & taxa de aprendizado: 0,03; 0,1 & 0,03 (4/5) \\
+ & folhas por árvore: 15; 31 & 15 (5/5) \\
+ & iterações: 200; 500 & 200 (4/5) \\
+ & regularização L2: 0; 1 & 0 (5/5) \\
+Frank e Hall & custo $C$: 0,001; 0,01; 0,1; 1; 10; 100 & 0,1 (4/5) \\
+SVM linear & custo $C$: 0,001; 0,01; 0,1; 1; 10; 100 & 0,1 (5/5) \\
+$k$NN & vizinhos $k$: 1; 3; 5; 7; 9; 15; 21; 31 & 31 (3/5) \\
+ & distância: euclidiana; Manhattan & Manhattan (5/5) \\
+Árvore de decisão & profundidade máxima: 3; 5; 7; 10; 15; 20; sem limite & 15 (4/5) \\
+ & critério: Gini; entropia & Gini (5/5) \\
+Regra PROC & sem hiperparâmetros (Tabela de cruzamento) & --- \\
