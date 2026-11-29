@@ -681,6 +681,9 @@ def exportar_cefc(cfg, base, R, V: Valores, out: Path, rc, pred: pd.DataFrame) -
         V.add("cefc.referencia_limpa.taxa_erro_R0", Rr.clean_reference_failure.astype(float).mean())
         V.add("cefc.referencia_limpa.taxa_erro_corrompida", Rr.failure.astype(float).mean())
     allr = rc.R[rc.R.fault == "background_corruption"]
+    if len(allr):  # agregado sobre os explicadores baseados em referência (únicos sujeitos a essa falha)
+        V.add("cefc.referencia_limpa.aplicaveis.taxa_erro_R0", allr.clean_reference_failure.astype(float).mean())
+        V.add("cefc.referencia_limpa.aplicaveis.taxa_erro_corrompida", allr.failure.astype(float).mean())
     for e, g in allr.groupby("explicador"):
         V.add(f"cefc.referencia_limpa.{e}.taxa_erro_R0", g.clean_reference_failure.astype(float).mean())
         V.add(f"cefc.referencia_limpa.{e}.taxa_erro_corrompida", g.failure.astype(float).mean())

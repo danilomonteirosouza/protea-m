@@ -111,23 +111,23 @@ def construir_modelo_operacao(cfg: dict, base: BaseMarsoch, logger, destino: Pat
         if velho.stem[5:] not in explicadores:
             velho.unlink()
     arquivos = sorted(destino.glob("elm.npz")) + sorted(destino.glob("cefc_*.joblib"))
-    # Versão determinística: conteúdo numérico do modelo (não os bytes do zip, que têm data/hora).
-    h = hashlib.sha256()
-    for nome in ("W", "b", "B"):
-        h.update(np.ascontiguousarray(a[nome], dtype=np.float64).tobytes())
-    h.update(np.ascontiguousarray(mean, dtype=np.float64).tobytes())
-    h.update(np.ascontiguousarray(scale, dtype=np.float64).tobytes())
-    h.update(json.dumps({"theta": theta, "T": res["elm_meta"]["T"],
-                         "cefc": {e: {k: cefc_meta[e][k] for k in ("limiar", "certificado", "U", "n", "k")}
-                                  for e in sorted(cefc_meta)}}, sort_keys=True, default=str).encode())
-    perfil = str(cfg.get("perfil", ""))
-    versao = ("protea-m-preditivo-" + ("provisorio-" if perfil != "full" else "") + h.hexdigest()[:12])
     padrao, regra_explicador = escolher_explicador_operacao(
         cefc_meta, explicador_padrao or cfg["operacao"].get("explicador"),
         destino.parent / "cefc_explicador_adotado.json")
     if padrao not in explicadores:
         raise ValueError(f"explicador {padrao} não está entre os calibrados: {explicadores}")
     logger.info(f"[operacao] explicador do modelo de operação: {padrao} ({regra_explicador})")
+    # Versão determinística: conteúdo numérico do modelo (não os bytes do zip, que têm data/hora).
+    h = hashlib.sha256()
+    for nome in ("W", "b", "B"):
+        h.update(np.ascontiguousarray(a[nome], dtype=np.float64).tobytes())
+    h.update(np.ascontiguousarray(mean, dtype=np.float64).tobytes())
+    h.update(np.ascontiguousarray(scale, dtype=np.float64).tobytes())
+    h.update(json.dumps({"theta": theta, "T": res["elm_meta"]["T"], "explicador_padrao": padrao,
+                         "cefc": {e: {k: cefc_meta[e][k] for k in ("limiar", "certificado", "U", "n", "k")}
+                                  for e in sorted(cefc_meta)}}, sort_keys=True, default=str).encode())
+    perfil = str(cfg.get("perfil", ""))
+    versao = ("protea-m-preditivo-" + ("provisorio-" if perfil != "full" else "") + h.hexdigest()[:12])
     meta = {
         "versao": versao,
         "provisorio": perfil != "full",
