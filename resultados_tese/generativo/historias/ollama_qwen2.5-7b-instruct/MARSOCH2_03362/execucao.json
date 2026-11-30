@@ -9,8 +9,8 @@
     "n_tentativas": 2,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 14.791,
-    "tempo_imagem_s": 6.084,
+    "tempo_roteiro_s": 12.248,
+    "tempo_imagem_s": 5.42,
     "erro_imagem": null,
     "violadas": [
       [
@@ -24,7 +24,7 @@
     {
       "r": 1,
       "semente": 4149511107,
-      "tempo_s": 7.254568999982439,
+      "tempo_s": 5.962142300006235,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -77,7 +77,7 @@
     {
       "r": 2,
       "semente": 4149511108,
-      "tempo_s": 7.532277699996484,
+      "tempo_s": 6.2827220000035595,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -117,7 +117,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 3.5823642000032123,
+    "tempo_traducao_s": 3.3263084999925923,
     "cenas_traduzidas": [
       "Visual calm alert sign on the wall. Adult on the sofa holding a comfort object.",
       "Flooded area marked with yellow tape. Adult holding child's hand.",

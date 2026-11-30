@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 10.02,
-    "tempo_imagem_s": 6.591,
+    "tempo_roteiro_s": 8.026,
+    "tempo_imagem_s": 5.953,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 1236696933,
-      "tempo_s": 10.018121100001736,
+      "tempo_s": 8.022593400004553,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -59,7 +59,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.1377759000170045,
+    "tempo_traducao_s": 3.824744699988514,
     "cenas_traduzidas": [
       "Child notices emergency civil siren, sees water symbol sign. Approaches adult who hands over emergency backpack. Hold hands together.",
       "Flooded area with yellow water marks on floor. Adult points at water, telling child to stay back.",

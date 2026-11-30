@@ -1,0 +1,6 @@
+# Exemplos de Histórias Sociais apresentados na tese (figuras hs_*), escolhidos pelo autor entre as histórias
+# do modelo principal que atendem a cada critério, pela coerência entre as cenas do roteiro e as ilustrações.
+# Se um id não estiver na amostra ou não atender ao critério, vale a regra automática (primeiro id do critério).
+hs_presimbolica: MARSOCH2_02377    # nível previsto IV, decisão EXPLICAR
+hs_simbolica: MARSOCH2_00710       # nível previsto VI, decisão EXPLICAR
+hs_conservadora: MARSOCH2_02186    # nível previsto I, decisão ABSTER (formato conservador)

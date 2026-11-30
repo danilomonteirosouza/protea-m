@@ -9,8 +9,8 @@
     "n_tentativas": 2,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 16.266,
-    "tempo_imagem_s": 6.696,
+    "tempo_roteiro_s": 13.181,
+    "tempo_imagem_s": 5.78,
     "erro_imagem": null,
     "violadas": [
       [
@@ -23,7 +23,7 @@
     {
       "r": 1,
       "semente": 2152615283,
-      "tempo_s": 7.156238900002791,
+      "tempo_s": 5.829066499980399,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -71,7 +71,7 @@
     {
       "r": 2,
       "semente": 2152615284,
-      "tempo_s": 9.106366499996511,
+      "tempo_s": 7.347979800018948,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -111,7 +111,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.232069000019692,
+    "tempo_traducao_s": 3.697889300005045,
     "cenas_traduzidas": [
       "Child playing in garden, sees visual water warning sign, runs to father on balcony. Father holds child's hand, gives emergency backpack.",
       "Water rising in garden, adult holds child's hand, moves child away. Visible water in garden.",

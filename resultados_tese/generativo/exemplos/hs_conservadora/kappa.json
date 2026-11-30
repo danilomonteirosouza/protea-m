@@ -1,7 +1,7 @@
 {
-  "kappa": "PM-F766403E91E5A139",
+  "kappa": "PM-02BE22C09F288562",
   "componentes": {
-    "registro": "MARSOCH2_00258",
+    "registro": "MARSOCH2_02186",
     "especificacao": {
       "hs_representacao_visual": 0,
       "hs_texto": 0,
@@ -15,7 +15,7 @@
       "hs_restricao_oral": 1,
       "hs_reforco_seguranca": 1,
       "hs_quadro_autorregulacao": 1,
-      "nivel_efetivo": 2,
+      "nivel_efetivo": 1,
       "conservador": true
     },
     "cenario": {
@@ -39,11 +39,11 @@
       "tamanho": "512x512"
     },
     "semente_global": 20261128,
-    "semente": 3976620171,
+    "semente": 1091138970,
     "versao_codigo": "protea_m 2.0.0.dev0",
     "versao_modelo_preditivo": "arquivo:predicoes_teste.csv",
     "hash_instrucao": "526958ad9536",
-    "hash_roteiro": "c8f256df3fc3"
+    "hash_roteiro": "a5a1c075feef"
   },
-  "gerado_em": "2026-11-29T23:05:47+00:00"
+  "gerado_em": "2026-11-30T01:12:26+00:00"
 }

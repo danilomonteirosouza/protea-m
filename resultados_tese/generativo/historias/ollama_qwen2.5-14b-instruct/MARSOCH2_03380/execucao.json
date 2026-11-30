@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 16.139,
-    "tempo_imagem_s": 8.116,
+    "tempo_roteiro_s": 17.576,
+    "tempo_imagem_s": 8.023,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 1830098501,
-      "tempo_s": 16.137926700001117,
+      "tempo_s": 17.57505859999219,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -66,7 +66,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.818740399990929,
+    "tempo_traducao_s": 5.075015399983386,
     "cenas_traduzidas": [
       "Child stops play, goes to adult upon flood alert.",
       "Child takes comfort object, follows adult holding hand.",

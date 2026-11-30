@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 10.644,
-    "tempo_imagem_s": 7.448,
+    "tempo_roteiro_s": 8.616,
+    "tempo_imagem_s": 6.332,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 1330143658,
-      "tempo_s": 10.642463099997258,
+      "tempo_s": 8.61354809999466,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -66,7 +66,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.1952521999774035,
+    "tempo_traducao_s": 3.5783952999918256,
     "cenas_traduzidas": [
       "Emergency civil siren sounds. Child sees sign with water drawing. Adult nearby, wearing ear muff.",
       "Child grabs emergency backpack. Holds adult's hand tightly. Backpack contains familiar toy.",

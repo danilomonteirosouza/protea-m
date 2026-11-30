@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 17.958,
-    "tempo_imagem_s": 9.031,
+    "tempo_roteiro_s": 13.969,
+    "tempo_imagem_s": 7.893,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 1012117015,
-      "tempo_s": 17.956448700017063,
+      "tempo_s": 13.967930799990427,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -73,7 +73,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.929808899993077,
+    "tempo_traducao_s": 4.305647700006375,
     "cenas_traduzidas": [
       "Child interrupts activity, goes to adult.",
       "Child picks up emergency backpack.",

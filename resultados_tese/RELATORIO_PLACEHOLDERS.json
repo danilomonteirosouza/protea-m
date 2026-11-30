@@ -14,7 +14,7 @@
   "nota": "",
   "linha_atual": 5,
   "valor_obtido": "0,991",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "resumos_l5_m2",
@@ -31,7 +31,7 @@
   "nota": "",
   "linha_atual": 5,
   "valor_obtido": "0,070",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "resumos_l5_m3",
@@ -48,7 +48,7 @@
   "nota": "",
   "linha_atual": 5,
   "valor_obtido": "0,970",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "resumos_l5_m4",
@@ -65,7 +65,7 @@
   "nota": "",
   "linha_atual": 5,
   "valor_obtido": "0,160",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "resumos_l5_m5",
@@ -82,7 +82,7 @@
   "nota": "",
   "linha_atual": 5,
   "valor_obtido": "0,004",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "resumos_l5_m6",
@@ -99,7 +99,7 @@
   "nota": "",
   "linha_atual": 5,
   "valor_obtido": "",
-  "situacao": "pendente: estudo clínico ainda não realizado"
+  "situacao": "pendente: estudo clínico ainda não realizado; contexto não encontrado na tese"
  },
  {
   "id": "resumos_l5_m7",
@@ -116,7 +116,7 @@
   "nota": "",
   "linha_atual": 5,
   "valor_obtido": "",
-  "situacao": "pendente: estudo clínico ainda não realizado"
+  "situacao": "pendente: estudo clínico ainda não realizado; contexto não encontrado na tese"
  },
  {
   "id": "resumos_l5_m8",
@@ -167,7 +167,7 @@
   "nota": "",
   "linha_atual": 15,
   "valor_obtido": "0,991",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "resumos_l15_m2",
@@ -184,7 +184,7 @@
   "nota": "",
   "linha_atual": 15,
   "valor_obtido": "0,070",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "resumos_l15_m3",
@@ -201,7 +201,7 @@
   "nota": "",
   "linha_atual": 15,
   "valor_obtido": "0,970",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "resumos_l15_m4",
@@ -218,7 +218,7 @@
   "nota": "",
   "linha_atual": 15,
   "valor_obtido": "0,160",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "resumos_l15_m5",
@@ -235,7 +235,7 @@
   "nota": "",
   "linha_atual": 15,
   "valor_obtido": "0,004",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "resumos_l15_m6",
@@ -252,7 +252,7 @@
   "nota": "",
   "linha_atual": 15,
   "valor_obtido": "",
-  "situacao": "pendente: estudo clínico ainda não realizado"
+  "situacao": "pendente: estudo clínico ainda não realizado; contexto não encontrado na tese"
  },
  {
   "id": "resumos_l15_m7",
@@ -318,9 +318,9 @@
   "tipo": "figura",
   "n_marcadores": 1,
   "nota": "figura de visão geral a desenhar pelo autor (sem gerador no código)",
-  "linha_atual": 11,
+  "linha_atual": 93,
   "valor_obtido": "",
-  "situacao": "dado do autor (preenchimento manual)"
+  "situacao": "dado do autor (preenchimento manual); linha atualizada (mapa: 11)"
  },
  {
   "id": "sec_rsl_ews_l68_m1",
@@ -864,7 +864,7 @@
   "nota": "grades em configs/preditivo_full.yaml; valor selecionado = moda entre as dobras",
   "linha_atual": 27,
   "valor_obtido": "`preditivo/tabelas/hiperparametros.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:hiperparametros_l28",
@@ -881,7 +881,7 @@
   "nota": "grades em configs/preditivo_full.yaml; valor selecionado = moda entre as dobras",
   "linha_atual": 28,
   "valor_obtido": "`preditivo/tabelas/hiperparametros.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:hiperparametros_l29",
@@ -898,7 +898,7 @@
   "nota": "grades em configs/preditivo_full.yaml; valor selecionado = moda entre as dobras",
   "linha_atual": 29,
   "valor_obtido": "`preditivo/tabelas/hiperparametros.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:hiperparametros_l30",
@@ -915,7 +915,7 @@
   "nota": "grades em configs/preditivo_full.yaml; valor selecionado = moda entre as dobras",
   "linha_atual": 30,
   "valor_obtido": "`preditivo/tabelas/hiperparametros.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:hiperparametros_l31",
@@ -932,7 +932,7 @@
   "nota": "grades em configs/preditivo_full.yaml; valor selecionado = moda entre as dobras",
   "linha_atual": 31,
   "valor_obtido": "`preditivo/tabelas/hiperparametros.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:hiperparametros_l32",
@@ -949,7 +949,7 @@
   "nota": "grades em configs/preditivo_full.yaml; valor selecionado = moda entre as dobras",
   "linha_atual": 32,
   "valor_obtido": "`preditivo/tabelas/hiperparametros.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:hiperparametros_l33",
@@ -966,7 +966,7 @@
   "nota": "grades em configs/preditivo_full.yaml; valor selecionado = moda entre as dobras",
   "linha_atual": 33,
   "valor_obtido": "`preditivo/tabelas/hiperparametros.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:hiperparametros_l34",
@@ -983,7 +983,7 @@
   "nota": "grades em configs/preditivo_full.yaml; valor selecionado = moda entre as dobras",
   "linha_atual": 34,
   "valor_obtido": "`preditivo/tabelas/hiperparametros.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:hiperparametros_l35",
@@ -1000,7 +1000,7 @@
   "nota": "grades em configs/preditivo_full.yaml; valor selecionado = moda entre as dobras",
   "linha_atual": 35,
   "valor_obtido": "`preditivo/tabelas/hiperparametros.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:hiperparametros_l36",
@@ -1017,7 +1017,7 @@
   "nota": "grades em configs/preditivo_full.yaml; valor selecionado = moda entre as dobras",
   "linha_atual": 36,
   "valor_obtido": "`preditivo/tabelas/hiperparametros.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:hiperparametros_l37",
@@ -1034,7 +1034,7 @@
   "nota": "grades em configs/preditivo_full.yaml; valor selecionado = moda entre as dobras",
   "linha_atual": 37,
   "valor_obtido": "`preditivo/tabelas/hiperparametros.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:hiperparametros_l38",
@@ -1051,7 +1051,7 @@
   "nota": "grades em configs/preditivo_full.yaml; valor selecionado = moda entre as dobras",
   "linha_atual": 38,
   "valor_obtido": "`preditivo/tabelas/hiperparametros.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:hiperparametros_l39",
@@ -1068,7 +1068,7 @@
   "nota": "grades em configs/preditivo_full.yaml; valor selecionado = moda entre as dobras",
   "linha_atual": 39,
   "valor_obtido": "`preditivo/tabelas/hiperparametros.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:hiperparametros_l40",
@@ -1085,7 +1085,7 @@
   "nota": "grades em configs/preditivo_full.yaml; valor selecionado = moda entre as dobras",
   "linha_atual": 40,
   "valor_obtido": "`preditivo/tabelas/hiperparametros.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:hiperparametros_l41",
@@ -1102,7 +1102,7 @@
   "nota": "grades em configs/preditivo_full.yaml; valor selecionado = moda entre as dobras",
   "linha_atual": 41,
   "valor_obtido": "`preditivo/tabelas/hiperparametros.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:hiperparametros_l42",
@@ -1119,7 +1119,7 @@
   "nota": "grades em configs/preditivo_full.yaml; valor selecionado = moda entre as dobras",
   "linha_atual": 42,
   "valor_obtido": "`preditivo/tabelas/hiperparametros.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:hiperparametros_l43",
@@ -1136,7 +1136,7 @@
   "nota": "grades em configs/preditivo_full.yaml; valor selecionado = moda entre as dobras",
   "linha_atual": 43,
   "valor_obtido": "`preditivo/tabelas/hiperparametros.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:hiperparametros_l44",
@@ -1153,7 +1153,7 @@
   "nota": "grades em configs/preditivo_full.yaml; valor selecionado = moda entre as dobras",
   "linha_atual": 44,
   "valor_obtido": "`preditivo/tabelas/hiperparametros.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "subsec_config_generativo_l58_m1",
@@ -1168,9 +1168,9 @@
   "tipo": "versao",
   "n_marcadores": 1,
   "nota": "manifesto.json: versões dos modelos e das bibliotecas",
-  "linha_atual": 58,
+  "linha_atual": 60,
   "valor_obtido": "",
-  "situacao": "preenchimento manual (sem chave)"
+  "situacao": "preenchimento manual (sem chave); linha atualizada (mapa: 58)"
  },
  {
   "id": "subsec_config_generativo_l58_m2",
@@ -1185,9 +1185,9 @@
   "tipo": "numerico",
   "n_marcadores": 1,
   "nota": "",
-  "linha_atual": 58,
+  "linha_atual": 60,
   "valor_obtido": "42",
-  "situacao": "ok"
+  "situacao": "ok; linha atualizada (mapa: 58)"
  },
  {
   "id": "subsec_config_clinica_l63_m1",
@@ -1202,9 +1202,9 @@
   "tipo": "dado_usuario",
   "n_marcadores": 1,
   "nota": "início da coleta",
-  "linha_atual": 63,
+  "linha_atual": 65,
   "valor_obtido": "",
-  "situacao": "dado do autor (preenchimento manual)"
+  "situacao": "dado do autor (preenchimento manual); linha atualizada (mapa: 63)"
  },
  {
   "id": "subsec_config_clinica_l63_m2",
@@ -1219,9 +1219,9 @@
   "tipo": "dado_usuario",
   "n_marcadores": 1,
   "nota": "fim da coleta",
-  "linha_atual": 63,
+  "linha_atual": 65,
   "valor_obtido": "",
-  "situacao": "dado do autor (preenchimento manual)"
+  "situacao": "dado do autor (preenchimento manual); linha atualizada (mapa: 63)"
  },
  {
   "id": "subsec_config_clinica_l63_m3",
@@ -1236,9 +1236,9 @@
   "tipo": "dado_usuario",
   "n_marcadores": 1,
   "nota": "CAAE",
-  "linha_atual": 63,
+  "linha_atual": 65,
   "valor_obtido": "",
-  "situacao": "dado do autor (preenchimento manual)"
+  "situacao": "dado do autor (preenchimento manual); linha atualizada (mapa: 63)"
  },
  {
   "id": "subsec_config_clinica_l63_m4",
@@ -1253,9 +1253,9 @@
   "tipo": "dado_usuario",
   "n_marcadores": 1,
   "nota": "número do parecer do CEP",
-  "linha_atual": 63,
+  "linha_atual": 65,
   "valor_obtido": "",
-  "situacao": "dado do autor (preenchimento manual)"
+  "situacao": "dado do autor (preenchimento manual); linha atualizada (mapa: 63)"
  },
  {
   "id": "subsec_config_clinica_l63_m5",
@@ -1270,9 +1270,9 @@
   "tipo": "dado_usuario",
   "n_marcadores": 1,
   "nota": "número do registro no ReBEC",
-  "linha_atual": 63,
+  "linha_atual": 65,
   "valor_obtido": "",
-  "situacao": "dado do autor (preenchimento manual)"
+  "situacao": "dado do autor (preenchimento manual); linha atualizada (mapa: 63)"
  },
  {
   "id": "subsec_config_clinica_l63_m6",
@@ -1287,9 +1287,9 @@
   "tipo": "numerico",
   "n_marcadores": 1,
   "nota": "nº de especialistas (tab_participantes)",
-  "linha_atual": 63,
+  "linha_atual": 65,
   "valor_obtido": "",
-  "situacao": "preenchimento manual (sem chave)"
+  "situacao": "preenchimento manual (sem chave); linha atualizada (mapa: 63)"
  },
  {
   "id": "subsec_config_clinica_l63_m7",
@@ -1304,9 +1304,9 @@
   "tipo": "numerico",
   "n_marcadores": 1,
   "nota": "nº de crianças na Etapa 1",
-  "linha_atual": 63,
+  "linha_atual": 65,
   "valor_obtido": "",
-  "situacao": "preenchimento manual (sem chave)"
+  "situacao": "preenchimento manual (sem chave); linha atualizada (mapa: 63)"
  },
  {
   "id": "subsec_config_clinica_l63_m8",
@@ -1321,9 +1321,9 @@
   "tipo": "numerico",
   "n_marcadores": 1,
   "nota": "nº de crianças na Etapa 2",
-  "linha_atual": 63,
+  "linha_atual": 65,
   "valor_obtido": "",
-  "situacao": "preenchimento manual (sem chave)"
+  "situacao": "preenchimento manual (sem chave); linha atualizada (mapa: 63)"
  },
  {
   "id": "subsec_config_clinica_l63_m9",
@@ -1338,9 +1338,9 @@
   "tipo": "versao",
   "n_marcadores": 1,
   "nota": "resultados_tese/preditivo/modelo_operacao/modelo.json: campo versao",
-  "linha_atual": 63,
+  "linha_atual": 65,
   "valor_obtido": "",
-  "situacao": "preenchimento manual (sem chave)"
+  "situacao": "preenchimento manual (sem chave); linha atualizada (mapa: 63)"
  },
  {
   "id": "subsec_config_clinica_l63_m10",
@@ -1355,9 +1355,9 @@
   "tipo": "dado_usuario",
   "n_marcadores": 1,
   "nota": "período das sessões da Etapa 2",
-  "linha_atual": 63,
+  "linha_atual": 65,
   "valor_obtido": "",
-  "situacao": "dado do autor (preenchimento manual)"
+  "situacao": "dado do autor (preenchimento manual); linha atualizada (mapa: 63)"
  },
  {
   "id": "subsec_config_clinica_l63_m11",
@@ -1372,9 +1372,9 @@
   "tipo": "dado_usuario",
   "n_marcadores": 1,
   "nota": "número de aplicadores",
-  "linha_atual": 63,
+  "linha_atual": 65,
   "valor_obtido": "",
-  "situacao": "dado do autor (preenchimento manual)"
+  "situacao": "dado do autor (preenchimento manual); linha atualizada (mapa: 63)"
  },
  {
   "id": "tab:resultados_ordinal_l85",
@@ -1391,7 +1391,7 @@
   "nota": "",
   "linha_atual": 85,
   "valor_obtido": "`preditivo/tabelas/resultados_ordinal.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_ordinal_l86",
@@ -1408,7 +1408,7 @@
   "nota": "",
   "linha_atual": 86,
   "valor_obtido": "`preditivo/tabelas/resultados_ordinal.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_ordinal_l87",
@@ -1425,7 +1425,7 @@
   "nota": "",
   "linha_atual": 87,
   "valor_obtido": "`preditivo/tabelas/resultados_ordinal.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_ordinal_l88",
@@ -1442,7 +1442,7 @@
   "nota": "",
   "linha_atual": 88,
   "valor_obtido": "`preditivo/tabelas/resultados_ordinal.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_ordinal_l89",
@@ -1459,7 +1459,7 @@
   "nota": "",
   "linha_atual": 89,
   "valor_obtido": "`preditivo/tabelas/resultados_ordinal.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_ordinal_l90",
@@ -1476,7 +1476,7 @@
   "nota": "",
   "linha_atual": 90,
   "valor_obtido": "`preditivo/tabelas/resultados_ordinal.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_ordinal_l91",
@@ -1493,7 +1493,7 @@
   "nota": "",
   "linha_atual": 91,
   "valor_obtido": "`preditivo/tabelas/resultados_ordinal.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_ordinal_l92",
@@ -1510,7 +1510,7 @@
   "nota": "",
   "linha_atual": 92,
   "valor_obtido": "`preditivo/tabelas/resultados_ordinal.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_ordinal_l93",
@@ -1527,7 +1527,7 @@
   "nota": "",
   "linha_atual": 93,
   "valor_obtido": "`preditivo/tabelas/resultados_ordinal.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_ordinal_prob_l110",
@@ -1544,7 +1544,7 @@
   "nota": "",
   "linha_atual": 110,
   "valor_obtido": "`preditivo/tabelas/resultados_ordinal_prob.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_ordinal_prob_l111",
@@ -1561,7 +1561,7 @@
   "nota": "",
   "linha_atual": 111,
   "valor_obtido": "`preditivo/tabelas/resultados_ordinal_prob.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_ordinal_prob_l112",
@@ -1578,7 +1578,7 @@
   "nota": "",
   "linha_atual": 112,
   "valor_obtido": "`preditivo/tabelas/resultados_ordinal_prob.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_ordinal_prob_l113",
@@ -1595,7 +1595,7 @@
   "nota": "",
   "linha_atual": 113,
   "valor_obtido": "`preditivo/tabelas/resultados_ordinal_prob.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_ordinal_prob_l114",
@@ -1612,7 +1612,7 @@
   "nota": "",
   "linha_atual": 114,
   "valor_obtido": "`preditivo/tabelas/resultados_ordinal_prob.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_ordinal_prob_l115",
@@ -1629,7 +1629,7 @@
   "nota": "",
   "linha_atual": 115,
   "valor_obtido": "`preditivo/tabelas/resultados_ordinal_prob.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_ordinal_prob_l116",
@@ -1646,7 +1646,7 @@
   "nota": "",
   "linha_atual": 116,
   "valor_obtido": "`preditivo/tabelas/resultados_ordinal_prob.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_ordinal_prob_l117",
@@ -1663,7 +1663,7 @@
   "nota": "",
   "linha_atual": 117,
   "valor_obtido": "`preditivo/tabelas/resultados_ordinal_prob.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_ordinal_prob_l118",
@@ -1680,7 +1680,7 @@
   "nota": "",
   "linha_atual": 118,
   "valor_obtido": "`preditivo/tabelas/resultados_ordinal_prob.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_ordinal_l128_m1",
@@ -1697,7 +1697,7 @@
   "nota": "",
   "linha_atual": 128,
   "valor_obtido": "0,930",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_ordinal_l128_m2",
@@ -1714,7 +1714,7 @@
   "nota": "",
   "linha_atual": 128,
   "valor_obtido": "0,991",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_ordinal_l128_m3",
@@ -1731,7 +1731,7 @@
   "nota": "",
   "linha_atual": 128,
   "valor_obtido": "0,070",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_ordinal_l128_m4",
@@ -1748,7 +1748,7 @@
   "nota": "",
   "linha_atual": 128,
   "valor_obtido": "100,0",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_ordinal_l128_m5",
@@ -1765,7 +1765,7 @@
   "nota": "",
   "linha_atual": 128,
   "valor_obtido": "0,970",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_por_nivel_l139",
@@ -1782,7 +1782,7 @@
   "nota": "",
   "linha_atual": 139,
   "valor_obtido": "`preditivo/tabelas/resultados_por_nivel.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_por_nivel_l140",
@@ -1799,7 +1799,7 @@
   "nota": "",
   "linha_atual": 140,
   "valor_obtido": "`preditivo/tabelas/resultados_por_nivel.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_por_nivel_l141",
@@ -1816,7 +1816,7 @@
   "nota": "",
   "linha_atual": 141,
   "valor_obtido": "`preditivo/tabelas/resultados_por_nivel.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "fig:matriz_confusao_ordinal_figura",
@@ -1831,9 +1831,9 @@
   "tipo": "figura",
   "n_marcadores": 1,
   "nota": "",
-  "linha_atual": 153,
+  "linha_atual": 604,
   "valor_obtido": "`preditivo/figuras/matriz_confusao_ordinal.pdf`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 153)"
  },
  {
   "id": "tab:resultados_binaria_l178",
@@ -1850,7 +1850,7 @@
   "nota": "",
   "linha_atual": 178,
   "valor_obtido": "`preditivo/tabelas/resultados_binaria.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_binaria_l179",
@@ -1867,7 +1867,7 @@
   "nota": "",
   "linha_atual": 179,
   "valor_obtido": "`preditivo/tabelas/resultados_binaria.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_binaria_l180",
@@ -1884,7 +1884,7 @@
   "nota": "",
   "linha_atual": 180,
   "valor_obtido": "`preditivo/tabelas/resultados_binaria.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_binaria_l181",
@@ -1901,7 +1901,7 @@
   "nota": "",
   "linha_atual": 181,
   "valor_obtido": "`preditivo/tabelas/resultados_binaria.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_binaria_l182",
@@ -1918,7 +1918,7 @@
   "nota": "",
   "linha_atual": 182,
   "valor_obtido": "`preditivo/tabelas/resultados_binaria.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_binaria_l183",
@@ -1935,7 +1935,7 @@
   "nota": "",
   "linha_atual": 183,
   "valor_obtido": "`preditivo/tabelas/resultados_binaria.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_binaria_l184",
@@ -1952,7 +1952,7 @@
   "nota": "",
   "linha_atual": 184,
   "valor_obtido": "`preditivo/tabelas/resultados_binaria.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_binaria_l185",
@@ -1969,7 +1969,7 @@
   "nota": "",
   "linha_atual": 185,
   "valor_obtido": "`preditivo/tabelas/resultados_binaria.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_binaria_l186",
@@ -1986,7 +1986,7 @@
   "nota": "",
   "linha_atual": 186,
   "valor_obtido": "`preditivo/tabelas/resultados_binaria.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "fig:roc_binaria_figura",
@@ -2001,9 +2001,9 @@
   "tipo": "figura",
   "n_marcadores": 1,
   "nota": "",
-  "linha_atual": 201,
+  "linha_atual": 604,
   "valor_obtido": "`preditivo/figuras/roc_binaria.pdf`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 201)"
  },
  {
   "id": "tab:calibracao_l228",
@@ -2018,9 +2018,9 @@
   "tipo": "tabela",
   "n_marcadores": 7,
   "nota": "",
-  "linha_atual": 228,
+  "linha_atual": 890,
   "valor_obtido": "`preditivo/tabelas/calibracao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 228)"
  },
  {
   "id": "tab:calibracao_l229",
@@ -2035,9 +2035,9 @@
   "tipo": "tabela",
   "n_marcadores": 7,
   "nota": "",
-  "linha_atual": 229,
+  "linha_atual": 891,
   "valor_obtido": "`preditivo/tabelas/calibracao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 229)"
  },
  {
   "id": "tab:calibracao_l230",
@@ -2052,9 +2052,9 @@
   "tipo": "tabela",
   "n_marcadores": 7,
   "nota": "",
-  "linha_atual": 230,
+  "linha_atual": 892,
   "valor_obtido": "`preditivo/tabelas/calibracao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 230)"
  },
  {
   "id": "tab:calibracao_l231",
@@ -2069,9 +2069,9 @@
   "tipo": "tabela",
   "n_marcadores": 7,
   "nota": "",
-  "linha_atual": 231,
+  "linha_atual": 893,
   "valor_obtido": "`preditivo/tabelas/calibracao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 231)"
  },
  {
   "id": "tab:calibracao_l232",
@@ -2088,7 +2088,7 @@
   "nota": "",
   "linha_atual": 232,
   "valor_obtido": "`preditivo/tabelas/calibracao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:calibracao_l234",
@@ -2105,7 +2105,7 @@
   "nota": "",
   "linha_atual": 234,
   "valor_obtido": "`preditivo/tabelas/calibracao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "fig:diagrama_confiabilidade_figura",
@@ -2120,9 +2120,9 @@
   "tipo": "figura",
   "n_marcadores": 1,
   "nota": "",
-  "linha_atual": 246,
+  "linha_atual": 604,
   "valor_obtido": "`preditivo/figuras/diagrama_confiabilidade.pdf`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 246)"
  },
  {
   "id": "tab:custo_l268",
@@ -2139,7 +2139,7 @@
   "nota": "",
   "linha_atual": 268,
   "valor_obtido": "`preditivo/tabelas/custo.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:custo_l269",
@@ -2156,7 +2156,7 @@
   "nota": "",
   "linha_atual": 269,
   "valor_obtido": "`preditivo/tabelas/custo.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:custo_l270",
@@ -2173,7 +2173,7 @@
   "nota": "",
   "linha_atual": 270,
   "valor_obtido": "`preditivo/tabelas/custo.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:custo_l271",
@@ -2190,7 +2190,7 @@
   "nota": "",
   "linha_atual": 271,
   "valor_obtido": "`preditivo/tabelas/custo.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:custo_l272",
@@ -2207,7 +2207,7 @@
   "nota": "",
   "linha_atual": 272,
   "valor_obtido": "`preditivo/tabelas/custo.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:custo_l273",
@@ -2224,7 +2224,7 @@
   "nota": "",
   "linha_atual": 273,
   "valor_obtido": "`preditivo/tabelas/custo.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:custo_l274",
@@ -2241,7 +2241,7 @@
   "nota": "",
   "linha_atual": 274,
   "valor_obtido": "`preditivo/tabelas/custo.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:custo_l275",
@@ -2258,7 +2258,7 @@
   "nota": "",
   "linha_atual": 275,
   "valor_obtido": "`preditivo/tabelas/custo.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:custo_l276",
@@ -2275,7 +2275,7 @@
   "nota": "",
   "linha_atual": 276,
   "valor_obtido": "`preditivo/tabelas/custo.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_custo_l286_m1",
@@ -2292,7 +2292,7 @@
   "nota": "",
   "linha_atual": 286,
   "valor_obtido": "4,820",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_custo_l286_m2",
@@ -2309,7 +2309,7 @@
   "nota": "",
   "linha_atual": 286,
   "valor_obtido": "41874,7",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "fig:fronteira_custo_figura",
@@ -2324,9 +2324,9 @@
   "tipo": "figura",
   "n_marcadores": 1,
   "nota": "",
-  "linha_atual": 292,
+  "linha_atual": 604,
   "valor_obtido": "`preditivo/figuras/fronteira_custo.pdf`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 292)"
  },
  {
   "id": "tab:testes_estatisticos_l317",
@@ -2343,7 +2343,7 @@
   "nota": "",
   "linha_atual": 317,
   "valor_obtido": "`preditivo/tabelas/testes_estatisticos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:testes_estatisticos_l318",
@@ -2360,7 +2360,7 @@
   "nota": "",
   "linha_atual": 318,
   "valor_obtido": "`preditivo/tabelas/testes_estatisticos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:testes_estatisticos_l319",
@@ -2377,7 +2377,7 @@
   "nota": "",
   "linha_atual": 319,
   "valor_obtido": "`preditivo/tabelas/testes_estatisticos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:testes_estatisticos_l320",
@@ -2394,7 +2394,7 @@
   "nota": "",
   "linha_atual": 320,
   "valor_obtido": "`preditivo/tabelas/testes_estatisticos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:testes_estatisticos_l321",
@@ -2411,7 +2411,7 @@
   "nota": "",
   "linha_atual": 321,
   "valor_obtido": "`preditivo/tabelas/testes_estatisticos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:testes_estatisticos_l322",
@@ -2428,7 +2428,7 @@
   "nota": "",
   "linha_atual": 322,
   "valor_obtido": "`preditivo/tabelas/testes_estatisticos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:testes_estatisticos_l323",
@@ -2445,7 +2445,7 @@
   "nota": "",
   "linha_atual": 323,
   "valor_obtido": "`preditivo/tabelas/testes_estatisticos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:testes_estatisticos_l324",
@@ -2462,7 +2462,7 @@
   "nota": "",
   "linha_atual": 324,
   "valor_obtido": "`preditivo/tabelas/testes_estatisticos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_cefc_l351",
@@ -2479,7 +2479,7 @@
   "nota": "",
   "linha_atual": 351,
   "valor_obtido": "`preditivo/tabelas/resultados_cefc.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_cefc_l352",
@@ -2496,7 +2496,7 @@
   "nota": "",
   "linha_atual": 352,
   "valor_obtido": "`preditivo/tabelas/resultados_cefc.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_cefc_l353",
@@ -2513,7 +2513,7 @@
   "nota": "",
   "linha_atual": 353,
   "valor_obtido": "`preditivo/tabelas/resultados_cefc.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_cefc_l354",
@@ -2530,7 +2530,7 @@
   "nota": "",
   "linha_atual": 354,
   "valor_obtido": "`preditivo/tabelas/resultados_cefc.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_cefc_l355",
@@ -2547,7 +2547,7 @@
   "nota": "",
   "linha_atual": 355,
   "valor_obtido": "`preditivo/tabelas/resultados_cefc.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_cefc_l356",
@@ -2564,7 +2564,7 @@
   "nota": "",
   "linha_atual": 356,
   "valor_obtido": "`preditivo/tabelas/resultados_cefc.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_l366_m1",
@@ -2581,7 +2581,7 @@
   "nota": "abaixo/acima, conforme cefc.explicadores_uvefr_abaixo_alpha",
   "linha_atual": 366,
   "valor_obtido": "",
-  "situacao": "preenchimento manual (sem chave)"
+  "situacao": "preenchimento manual (sem chave); contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_l366_m2",
@@ -2598,7 +2598,7 @@
   "nota": "",
   "linha_atual": 366,
   "valor_obtido": "6",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_l366_m3",
@@ -2615,7 +2615,7 @@
   "nota": "",
   "linha_atual": 366,
   "valor_obtido": "0,000",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_l366_m4",
@@ -2632,7 +2632,7 @@
   "nota": "",
   "linha_atual": 366,
   "valor_obtido": "0,160",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_por_falha_l380",
@@ -2649,7 +2649,7 @@
   "nota": "explicador adotado",
   "linha_atual": 380,
   "valor_obtido": "`preditivo/tabelas/cefc_por_falha.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_por_falha_l381",
@@ -2666,7 +2666,7 @@
   "nota": "explicador adotado",
   "linha_atual": 381,
   "valor_obtido": "`preditivo/tabelas/cefc_por_falha.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_por_falha_l382",
@@ -2683,7 +2683,7 @@
   "nota": "explicador adotado",
   "linha_atual": 382,
   "valor_obtido": "`preditivo/tabelas/cefc_por_falha.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_por_falha_l383",
@@ -2700,7 +2700,7 @@
   "nota": "explicador adotado",
   "linha_atual": 383,
   "valor_obtido": "`preditivo/tabelas/cefc_por_falha.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_por_falha_l384",
@@ -2717,7 +2717,7 @@
   "nota": "explicador adotado",
   "linha_atual": 384,
   "valor_obtido": "`preditivo/tabelas/cefc_por_falha.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_por_falha_l385",
@@ -2734,7 +2734,7 @@
   "nota": "explicador adotado",
   "linha_atual": 385,
   "valor_obtido": "`preditivo/tabelas/cefc_por_falha.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "fig:risco_cobertura_figura",
@@ -2749,9 +2749,9 @@
   "tipo": "figura",
   "n_marcadores": 1,
   "nota": "",
-  "linha_atual": 399,
+  "linha_atual": 604,
   "valor_obtido": "`preditivo/figuras/risco_cobertura.pdf`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 399)"
  },
  {
   "id": "tab:erro_por_decisao_l424",
@@ -2768,7 +2768,7 @@
   "nota": "",
   "linha_atual": 424,
   "valor_obtido": "`preditivo/tabelas/erro_por_decisao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:erro_por_decisao_l425",
@@ -2785,7 +2785,7 @@
   "nota": "",
   "linha_atual": 425,
   "valor_obtido": "`preditivo/tabelas/erro_por_decisao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:erro_por_decisao_l426",
@@ -2802,7 +2802,7 @@
   "nota": "",
   "linha_atual": 426,
   "valor_obtido": "`preditivo/tabelas/erro_por_decisao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:erro_por_decisao_l427",
@@ -2819,7 +2819,7 @@
   "nota": "",
   "linha_atual": 427,
   "valor_obtido": "`preditivo/tabelas/erro_por_decisao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:erro_por_decisao_l428",
@@ -2836,7 +2836,7 @@
   "nota": "",
   "linha_atual": 428,
   "valor_obtido": "`preditivo/tabelas/erro_por_decisao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:erro_por_decisao_l429",
@@ -2853,7 +2853,7 @@
   "nota": "",
   "linha_atual": 429,
   "valor_obtido": "`preditivo/tabelas/erro_por_decisao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_erro_decisao_l439_m1",
@@ -2870,7 +2870,7 @@
   "nota": "",
   "linha_atual": 439,
   "valor_obtido": "14,8",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_erro_decisao_l439_m2",
@@ -2887,7 +2887,7 @@
   "nota": "",
   "linha_atual": 439,
   "valor_obtido": "0,846",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_erro_decisao_l439_m3",
@@ -2904,7 +2904,7 @@
   "nota": "",
   "linha_atual": 439,
   "valor_obtido": "0,945",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_erro_decisao_l439_m4",
@@ -2921,7 +2921,7 @@
   "nota": "",
   "linha_atual": 439,
   "valor_obtido": "-0,099",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_erro_decisao_l439_m5",
@@ -2938,7 +2938,7 @@
   "nota": "",
   "linha_atual": 439,
   "valor_obtido": "-0,132",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_erro_decisao_l439_m6",
@@ -2955,7 +2955,7 @@
   "nota": "",
   "linha_atual": 439,
   "valor_obtido": "-0,066",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_sensibilidade_l456",
@@ -2972,7 +2972,7 @@
   "nota": "explicador adotado",
   "linha_atual": 456,
   "valor_obtido": "`preditivo/tabelas/cefc_sensibilidade.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_sensibilidade_l457",
@@ -2989,7 +2989,7 @@
   "nota": "explicador adotado",
   "linha_atual": 457,
   "valor_obtido": "`preditivo/tabelas/cefc_sensibilidade.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_sensibilidade_l458",
@@ -3006,7 +3006,7 @@
   "nota": "explicador adotado",
   "linha_atual": 458,
   "valor_obtido": "`preditivo/tabelas/cefc_sensibilidade.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_sensibilidade_l459",
@@ -3023,7 +3023,7 @@
   "nota": "explicador adotado",
   "linha_atual": 459,
   "valor_obtido": "`preditivo/tabelas/cefc_sensibilidade.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_sensibilidade_l460",
@@ -3040,7 +3040,7 @@
   "nota": "explicador adotado",
   "linha_atual": 460,
   "valor_obtido": "`preditivo/tabelas/cefc_sensibilidade.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_sensibilidade_l461",
@@ -3057,7 +3057,7 @@
   "nota": "explicador adotado",
   "linha_atual": 461,
   "valor_obtido": "`preditivo/tabelas/cefc_sensibilidade.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_sensibilidade_l462",
@@ -3074,7 +3074,7 @@
   "nota": "explicador adotado",
   "linha_atual": 462,
   "valor_obtido": "`preditivo/tabelas/cefc_sensibilidade.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_sensibilidade_l463",
@@ -3091,7 +3091,7 @@
   "nota": "explicador adotado",
   "linha_atual": 463,
   "valor_obtido": "`preditivo/tabelas/cefc_sensibilidade.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_sensibilidade_l464",
@@ -3108,7 +3108,7 @@
   "nota": "explicador adotado",
   "linha_atual": 464,
   "valor_obtido": "`preditivo/tabelas/cefc_sensibilidade.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_sensibilidade_l465",
@@ -3125,7 +3125,7 @@
   "nota": "explicador adotado",
   "linha_atual": 465,
   "valor_obtido": "`preditivo/tabelas/cefc_sensibilidade.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_sensibilidade_l466",
@@ -3142,7 +3142,7 @@
   "nota": "explicador adotado",
   "linha_atual": 466,
   "valor_obtido": "`preditivo/tabelas/cefc_sensibilidade.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_sensibilidade_l467",
@@ -3159,7 +3159,7 @@
   "nota": "explicador adotado",
   "linha_atual": 467,
   "valor_obtido": "`preditivo/tabelas/cefc_sensibilidade.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_sensibilidade_l468",
@@ -3176,7 +3176,7 @@
   "nota": "explicador adotado",
   "linha_atual": 468,
   "valor_obtido": "`preditivo/tabelas/cefc_sensibilidade.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_sensibilidade_l469",
@@ -3193,7 +3193,7 @@
   "nota": "explicador adotado",
   "linha_atual": 469,
   "valor_obtido": "`preditivo/tabelas/cefc_sensibilidade.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_sensibilidade_l470",
@@ -3210,7 +3210,7 @@
   "nota": "explicador adotado",
   "linha_atual": 470,
   "valor_obtido": "`preditivo/tabelas/cefc_sensibilidade.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_sensibilidade_l471",
@@ -3227,7 +3227,7 @@
   "nota": "explicador adotado",
   "linha_atual": 471,
   "valor_obtido": "`preditivo/tabelas/cefc_sensibilidade.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l481_m1",
@@ -3244,7 +3244,7 @@
   "nota": "",
   "linha_atual": 481,
   "valor_obtido": "0,139",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l481_m2",
@@ -3261,7 +3261,7 @@
   "nota": "",
   "linha_atual": 481,
   "valor_obtido": "0,190",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l481_m3",
@@ -3278,7 +3278,7 @@
   "nota": "",
   "linha_atual": 481,
   "valor_obtido": "0,093",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l481_m4",
@@ -3295,7 +3295,7 @@
   "nota": "",
   "linha_atual": 481,
   "valor_obtido": "0,160",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l481_m5",
@@ -3312,7 +3312,7 @@
   "nota": "",
   "linha_atual": 481,
   "valor_obtido": "-0,000",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l481_m6",
@@ -3329,7 +3329,7 @@
   "nota": "",
   "linha_atual": 481,
   "valor_obtido": "0,471",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l481_m7",
@@ -3346,7 +3346,7 @@
   "nota": "",
   "linha_atual": 481,
   "valor_obtido": "0,148",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_comparadores_l495",
@@ -3363,7 +3363,7 @@
   "nota": "explicador adotado",
   "linha_atual": 495,
   "valor_obtido": "`preditivo/tabelas/cefc_comparadores.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_comparadores_l496",
@@ -3380,7 +3380,7 @@
   "nota": "explicador adotado",
   "linha_atual": 496,
   "valor_obtido": "`preditivo/tabelas/cefc_comparadores.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_comparadores_l497",
@@ -3397,7 +3397,7 @@
   "nota": "explicador adotado",
   "linha_atual": 497,
   "valor_obtido": "`preditivo/tabelas/cefc_comparadores.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_comparadores_l498",
@@ -3414,7 +3414,7 @@
   "nota": "explicador adotado",
   "linha_atual": 498,
   "valor_obtido": "`preditivo/tabelas/cefc_comparadores.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_comparadores_l499",
@@ -3431,7 +3431,7 @@
   "nota": "explicador adotado",
   "linha_atual": 499,
   "valor_obtido": "`preditivo/tabelas/cefc_comparadores.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_comparadores_l500",
@@ -3448,7 +3448,7 @@
   "nota": "explicador adotado",
   "linha_atual": 500,
   "valor_obtido": "`preditivo/tabelas/cefc_comparadores.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_comparadores_l501",
@@ -3465,7 +3465,7 @@
   "nota": "explicador adotado",
   "linha_atual": 501,
   "valor_obtido": "`preditivo/tabelas/cefc_comparadores.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_comparadores_l502",
@@ -3480,9 +3480,9 @@
   "tipo": "tabela",
   "n_marcadores": 5,
   "nota": "explicador adotado",
-  "linha_atual": 502,
+  "linha_atual": 510,
   "valor_obtido": "`preditivo/tabelas/cefc_comparadores.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 502)"
  },
  {
   "id": "tab:cefc_comparadores_l503",
@@ -3499,7 +3499,7 @@
   "nota": "explicador adotado",
   "linha_atual": 503,
   "valor_obtido": "`preditivo/tabelas/cefc_comparadores.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_comparadores_l504",
@@ -3516,7 +3516,7 @@
   "nota": "explicador adotado",
   "linha_atual": 504,
   "valor_obtido": "`preditivo/tabelas/cefc_comparadores.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_comparadores_l505",
@@ -3533,7 +3533,7 @@
   "nota": "explicador adotado",
   "linha_atual": 505,
   "valor_obtido": "`preditivo/tabelas/cefc_comparadores.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_comparadores_l506",
@@ -3550,7 +3550,7 @@
   "nota": "explicador adotado",
   "linha_atual": 506,
   "valor_obtido": "`preditivo/tabelas/cefc_comparadores.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l516_m1",
@@ -3567,7 +3567,7 @@
   "nota": "",
   "linha_atual": 516,
   "valor_obtido": "-0,0201",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l516_m2",
@@ -3584,7 +3584,7 @@
   "nota": "",
   "linha_atual": 516,
   "valor_obtido": "-0,0239",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l516_m3",
@@ -3601,7 +3601,7 @@
   "nota": "",
   "linha_atual": 516,
   "valor_obtido": "-0,0164",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l516_m4",
@@ -3618,7 +3618,7 @@
   "nota": "",
   "linha_atual": 516,
   "valor_obtido": "-0,0047",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l516_m5",
@@ -3635,7 +3635,7 @@
   "nota": "",
   "linha_atual": 516,
   "valor_obtido": "-0,0063",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l516_m6",
@@ -3652,7 +3652,7 @@
   "nota": "",
   "linha_atual": 516,
   "valor_obtido": "-0,0032",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l516_m7",
@@ -3669,7 +3669,7 @@
   "nota": "",
   "linha_atual": 516,
   "valor_obtido": "0,0306",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l516_m8",
@@ -3686,7 +3686,7 @@
   "nota": "",
   "linha_atual": 516,
   "valor_obtido": "0,1043",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l518_m1",
@@ -3703,7 +3703,7 @@
   "nota": "conferir a grafia da severidade no valores.json",
   "linha_atual": 518,
   "valor_obtido": "0,003",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l518_m2",
@@ -3720,7 +3720,7 @@
   "nota": "idem",
   "linha_atual": 518,
   "valor_obtido": "0,005",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l518_m3",
@@ -3737,7 +3737,7 @@
   "nota": "idem",
   "linha_atual": 518,
   "valor_obtido": "0,010",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l518_m4",
@@ -3754,7 +3754,7 @@
   "nota": "idem",
   "linha_atual": 518,
   "valor_obtido": "0,003",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l518_m5",
@@ -3771,7 +3771,7 @@
   "nota": "idem",
   "linha_atual": 518,
   "valor_obtido": "0,005",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l518_m6",
@@ -3788,7 +3788,7 @@
   "nota": "",
   "linha_atual": 518,
   "valor_obtido": "502,0000",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l518_m7",
@@ -3805,7 +3805,7 @@
   "nota": "",
   "linha_atual": 518,
   "valor_obtido": "0,0410",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "subsec_resultados_cefc_validade_l518_m8",
@@ -3822,7 +3822,7 @@
   "nota": "",
   "linha_atual": 518,
   "valor_obtido": "0,2562",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "tab:resultados_generativo_l539",
@@ -3837,9 +3837,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "cabeçalho em tabelas/tab_resultados_generativo_cabecalho.tex",
-  "linha_atual": 539,
+  "linha_atual": 554,
   "valor_obtido": "`generativo/tabelas/tab_resultados_generativo.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 539)"
  },
  {
   "id": "tab:resultados_generativo_l540",
@@ -3854,9 +3854,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "cabeçalho em tabelas/tab_resultados_generativo_cabecalho.tex",
-  "linha_atual": 540,
+  "linha_atual": 555,
   "valor_obtido": "`generativo/tabelas/tab_resultados_generativo.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 540)"
  },
  {
   "id": "tab:resultados_generativo_l541",
@@ -3871,9 +3871,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "cabeçalho em tabelas/tab_resultados_generativo_cabecalho.tex",
-  "linha_atual": 541,
+  "linha_atual": 556,
   "valor_obtido": "`generativo/tabelas/tab_resultados_generativo.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 541)"
  },
  {
   "id": "tab:resultados_generativo_l542",
@@ -3888,9 +3888,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "cabeçalho em tabelas/tab_resultados_generativo_cabecalho.tex",
-  "linha_atual": 542,
+  "linha_atual": 557,
   "valor_obtido": "`generativo/tabelas/tab_resultados_generativo.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 542)"
  },
  {
   "id": "tab:resultados_generativo_l543",
@@ -3905,9 +3905,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "cabeçalho em tabelas/tab_resultados_generativo_cabecalho.tex",
-  "linha_atual": 543,
+  "linha_atual": 558,
   "valor_obtido": "`generativo/tabelas/tab_resultados_generativo.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 543)"
  },
  {
   "id": "tab:resultados_generativo_l544",
@@ -3922,9 +3922,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "cabeçalho em tabelas/tab_resultados_generativo_cabecalho.tex",
-  "linha_atual": 544,
+  "linha_atual": 559,
   "valor_obtido": "`generativo/tabelas/tab_resultados_generativo.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 544)"
  },
  {
   "id": "tab:resultados_generativo_l545",
@@ -3939,9 +3939,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "cabeçalho em tabelas/tab_resultados_generativo_cabecalho.tex",
-  "linha_atual": 545,
+  "linha_atual": 560,
   "valor_obtido": "`generativo/tabelas/tab_resultados_generativo.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 545)"
  },
  {
   "id": "tab:resultados_generativo_l546",
@@ -3956,9 +3956,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "cabeçalho em tabelas/tab_resultados_generativo_cabecalho.tex",
-  "linha_atual": 546,
+  "linha_atual": 561,
   "valor_obtido": "`generativo/tabelas/tab_resultados_generativo.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 546)"
  },
  {
   "id": "tab:resultados_generativo_l547",
@@ -3973,9 +3973,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "cabeçalho em tabelas/tab_resultados_generativo_cabecalho.tex",
-  "linha_atual": 547,
+  "linha_atual": 562,
   "valor_obtido": "`generativo/tabelas/tab_resultados_generativo.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 547)"
  },
  {
   "id": "tab:violacoes_validacao_l566",
@@ -3990,9 +3990,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "provedor principal",
-  "linha_atual": 566,
+  "linha_atual": 581,
   "valor_obtido": "`generativo/tabelas/tab_violacoes_validacao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 566)"
  },
  {
   "id": "tab:violacoes_validacao_l567",
@@ -4007,9 +4007,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "provedor principal",
-  "linha_atual": 567,
+  "linha_atual": 582,
   "valor_obtido": "`generativo/tabelas/tab_violacoes_validacao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 567)"
  },
  {
   "id": "tab:violacoes_validacao_l568",
@@ -4024,9 +4024,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "provedor principal",
-  "linha_atual": 568,
+  "linha_atual": 583,
   "valor_obtido": "`generativo/tabelas/tab_violacoes_validacao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 568)"
  },
  {
   "id": "tab:violacoes_validacao_l569",
@@ -4041,9 +4041,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "provedor principal",
-  "linha_atual": 569,
+  "linha_atual": 584,
   "valor_obtido": "`generativo/tabelas/tab_violacoes_validacao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 569)"
  },
  {
   "id": "tab:violacoes_validacao_l570",
@@ -4058,9 +4058,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "provedor principal",
-  "linha_atual": 570,
+  "linha_atual": 585,
   "valor_obtido": "`generativo/tabelas/tab_violacoes_validacao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 570)"
  },
  {
   "id": "tab:violacoes_validacao_l571",
@@ -4075,9 +4075,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "provedor principal",
-  "linha_atual": 571,
+  "linha_atual": 586,
   "valor_obtido": "`generativo/tabelas/tab_violacoes_validacao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 571)"
  },
  {
   "id": "tab:violacoes_validacao_l572",
@@ -4092,9 +4092,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "provedor principal",
-  "linha_atual": 572,
+  "linha_atual": 587,
   "valor_obtido": "`generativo/tabelas/tab_violacoes_validacao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 572)"
  },
  {
   "id": "tab:violacoes_validacao_l573",
@@ -4109,9 +4109,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "provedor principal",
-  "linha_atual": 573,
+  "linha_atual": 588,
   "valor_obtido": "`generativo/tabelas/tab_violacoes_validacao.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 573)"
  },
  {
   "id": "fig:hs_presimbolica_figura",
@@ -4126,9 +4126,9 @@
   "tipo": "figura",
   "n_marcadores": 1,
   "nota": "",
-  "linha_atual": 589,
+  "linha_atual": 604,
   "valor_obtido": "`generativo/figuras/hs_presimbolica.png`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 589)"
  },
  {
   "id": "fig_hs_presimbolica_l589_m1",
@@ -4143,9 +4143,9 @@
   "tipo": "numerico",
   "n_marcadores": 1,
   "nota": "legenda da figura gerada pelo experimento",
-  "linha_atual": 589,
-  "valor_obtido": "representação fotografias reais do próprio ambiente da criança + objeto de referência concreto apresentado junto; texto sem texto na página: o adulto narra; 3 quadros; mediação adulto lê, modela e conduz fisicamente cada passo; restrições ativas: nenhuma",
-  "situacao": "ok"
+  "linha_atual": 604,
+  "valor_obtido": "representação fotografias reais com gesto convencional modelado (apontar, acenar, balançar a cabeça); texto sem texto na página: o adulto narra; 3 quadros; mediação adulto lê e aponta cada quadro; criança observa e imita; restrições ativas: auditiva, visual, tátil, vestibular",
+  "situacao": "ok; linha atualizada (mapa: 589)"
  },
  {
   "id": "fig_hs_presimbolica_l589_m2",
@@ -4160,9 +4160,9 @@
   "tipo": "numerico",
   "n_marcadores": 1,
   "nota": "legenda da figura gerada pelo experimento",
-  "linha_atual": 589,
-  "valor_obtido": "representação fotografias reais do próprio ambiente da criança + objeto de referência concreto apresentado junto; texto sem texto na página: o adulto narra; 3 quadros; mediação adulto lê, modela e conduz fisicamente cada passo; restrições ativas: nenhuma",
-  "situacao": "ok"
+  "linha_atual": 604,
+  "valor_obtido": "representação fotografias reais com gesto convencional modelado (apontar, acenar, balançar a cabeça); texto sem texto na página: o adulto narra; 3 quadros; mediação adulto lê e aponta cada quadro; criança observa e imita; restrições ativas: auditiva, visual, tátil, vestibular",
+  "situacao": "ok; linha atualizada (mapa: 589)"
  },
  {
   "id": "fig_hs_presimbolica_l589_m3",
@@ -4177,9 +4177,9 @@
   "tipo": "numerico",
   "n_marcadores": 1,
   "nota": "legenda da figura gerada pelo experimento",
-  "linha_atual": 589,
-  "valor_obtido": "representação fotografias reais do próprio ambiente da criança + objeto de referência concreto apresentado junto; texto sem texto na página: o adulto narra; 3 quadros; mediação adulto lê, modela e conduz fisicamente cada passo; restrições ativas: nenhuma",
-  "situacao": "ok"
+  "linha_atual": 604,
+  "valor_obtido": "representação fotografias reais com gesto convencional modelado (apontar, acenar, balançar a cabeça); texto sem texto na página: o adulto narra; 3 quadros; mediação adulto lê e aponta cada quadro; criança observa e imita; restrições ativas: auditiva, visual, tátil, vestibular",
+  "situacao": "ok; linha atualizada (mapa: 589)"
  },
  {
   "id": "fig_hs_presimbolica_l589_m4",
@@ -4194,9 +4194,9 @@
   "tipo": "numerico",
   "n_marcadores": 1,
   "nota": "legenda da figura gerada pelo experimento",
-  "linha_atual": 589,
-  "valor_obtido": "representação fotografias reais do próprio ambiente da criança + objeto de referência concreto apresentado junto; texto sem texto na página: o adulto narra; 3 quadros; mediação adulto lê, modela e conduz fisicamente cada passo; restrições ativas: nenhuma",
-  "situacao": "ok"
+  "linha_atual": 604,
+  "valor_obtido": "representação fotografias reais com gesto convencional modelado (apontar, acenar, balançar a cabeça); texto sem texto na página: o adulto narra; 3 quadros; mediação adulto lê e aponta cada quadro; criança observa e imita; restrições ativas: auditiva, visual, tátil, vestibular",
+  "situacao": "ok; linha atualizada (mapa: 589)"
  },
  {
   "id": "fig_hs_presimbolica_l589_m5",
@@ -4211,9 +4211,9 @@
   "tipo": "numerico",
   "n_marcadores": 1,
   "nota": "legenda da figura gerada pelo experimento",
-  "linha_atual": 589,
-  "valor_obtido": "representação fotografias reais do próprio ambiente da criança + objeto de referência concreto apresentado junto; texto sem texto na página: o adulto narra; 3 quadros; mediação adulto lê, modela e conduz fisicamente cada passo; restrições ativas: nenhuma",
-  "situacao": "ok"
+  "linha_atual": 604,
+  "valor_obtido": "representação fotografias reais com gesto convencional modelado (apontar, acenar, balançar a cabeça); texto sem texto na página: o adulto narra; 3 quadros; mediação adulto lê e aponta cada quadro; criança observa e imita; restrições ativas: auditiva, visual, tátil, vestibular",
+  "situacao": "ok; linha atualizada (mapa: 589)"
  },
  {
   "id": "fig:hs_simbolica_figura",
@@ -4228,9 +4228,9 @@
   "tipo": "figura",
   "n_marcadores": 1,
   "nota": "",
-  "linha_atual": 601,
+  "linha_atual": 604,
   "valor_obtido": "`generativo/figuras/hs_simbolica.png`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 601)"
  },
  {
   "id": "fig_hs_simbolica_l601_m1",
@@ -4245,9 +4245,9 @@
   "tipo": "numerico",
   "n_marcadores": 1,
   "nota": "legenda da figura gerada pelo experimento",
-  "linha_atual": 601,
-  "valor_obtido": "representação ilustrações com frases curtas (linguagem: combinação de símbolos); texto frase curta por quadro (até 5 palavras); 5 quadros; mediação leitura compartilhada: criança acompanha e responde; restrições ativas: auditiva, visual, tátil, oral/olfativa",
-  "situacao": "ok"
+  "linha_atual": 604,
+  "valor_obtido": "representação pictogramas (símbolos abstratos) acompanhados da palavra escrita; texto uma palavra-chave por quadro; 5 quadros; mediação leitura compartilhada: criança acompanha e responde; restrições ativas: auditiva, visual, tátil, oral/olfativa",
+  "situacao": "ok; linha atualizada (mapa: 601)"
  },
  {
   "id": "fig_hs_simbolica_l601_m2",
@@ -4262,9 +4262,9 @@
   "tipo": "numerico",
   "n_marcadores": 1,
   "nota": "legenda da figura gerada pelo experimento",
-  "linha_atual": 601,
-  "valor_obtido": "representação ilustrações com frases curtas (linguagem: combinação de símbolos); texto frase curta por quadro (até 5 palavras); 5 quadros; mediação leitura compartilhada: criança acompanha e responde; restrições ativas: auditiva, visual, tátil, oral/olfativa",
-  "situacao": "ok"
+  "linha_atual": 604,
+  "valor_obtido": "representação pictogramas (símbolos abstratos) acompanhados da palavra escrita; texto uma palavra-chave por quadro; 5 quadros; mediação leitura compartilhada: criança acompanha e responde; restrições ativas: auditiva, visual, tátil, oral/olfativa",
+  "situacao": "ok; linha atualizada (mapa: 601)"
  },
  {
   "id": "fig_hs_simbolica_l601_m3",
@@ -4279,9 +4279,9 @@
   "tipo": "numerico",
   "n_marcadores": 1,
   "nota": "legenda da figura gerada pelo experimento",
-  "linha_atual": 601,
-  "valor_obtido": "representação ilustrações com frases curtas (linguagem: combinação de símbolos); texto frase curta por quadro (até 5 palavras); 5 quadros; mediação leitura compartilhada: criança acompanha e responde; restrições ativas: auditiva, visual, tátil, oral/olfativa",
-  "situacao": "ok"
+  "linha_atual": 604,
+  "valor_obtido": "representação pictogramas (símbolos abstratos) acompanhados da palavra escrita; texto uma palavra-chave por quadro; 5 quadros; mediação leitura compartilhada: criança acompanha e responde; restrições ativas: auditiva, visual, tátil, oral/olfativa",
+  "situacao": "ok; linha atualizada (mapa: 601)"
  },
  {
   "id": "fig_hs_simbolica_l601_m4",
@@ -4296,9 +4296,9 @@
   "tipo": "numerico",
   "n_marcadores": 1,
   "nota": "legenda da figura gerada pelo experimento",
-  "linha_atual": 601,
-  "valor_obtido": "representação ilustrações com frases curtas (linguagem: combinação de símbolos); texto frase curta por quadro (até 5 palavras); 5 quadros; mediação leitura compartilhada: criança acompanha e responde; restrições ativas: auditiva, visual, tátil, oral/olfativa",
-  "situacao": "ok"
+  "linha_atual": 604,
+  "valor_obtido": "representação pictogramas (símbolos abstratos) acompanhados da palavra escrita; texto uma palavra-chave por quadro; 5 quadros; mediação leitura compartilhada: criança acompanha e responde; restrições ativas: auditiva, visual, tátil, oral/olfativa",
+  "situacao": "ok; linha atualizada (mapa: 601)"
  },
  {
   "id": "fig_hs_simbolica_l601_m5",
@@ -4313,9 +4313,9 @@
   "tipo": "numerico",
   "n_marcadores": 1,
   "nota": "legenda da figura gerada pelo experimento",
-  "linha_atual": 601,
-  "valor_obtido": "representação ilustrações com frases curtas (linguagem: combinação de símbolos); texto frase curta por quadro (até 5 palavras); 5 quadros; mediação leitura compartilhada: criança acompanha e responde; restrições ativas: auditiva, visual, tátil, oral/olfativa",
-  "situacao": "ok"
+  "linha_atual": 604,
+  "valor_obtido": "representação pictogramas (símbolos abstratos) acompanhados da palavra escrita; texto uma palavra-chave por quadro; 5 quadros; mediação leitura compartilhada: criança acompanha e responde; restrições ativas: auditiva, visual, tátil, oral/olfativa",
+  "situacao": "ok; linha atualizada (mapa: 601)"
  },
  {
   "id": "fig:hs_conservadora_figura",
@@ -4330,9 +4330,9 @@
   "tipo": "figura",
   "n_marcadores": 1,
   "nota": "",
-  "linha_atual": 613,
+  "linha_atual": 604,
   "valor_obtido": "`generativo/figuras/hs_conservadora.png`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; linha atualizada (mapa: 613)"
  },
  {
   "id": "tab:participantes_l640",
@@ -4347,9 +4347,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 640,
+  "linha_atual": 655,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 640)"
  },
  {
   "id": "tab:participantes_l641",
@@ -4364,9 +4364,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 641,
+  "linha_atual": 656,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 641)"
  },
  {
   "id": "tab:participantes_l642",
@@ -4381,9 +4381,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 642,
+  "linha_atual": 657,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 642)"
  },
  {
   "id": "tab:participantes_l643",
@@ -4398,9 +4398,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 643,
+  "linha_atual": 658,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 643)"
  },
  {
   "id": "tab:participantes_l644",
@@ -4415,9 +4415,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 644,
+  "linha_atual": 659,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 644)"
  },
  {
   "id": "tab:participantes_l645",
@@ -4432,9 +4432,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 645,
+  "linha_atual": 660,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 645)"
  },
  {
   "id": "tab:participantes_l646",
@@ -4449,9 +4449,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 646,
+  "linha_atual": 661,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 646)"
  },
  {
   "id": "tab:etapa1a_l669",
@@ -4466,9 +4466,9 @@
   "tipo": "tabela",
   "n_marcadores": 3,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 669,
+  "linha_atual": 684,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 669)"
  },
  {
   "id": "tab:etapa1a_l670",
@@ -4483,9 +4483,9 @@
   "tipo": "tabela",
   "n_marcadores": 3,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 670,
+  "linha_atual": 685,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 670)"
  },
  {
   "id": "tab:etapa1a_l671",
@@ -4500,9 +4500,9 @@
   "tipo": "tabela",
   "n_marcadores": 3,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 671,
+  "linha_atual": 686,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 671)"
  },
  {
   "id": "tab:etapa1a_l672",
@@ -4517,9 +4517,9 @@
   "tipo": "tabela",
   "n_marcadores": 3,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 672,
+  "linha_atual": 687,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 672)"
  },
  {
   "id": "tab:etapa1a_l673",
@@ -4534,9 +4534,9 @@
   "tipo": "tabela",
   "n_marcadores": 3,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 673,
+  "linha_atual": 688,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 673)"
  },
  {
   "id": "tab:etapa1a_l674",
@@ -4551,9 +4551,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 674,
+  "linha_atual": 689,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 674)"
  },
  {
   "id": "tab:etapa1a_l676",
@@ -4568,9 +4568,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 676,
+  "linha_atual": 691,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 676)"
  },
  {
   "id": "tab:etapa1a_l677",
@@ -4585,9 +4585,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 677,
+  "linha_atual": 692,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 677)"
  },
  {
   "id": "tab:etapa1a_l678",
@@ -4602,9 +4602,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 678,
+  "linha_atual": 693,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 678)"
  },
  {
   "id": "tab:etapa1a_l679",
@@ -4619,9 +4619,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 679,
+  "linha_atual": 694,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 679)"
  },
  {
   "id": "fig:confusao_clinica_figura",
@@ -4636,9 +4636,9 @@
   "tipo": "figura",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 693,
+  "linha_atual": 604,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 693)"
  },
  {
   "id": "fig:confiabilidade_clinica_figura",
@@ -4653,9 +4653,9 @@
   "tipo": "figura",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 707,
+  "linha_atual": 604,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 707)"
  },
  {
   "id": "tab:etapa1a_tempo_l726",
@@ -4670,9 +4670,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 726,
+  "linha_atual": 741,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 726)"
  },
  {
   "id": "tab:etapa1a_tempo_l727",
@@ -4687,9 +4687,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 727,
+  "linha_atual": 742,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 727)"
  },
  {
   "id": "tab:etapa1a_tempo_l728",
@@ -4704,9 +4704,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 728,
+  "linha_atual": 743,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 728)"
  },
  {
   "id": "tab:etapa1a_tempo_l729",
@@ -4721,9 +4721,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 729,
+  "linha_atual": 744,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 729)"
  },
  {
   "id": "tab:etapa1a_tempo_l730",
@@ -4738,9 +4738,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 730,
+  "linha_atual": 745,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 730)"
  },
  {
   "id": "tab:etapa1a_tempo_l731",
@@ -4755,9 +4755,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 731,
+  "linha_atual": 746,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 731)"
  },
  {
   "id": "tab:etapa1a_tempo_l732",
@@ -4772,9 +4772,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 732,
+  "linha_atual": 747,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 732)"
  },
  {
   "id": "tab:etapa1b_l756",
@@ -4789,9 +4789,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 756,
+  "linha_atual": 771,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 756)"
  },
  {
   "id": "tab:etapa1b_l757",
@@ -4806,9 +4806,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 757,
+  "linha_atual": 772,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 757)"
  },
  {
   "id": "tab:etapa1b_l758",
@@ -4823,9 +4823,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 758,
+  "linha_atual": 773,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 758)"
  },
  {
   "id": "tab:etapa1b_l759",
@@ -4840,9 +4840,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 759,
+  "linha_atual": 774,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 759)"
  },
  {
   "id": "tab:etapa1b_l760",
@@ -4857,9 +4857,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 760,
+  "linha_atual": 775,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 760)"
  },
  {
   "id": "tab:etapa1b_l761",
@@ -4874,9 +4874,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 761,
+  "linha_atual": 776,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 761)"
  },
  {
   "id": "tab:etapa1b_l762",
@@ -4891,9 +4891,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 762,
+  "linha_atual": 777,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 762)"
  },
  {
   "id": "tab:etapa1b_l763",
@@ -4908,9 +4908,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 763,
+  "linha_atual": 778,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 763)"
  },
  {
   "id": "tab:etapa1b_l764",
@@ -4925,9 +4925,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 764,
+  "linha_atual": 779,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 764)"
  },
  {
   "id": "tab:etapa1b_l765",
@@ -4942,9 +4942,9 @@
   "tipo": "tabela",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 765,
+  "linha_atual": 780,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 765)"
  },
  {
   "id": "tab:etapa1b_l767",
@@ -4959,9 +4959,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 767,
+  "linha_atual": 782,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 767)"
  },
  {
   "id": "tab:etapa1b_l768",
@@ -4976,9 +4976,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 768,
+  "linha_atual": 783,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 768)"
  },
  {
   "id": "tab:etapa1b_l769",
@@ -4993,9 +4993,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 769,
+  "linha_atual": 784,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 769)"
  },
  {
   "id": "tab:etapa1b_l770",
@@ -5010,9 +5010,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 770,
+  "linha_atual": 785,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 770)"
  },
  {
   "id": "tab:etapa1c_l796",
@@ -5027,9 +5027,9 @@
   "tipo": "tabela",
   "n_marcadores": 4,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 796,
+  "linha_atual": 811,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 796)"
  },
  {
   "id": "tab:etapa1c_l797",
@@ -5044,9 +5044,9 @@
   "tipo": "tabela",
   "n_marcadores": 4,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 797,
+  "linha_atual": 812,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 797)"
  },
  {
   "id": "tab:etapa1c_l798",
@@ -5061,9 +5061,9 @@
   "tipo": "tabela",
   "n_marcadores": 4,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 798,
+  "linha_atual": 813,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 798)"
  },
  {
   "id": "tab:etapa1c_l799",
@@ -5078,9 +5078,9 @@
   "tipo": "tabela",
   "n_marcadores": 4,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 799,
+  "linha_atual": 814,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 799)"
  },
  {
   "id": "tab:etapa1c_l800",
@@ -5095,9 +5095,9 @@
   "tipo": "tabela",
   "n_marcadores": 4,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 800,
+  "linha_atual": 815,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 800)"
  },
  {
   "id": "tab:etapa1c_l801",
@@ -5112,9 +5112,9 @@
   "tipo": "tabela",
   "n_marcadores": 4,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 801,
+  "linha_atual": 816,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 801)"
  },
  {
   "id": "tab:etapa1c_l802",
@@ -5129,9 +5129,9 @@
   "tipo": "tabela",
   "n_marcadores": 4,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 802,
+  "linha_atual": 817,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 802)"
  },
  {
   "id": "tab:etapa1c_l803",
@@ -5146,9 +5146,9 @@
   "tipo": "tabela",
   "n_marcadores": 4,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 803,
+  "linha_atual": 818,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 803)"
  },
  {
   "id": "tab:etapa1c_l804",
@@ -5163,9 +5163,9 @@
   "tipo": "tabela",
   "n_marcadores": 4,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 804,
+  "linha_atual": 819,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 804)"
  },
  {
   "id": "tab:etapa1c_l805",
@@ -5180,9 +5180,9 @@
   "tipo": "tabela",
   "n_marcadores": 4,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 805,
+  "linha_atual": 820,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 805)"
  },
  {
   "id": "tab:etapa1c_l807",
@@ -5197,9 +5197,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 807,
+  "linha_atual": 822,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 807)"
  },
  {
   "id": "tab:etapa1c_l808",
@@ -5214,9 +5214,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 808,
+  "linha_atual": 823,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 808)"
  },
  {
   "id": "subsec_resultados_etapa1d_l821_m1",
@@ -5231,9 +5231,9 @@
   "tipo": "numerico",
   "n_marcadores": 1,
   "nota": "",
-  "linha_atual": 821,
+  "linha_atual": 836,
   "valor_obtido": "",
-  "situacao": "pendente: estudo clínico ainda não realizado"
+  "situacao": "pendente: estudo clínico ainda não realizado; linha atualizada (mapa: 821)"
  },
  {
   "id": "tab:etapa1d_l832",
@@ -5248,9 +5248,9 @@
   "tipo": "tabela",
   "n_marcadores": 3,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 832,
+  "linha_atual": 847,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 832)"
  },
  {
   "id": "tab:etapa1d_l833",
@@ -5265,9 +5265,9 @@
   "tipo": "tabela",
   "n_marcadores": 3,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 833,
+  "linha_atual": 848,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 833)"
  },
  {
   "id": "tab:etapa1d_l834",
@@ -5282,9 +5282,9 @@
   "tipo": "tabela",
   "n_marcadores": 3,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 834,
+  "linha_atual": 849,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 834)"
  },
  {
   "id": "tab:etapa1d_l836",
@@ -5299,9 +5299,9 @@
   "tipo": "tabela",
   "n_marcadores": 3,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 836,
+  "linha_atual": 851,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 836)"
  },
  {
   "id": "tab_etapa1d_l841_m1",
@@ -5316,9 +5316,9 @@
   "tipo": "dado_usuario",
   "n_marcadores": 1,
   "nota": "número de especialistas da Etapa 1d",
-  "linha_atual": 841,
+  "linha_atual": 856,
   "valor_obtido": "",
-  "situacao": "dado do autor (preenchimento manual)"
+  "situacao": "dado do autor (preenchimento manual); linha atualizada (mapa: 841)"
  },
  {
   "id": "fig:linhas_base_figura",
@@ -5333,9 +5333,9 @@
   "tipo": "figura",
   "n_marcadores": 1,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 857,
+  "linha_atual": 604,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 857)"
  },
  {
   "id": "tab:etapa2_l875",
@@ -5350,9 +5350,9 @@
   "tipo": "tabela",
   "n_marcadores": 10,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 875,
+  "linha_atual": 890,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 875)"
  },
  {
   "id": "tab:etapa2_l876",
@@ -5367,9 +5367,9 @@
   "tipo": "tabela",
   "n_marcadores": 10,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 876,
+  "linha_atual": 891,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 876)"
  },
  {
   "id": "tab:etapa2_l877",
@@ -5384,9 +5384,9 @@
   "tipo": "tabela",
   "n_marcadores": 10,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 877,
+  "linha_atual": 892,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 877)"
  },
  {
   "id": "tab:etapa2_l878",
@@ -5401,9 +5401,9 @@
   "tipo": "tabela",
   "n_marcadores": 10,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 878,
+  "linha_atual": 893,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 878)"
  },
  {
   "id": "tab_etapa2_l880_m1",
@@ -5418,9 +5418,9 @@
   "tipo": "numerico",
   "n_marcadores": 1,
   "nota": "estimativa (valor final pelo scdhlm)",
-  "linha_atual": 880,
+  "linha_atual": 895,
   "valor_obtido": "",
-  "situacao": "pendente: estudo clínico ainda não realizado"
+  "situacao": "pendente: estudo clínico ainda não realizado; linha atualizada (mapa: 880)"
  },
  {
   "id": "tab_etapa2_l880_m2",
@@ -5435,9 +5435,9 @@
   "tipo": "numerico",
   "n_marcadores": 1,
   "nota": "IC inferior (texto inclui o IC)",
-  "linha_atual": 880,
+  "linha_atual": 895,
   "valor_obtido": "",
-  "situacao": "pendente: estudo clínico ainda não realizado"
+  "situacao": "pendente: estudo clínico ainda não realizado; linha atualizada (mapa: 880)"
  },
  {
   "id": "tab_etapa2_l880_m3",
@@ -5452,9 +5452,9 @@
   "tipo": "numerico",
   "n_marcadores": 1,
   "nota": "IC superior",
-  "linha_atual": 880,
+  "linha_atual": 895,
   "valor_obtido": "",
-  "situacao": "pendente: estudo clínico ainda não realizado"
+  "situacao": "pendente: estudo clínico ainda não realizado; linha atualizada (mapa: 880)"
  },
  {
   "id": "tab:etapa2_secundarios_l898",
@@ -5469,9 +5469,9 @@
   "tipo": "tabela",
   "n_marcadores": 7,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 898,
+  "linha_atual": 890,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 898)"
  },
  {
   "id": "tab:etapa2_secundarios_l899",
@@ -5486,9 +5486,9 @@
   "tipo": "tabela",
   "n_marcadores": 7,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 899,
+  "linha_atual": 891,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 899)"
  },
  {
   "id": "tab:etapa2_secundarios_l900",
@@ -5503,9 +5503,9 @@
   "tipo": "tabela",
   "n_marcadores": 7,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 900,
+  "linha_atual": 892,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 900)"
  },
  {
   "id": "tab:etapa2_secundarios_l901",
@@ -5520,9 +5520,9 @@
   "tipo": "tabela",
   "n_marcadores": 7,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 901,
+  "linha_atual": 893,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 901)"
  },
  {
   "id": "tab:validade_social_l925",
@@ -5537,9 +5537,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 925,
+  "linha_atual": 940,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 925)"
  },
  {
   "id": "tab:validade_social_l926",
@@ -5554,9 +5554,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 926,
+  "linha_atual": 941,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 926)"
  },
  {
   "id": "tab:validade_social_l927",
@@ -5571,9 +5571,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 927,
+  "linha_atual": 942,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 927)"
  },
  {
   "id": "tab:validade_social_l928",
@@ -5588,9 +5588,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 928,
+  "linha_atual": 943,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 928)"
  },
  {
   "id": "tab:validade_social_l929",
@@ -5605,9 +5605,9 @@
   "tipo": "tabela",
   "n_marcadores": 2,
   "nota": "dados reais da validação clínica",
-  "linha_atual": 929,
+  "linha_atual": 944,
   "valor_obtido": "",
-  "situacao": "ARTEFATO AUSENTE"
+  "situacao": "ARTEFATO AUSENTE; linha atualizada (mapa: 929)"
  },
  {
   "id": "sec_conclusao_l6_m1",
@@ -5658,7 +5658,7 @@
   "nota": "",
   "linha_atual": 8,
   "valor_obtido": "0,991",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "sec_conclusao_l8_m2",
@@ -5675,7 +5675,7 @@
   "nota": "",
   "linha_atual": 8,
   "valor_obtido": "0,070",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "sec_conclusao_l8_m3",
@@ -5692,7 +5692,7 @@
   "nota": "",
   "linha_atual": 8,
   "valor_obtido": "100,0",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "sec_conclusao_l8_m4",
@@ -5709,7 +5709,7 @@
   "nota": "",
   "linha_atual": 8,
   "valor_obtido": "0,970",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "sec_conclusao_l8_m5",
@@ -5726,7 +5726,7 @@
   "nota": "síntese de testes.*",
   "linha_atual": 8,
   "valor_obtido": "",
-  "situacao": "preenchimento manual (sem chave)"
+  "situacao": "preenchimento manual (sem chave); contexto não encontrado na tese"
  },
  {
   "id": "sec_conclusao_l8_m6",
@@ -5743,7 +5743,7 @@
   "nota": "síntese de custo.fronteira_nao_dominados",
   "linha_atual": 8,
   "valor_obtido": "",
-  "situacao": "preenchimento manual (sem chave)"
+  "situacao": "preenchimento manual (sem chave); contexto não encontrado na tese"
  },
  {
   "id": "sec_conclusao_l8_m7",
@@ -5760,7 +5760,7 @@
   "nota": "",
   "linha_atual": 8,
   "valor_obtido": "0,662",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "sec_conclusao_l8_m8",
@@ -5777,7 +5777,7 @@
   "nota": "",
   "linha_atual": 8,
   "valor_obtido": "0,026",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "sec_conclusao_l8_m9",
@@ -5896,7 +5896,7 @@
   "nota": "",
   "linha_atual": 10,
   "valor_obtido": "0,160",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "sec_conclusao_l10_m2",
@@ -5913,7 +5913,7 @@
   "nota": "",
   "linha_atual": 10,
   "valor_obtido": "0,004",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "sec_conclusao_l10_m3",
@@ -5930,7 +5930,7 @@
   "nota": "",
   "linha_atual": 10,
   "valor_obtido": "4",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "sec_conclusao_l10_m4",
@@ -5947,7 +5947,7 @@
   "nota": "síntese de tab:cefc_sensibilidade e tab:cefc_comparadores",
   "linha_atual": 10,
   "valor_obtido": "",
-  "situacao": "preenchimento manual (sem chave)"
+  "situacao": "preenchimento manual (sem chave); contexto não encontrado na tese"
  },
  {
   "id": "sec_conclusao_l10_m5",
@@ -5964,7 +5964,7 @@
   "nota": "",
   "linha_atual": 10,
   "valor_obtido": "0,055",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "sec_conclusao_l10_m6",
@@ -5981,7 +5981,7 @@
   "nota": "",
   "linha_atual": 10,
   "valor_obtido": "0,154",
-  "situacao": "ok"
+  "situacao": "ok; contexto não encontrado na tese"
  },
  {
   "id": "sec_conclusao_l10_m7",
@@ -6440,7 +6440,7 @@
   "nota": "",
   "linha_atual": 260,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l261",
@@ -6457,7 +6457,7 @@
   "nota": "",
   "linha_atual": 261,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l262",
@@ -6474,7 +6474,7 @@
   "nota": "",
   "linha_atual": 262,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l263",
@@ -6491,7 +6491,7 @@
   "nota": "",
   "linha_atual": 263,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l264",
@@ -6508,7 +6508,7 @@
   "nota": "",
   "linha_atual": 264,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l266",
@@ -6525,7 +6525,7 @@
   "nota": "",
   "linha_atual": 266,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l267",
@@ -6542,7 +6542,7 @@
   "nota": "",
   "linha_atual": 267,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l268",
@@ -6559,7 +6559,7 @@
   "nota": "",
   "linha_atual": 268,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l269",
@@ -6576,7 +6576,7 @@
   "nota": "",
   "linha_atual": 269,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l270",
@@ -6593,7 +6593,7 @@
   "nota": "",
   "linha_atual": 270,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l272",
@@ -6610,7 +6610,7 @@
   "nota": "",
   "linha_atual": 272,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l273",
@@ -6627,7 +6627,7 @@
   "nota": "",
   "linha_atual": 273,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l274",
@@ -6644,7 +6644,7 @@
   "nota": "",
   "linha_atual": 274,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l275",
@@ -6661,7 +6661,7 @@
   "nota": "",
   "linha_atual": 275,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l276",
@@ -6678,7 +6678,7 @@
   "nota": "",
   "linha_atual": 276,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l278",
@@ -6695,7 +6695,7 @@
   "nota": "",
   "linha_atual": 278,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l279",
@@ -6712,7 +6712,7 @@
   "nota": "",
   "linha_atual": 279,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l280",
@@ -6729,7 +6729,7 @@
   "nota": "",
   "linha_atual": 280,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l281",
@@ -6746,7 +6746,7 @@
   "nota": "",
   "linha_atual": 281,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l282",
@@ -6763,7 +6763,7 @@
   "nota": "",
   "linha_atual": 282,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l284",
@@ -6780,7 +6780,7 @@
   "nota": "",
   "linha_atual": 284,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l285",
@@ -6797,7 +6797,7 @@
   "nota": "",
   "linha_atual": 285,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l286",
@@ -6814,7 +6814,7 @@
   "nota": "",
   "linha_atual": 286,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l287",
@@ -6831,7 +6831,7 @@
   "nota": "",
   "linha_atual": 287,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l288",
@@ -6848,7 +6848,7 @@
   "nota": "",
   "linha_atual": 288,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l290",
@@ -6865,7 +6865,7 @@
   "nota": "",
   "linha_atual": 290,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l291",
@@ -6882,7 +6882,7 @@
   "nota": "",
   "linha_atual": 291,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l292",
@@ -6899,7 +6899,7 @@
   "nota": "",
   "linha_atual": 292,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l293",
@@ -6916,7 +6916,7 @@
   "nota": "",
   "linha_atual": 293,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  },
  {
   "id": "tab:cefc_blocos_l294",
@@ -6933,6 +6933,6 @@
   "nota": "",
   "linha_atual": 294,
   "valor_obtido": "`preditivo/tabelas/cefc_blocos.tex`",
-  "situacao": "artefato gerado"
+  "situacao": "artefato gerado; contexto não encontrado na tese"
  }
 ]

@@ -9,8 +9,8 @@
     "n_tentativas": 2,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 20.176,
-    "tempo_imagem_s": 8.443,
+    "tempo_roteiro_s": 16.719,
+    "tempo_imagem_s": 7.491,
     "erro_imagem": null,
     "violadas": [
       [
@@ -23,7 +23,7 @@
     {
       "r": 1,
       "semente": 1012117015,
-      "tempo_s": 10.438641299988376,
+      "tempo_s": 8.652902100002393,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -84,7 +84,7 @@
     {
       "r": 2,
       "semente": 1012117016,
-      "tempo_s": 9.73259010000038,
+      "tempo_s": 8.062960699986434,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -138,7 +138,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.375627800007351,
+    "tempo_traducao_s": 3.8963419999927282,
     "cenas_traduzidas": [
       "Siren sound and warning sign. Adult in front as a reference point.",
       "Ready backpack. Adult holding child's hand.",

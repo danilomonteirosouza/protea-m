@@ -1,16 +1,16 @@
 {
   "resumo": {
-    "id": "MARSOCH2_00200",
-    "kappa": "PM-83BF22EC0A8EA412",
-    "nivel_previsto": 7,
+    "id": "MARSOCH2_00710",
+    "kappa": "PM-C5188537D999FB54",
+    "nivel_previsto": 6,
     "decisao_cefc": "EXPLICAR",
-    "nivel_efetivo": 7,
+    "nivel_efetivo": 6,
     "conservador": false,
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 17.958,
-    "tempo_imagem_s": 9.031,
+    "tempo_roteiro_s": 12.753,
+    "tempo_imagem_s": 8.391,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -18,52 +18,52 @@
   "tentativas": [
     {
       "r": 1,
-      "semente": 1012117015,
-      "tempo_s": 17.956448700017063,
+      "semente": 3879840002,
+      "tempo_s": 12.751678500004346,
       "erro": null,
       "valido": true,
       "violadas": [],
       "detalhes": {},
       "resposta": {
-        "titulo": "Siga as Regras na Inundação",
+        "titulo": "Seguro na Inundação",
         "quadros": [
           {
-            "texto": "Pare e vá",
+            "texto": "alerta",
             "tipo": "descritivo",
-            "cena": "Criança interrompe atividade e vai até adulto.",
+            "cena": "A criança interrompe a atividade ao ver um aviso visual de alerta e se dirige ao adulto.",
             "passos": [
               1,
               2
             ]
           },
           {
-            "texto": "Mochila pronta",
+            "texto": "mochila",
             "tipo": "descritivo",
-            "cena": "Criança pega mochila com itens de emergência.",
+            "cena": "A criança pega a mochila de emergência indicada pelo adulto.",
             "passos": [
               3
             ]
           },
           {
-            "texto": "Mão segura",
+            "texto": "mão",
             "tipo": "descritivo",
-            "cena": "Criança segura mão do adulto e segue.",
+            "cena": "A criança segura na mão do adulto e segue até o ponto seguro.",
             "passos": [
               4
             ]
           },
           {
-            "texto": "Água perigosa",
+            "texto": "água",
             "tipo": "orientacao",
-            "cena": "Área alagada marcada; criança evita.",
+            "cena": "A criança não se aproxima da área marcada com água.",
             "passos": [
               5
             ]
           },
           {
-            "texto": "Respire calmo",
+            "texto": "respirar",
             "tipo": "autorregulacao",
-            "cena": "Criança respira devagar e abraça objeto de conforto no ponto seguro.",
+            "cena": "A criança permanece no ponto seguro, respira devagar e abraça seu objeto de conforto.",
             "passos": [
               6
             ]
@@ -73,21 +73,21 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.929808899993077,
+    "tempo_traducao_s": 4.751792999973986,
     "cenas_traduzidas": [
-      "Child interrupts activity, goes to adult.",
-      "Child picks up emergency backpack.",
-      "Child holds adult's hand, follows.",
-      "Flooded area marked; child avoids.",
-      "Child breathes slowly, hugs comfort item at safe spot."
+      "Child stops activity, sees warning sign, goes to adult.",
+      "Child picks up emergency backpack indicated by adult.",
+      "Child holds adult's hand, follows to safe spot.",
+      "Child stays away from area marked with water.",
+      "Child stays at safe spot, breathes slowly, hugs comfort item."
     ],
     "modo": "quadros",
     "prompts_quadros": [
-      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child interrupts activity, goes to adult.",
-      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child picks up emergency backpack.",
-      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child holds adult's hand, follows.",
-      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Flooded area marked; child avoids.",
-      "simple children's picture book illustration, clear shapes; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child breathes slowly, hugs comfort item at safe spot."
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stops activity, sees warning sign, goes to adult.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child picks up emergency backpack indicated by adult.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child holds adult's hand, follows to safe spot.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stays away from area marked with water.",
+      "simple flat pictogram, bold black outline, plain white background, AAC symbol style; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stays at safe spot, breathes slowly, hugs comfort item."
     ]
   }
 }

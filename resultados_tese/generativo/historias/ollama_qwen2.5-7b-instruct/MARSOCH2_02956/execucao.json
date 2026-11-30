@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 11.954,
-    "tempo_imagem_s": 9.793,
+    "tempo_roteiro_s": 9.75,
+    "tempo_imagem_s": 8.591,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 2100804664,
-      "tempo_s": 11.953615900012664,
+      "tempo_s": 9.749485899985302,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -73,7 +73,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.753607799997553,
+    "tempo_traducao_s": 5.035162600019248,
     "cenas_traduzidas": [
       "Water rapidly rises in the square. A high alarm sound is heard. An adult sits on the grass, watching the water level.",
       "A child runs to the adult and hands over an emergency backpack. The adult thanks and checks its contents.",

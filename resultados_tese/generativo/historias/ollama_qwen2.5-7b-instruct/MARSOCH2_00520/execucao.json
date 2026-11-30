@@ -9,8 +9,8 @@
     "n_tentativas": 3,
     "valido_primeira": false,
     "contingencia": true,
-    "tempo_roteiro_s": 30.569,
-    "tempo_imagem_s": 9.257,
+    "tempo_roteiro_s": 25.123,
+    "tempo_imagem_s": 8.293,
     "erro_imagem": null,
     "violadas": [
       [
@@ -30,7 +30,7 @@
     {
       "r": 1,
       "semente": 3006756654,
-      "tempo_s": 11.535587799997302,
+      "tempo_s": 9.3810440999805,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -91,7 +91,7 @@
     {
       "r": 2,
       "semente": 3006756655,
-      "tempo_s": 9.316438799985917,
+      "tempo_s": 7.7322104000195395,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -156,7 +156,7 @@
     {
       "r": 3,
       "semente": 3006756656,
-      "tempo_s": 9.716116800002055,
+      "tempo_s": 8.008865699986927,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -216,7 +216,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.1999657999840565,
+    "tempo_traducao_s": 4.606959400000051,
     "cenas_traduzidas": [
       "child playing; a calm visual alert (sign with a water drawing) indicates the warning and the child stops playing",
       "child approaches adult, who is nearby and smiles calmly",

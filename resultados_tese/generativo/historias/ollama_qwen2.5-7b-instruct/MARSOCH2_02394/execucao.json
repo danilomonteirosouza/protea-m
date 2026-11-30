@@ -9,8 +9,8 @@
     "n_tentativas": 2,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 22.239,
-    "tempo_imagem_s": 11.811,
+    "tempo_roteiro_s": 18.167,
+    "tempo_imagem_s": 10.25,
     "erro_imagem": null,
     "violadas": [
       [
@@ -24,7 +24,7 @@
     {
       "r": 1,
       "semente": 3707899843,
-      "tempo_s": 10.015910099988105,
+      "tempo_s": 8.268944500014186,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -89,7 +89,7 @@
     {
       "r": 2,
       "semente": 3707899844,
-      "tempo_s": 12.217402000009315,
+      "tempo_s": 9.89409750001505,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -143,7 +143,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 7.747528200008674,
+    "tempo_traducao_s": 6.564160899986746,
     "cenas_traduzidas": [
       "Sirene da defesa civil ligada, placa com desenho de água na parede. Criança brincando com blocos no chão, olhando para a parede e para o adulto.",
       "Mochila de emergência no chão ao lado do adulto. Criança caminhou até a mochila e está segurando-a.",

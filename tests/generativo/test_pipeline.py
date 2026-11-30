@@ -13,6 +13,7 @@ from protea_m.generativo.config import carregar_config
 from protea_m.generativo.contingencia import roteiro_contingencia
 from protea_m.generativo.especificacao import especificacao_para
 from protea_m.generativo.instrucao import gamma
+from protea_m.generativo.pagina import LARGURA
 from protea_m.generativo.pipeline import Gerador
 from protea_m.generativo.visual import grade, psi
 
@@ -60,7 +61,7 @@ def test_pipeline_offline(tmp_path, reg):
     for f in ("roteiro.json", "especificacao.json", "kappa.json", "pagina.png", "execucao.json"):
         assert (tmp_path / "h" / f).exists()
     img = Image.open(tmp_path / "h" / "pagina.png")
-    assert img.width == 1240
+    assert img.width == LARGURA
     # κ é determinístico (mesmo registro, mesma configuração)
     res2 = Gerador(_cfg()).gerar(_saida(5), reg)
     assert res2.kappa["kappa"] == res.kappa["kappa"]

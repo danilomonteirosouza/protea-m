@@ -9,8 +9,8 @@
     "n_tentativas": 3,
     "valido_primeira": false,
     "contingencia": true,
-    "tempo_roteiro_s": 29.042,
-    "tempo_imagem_s": 9.419,
+    "tempo_roteiro_s": 24.002,
+    "tempo_imagem_s": 8.33,
     "erro_imagem": null,
     "violadas": [
       [
@@ -30,7 +30,7 @@
     {
       "r": 1,
       "semente": 2828510065,
-      "tempo_s": 10.55801939999219,
+      "tempo_s": 8.722033199999714,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -81,7 +81,7 @@
     {
       "r": 2,
       "semente": 2828510066,
-      "tempo_s": 8.040468999999575,
+      "tempo_s": 6.673441899998579,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -129,7 +129,7 @@
     {
       "r": 3,
       "semente": 2828510067,
-      "tempo_s": 10.435532200004673,
+      "tempo_s": 8.598095900000772,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -175,7 +175,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 6.979371299996274,
+    "tempo_traducao_s": 5.950618000002578,
     "cenas_traduzidas": [
       "child playing; a calm visual warning sign (water drawing on a sign) shows the alert and the child stops playing; the child goes to the adult, who is nearby and smiles calmly; the child grabs the emergency backpack and comfort object; the adult holds the child's hand and they walk together to the safe point; the adult demonstrates that real sounds can be loud and offers earplugs",
       "the adult holds the child's hand, who stays close, away from the flooded area; the flooded area is marked off with a red tape; the child and adult pass by it",

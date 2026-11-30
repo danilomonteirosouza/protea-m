@@ -207,6 +207,7 @@ def salvar(res: ResultadoHistoria, img, pasta: Path, instrucao: dict, s: Especif
                             "meta_imagem": res.meta_imagem})
     if img is not None:
         p = pasta / "pagina.png"
-        img.save(p)
+        from .pagina import DPI
+        img.save(p, dpi=(DPI, DPI))
         arq["pagina.png"] = str(p)
     return arq

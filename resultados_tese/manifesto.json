@@ -1,9 +1,9 @@
 {
-  "data": "2026-11-29T23:36:17+00:00",
+  "data": "2026-11-30T01:44:57+00:00",
   "comando": "python -m protea_m reproduzir --provedor ollama",
   "codigo": {
     "protea_m": "2.0.0.dev0",
-    "git_commit": "d72b93f95a8c96b36bea4fc90c06267892e9e49a",
+    "git_commit": "21a887673f67f5c38b1b75430e7ac3ac4ed9e1a5",
     "python": "3.11.9",
     "plataforma": "Windows-10-10.0.26200-SP0"
   },
@@ -46,12 +46,12 @@
     "perfil": "full",
     "reutilizado": true,
     "diretorio": "resultados_tese/preditivo",
-    "manifesto_sha256": "a1eb302a4d4e0b4aed20535a25b62eb2e666cab4edf0b8c08b0bf186a4ea5f8e",
+    "manifesto_sha256": "c4fb5985df2dba4d83296ccf50627746ea77b99fef9c5856622efe5b1100b2ae",
     "predicoes_sha256": "2bb19c8ddb747f4fc4ef2f5f876c5553feb79b9ef2043174a571f438d485ff35"
   },
   "generativo": {
     "diretorio": "resultados_tese/generativo",
-    "manifesto_sha256": "2e71ab7cffe132152b1c9f087d1212a71f3596daa9320410ff0eb5853859a101",
+    "manifesto_sha256": "548d266ffe3fa68da928545b00e50264771965c87b4eacc4b4193cd76e4bb549",
     "provisorio": false
   },
   "placeholders": {
@@ -61,8 +61,8 @@
     "pendentes": 164
   },
   "tempos_s": {
-    "preditivo_s": 1.4,
-    "generativo_s": 2152.6
+    "preditivo_s": 1.5,
+    "generativo_s": 1999.0
   },
   "verificacao": {
     "ok": true,

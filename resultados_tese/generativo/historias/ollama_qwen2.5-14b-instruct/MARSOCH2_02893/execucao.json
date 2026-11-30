@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 13.6,
-    "tempo_imagem_s": 7.906,
+    "tempo_roteiro_s": 14.626,
+    "tempo_imagem_s": 7.88,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 3026491165,
-      "tempo_s": 13.598546399996849,
+      "tempo_s": 14.624410999997053,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -59,7 +59,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.472544999996899,
+    "tempo_traducao_s": 5.8086377999861725,
     "cenas_traduzidas": [
       "Kid playing, sees flood warning on adult's phone, stops, takes emergency bag, adult holds kid's hand.",
       "Kid and adult walking to safe point, flooded area marked with yellow and red tape.",

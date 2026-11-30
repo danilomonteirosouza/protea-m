@@ -9,8 +9,8 @@
     "n_tentativas": 3,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 28.241,
-    "tempo_imagem_s": 14.125,
+    "tempo_roteiro_s": 23.674,
+    "tempo_imagem_s": 12.625,
     "erro_imagem": null,
     "violadas": [
       [
@@ -26,7 +26,7 @@
     {
       "r": 1,
       "semente": 2744582673,
-      "tempo_s": 12.108843900001375,
+      "tempo_s": 10.524494999990566,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -73,7 +73,7 @@
     {
       "r": 2,
       "semente": 2744582674,
-      "tempo_s": 7.261849300004542,
+      "tempo_s": 5.969967499986524,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -120,7 +120,7 @@
     {
       "r": 3,
       "semente": 2744582675,
-      "tempo_s": 8.860764200013364,
+      "tempo_s": 7.1661813000100665,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -160,7 +160,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.483770999999251,
+    "tempo_traducao_s": 4.654089400020894,
     "cenas_traduzidas": [
       "A criança vê uma placa sonora. Corre até o adulto segurando a mão de um objeto de conforto. Uma mochila de emergência está perto. A criança segura a mão do adulto enquanto se dirigem para o carro.",
       "Água na rua. O adulto segura a mão da criança que está parada longe dele.",

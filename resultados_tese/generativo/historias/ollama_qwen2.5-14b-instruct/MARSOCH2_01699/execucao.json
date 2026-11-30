@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 16.181,
-    "tempo_imagem_s": 7.883,
+    "tempo_roteiro_s": 16.036,
+    "tempo_imagem_s": 7.555,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 2633436261,
-      "tempo_s": 16.180223999981536,
+      "tempo_s": 16.03520899999421,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -59,7 +59,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.44221129998914,
+    "tempo_traducao_s": 5.406792199995834,
     "cenas_traduzidas": [
       "Child sees warning sign and approaches adult. Child grabs indicated backpack and holds adult's hand.",
       "Child and adult walk together, pointing out flooded area and indicating to stay away.",

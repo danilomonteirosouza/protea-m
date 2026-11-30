@@ -1,43 +1,43 @@
 {
-  "titulo": "Siga as Regras na Inundação",
+  "titulo": "Seguro na Inundação",
   "quadros": [
     {
-      "texto": "Pare e vá",
+      "texto": "alerta",
       "tipo": "descritivo",
-      "cena": "Criança interrompe atividade e vai até adulto.",
+      "cena": "A criança interrompe a atividade ao ver um aviso visual de alerta e se dirige ao adulto.",
       "passos": [
         1,
         2
       ]
     },
     {
-      "texto": "Mochila pronta",
+      "texto": "mochila",
       "tipo": "descritivo",
-      "cena": "Criança pega mochila com itens de emergência.",
+      "cena": "A criança pega a mochila de emergência indicada pelo adulto.",
       "passos": [
         3
       ]
     },
     {
-      "texto": "Mão segura",
+      "texto": "mão",
       "tipo": "descritivo",
-      "cena": "Criança segura mão do adulto e segue.",
+      "cena": "A criança segura na mão do adulto e segue até o ponto seguro.",
       "passos": [
         4
       ]
     },
     {
-      "texto": "Água perigosa",
+      "texto": "água",
       "tipo": "orientacao",
-      "cena": "Área alagada marcada; criança evita.",
+      "cena": "A criança não se aproxima da área marcada com água.",
       "passos": [
         5
       ]
     },
     {
-      "texto": "Respire calmo",
+      "texto": "respirar",
       "tipo": "autorregulacao",
-      "cena": "Criança respira devagar e abraça objeto de conforto no ponto seguro.",
+      "cena": "A criança permanece no ponto seguro, respira devagar e abraça seu objeto de conforto.",
       "passos": [
         6
       ]

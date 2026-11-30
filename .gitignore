@@ -12,3 +12,5 @@ resultados_tese/**/logs/
 resultados_tese/*.out
 resultados_tese/preditivo/smoke/
 resultados_tese/preditivo/smoke_execucao.out
+# páginas PNG (sem perdas, ~4 MB cada) das histórias: versiona-se a cópia JPEG de alta qualidade
+resultados_tese/generativo/historias/**/pagina.png

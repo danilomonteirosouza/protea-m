@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 7.733,
-    "tempo_imagem_s": 6.944,
+    "tempo_roteiro_s": 6.408,
+    "tempo_imagem_s": 6.174,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 2998320669,
-      "tempo_s": 7.731302900006995,
+      "tempo_s": 6.406779000011738,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -59,7 +59,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.471545300009893,
+    "tempo_traducao_s": 3.9689849999849685,
     "cenas_traduzidas": [
       "A criança vê a placa do alerta. Corre até o adulto, que segura a mão dela. A mochila de emergência está ao lado.",
       "A água alaga a rua, mas a criança e o adulto estão perto do ponto seguro.",

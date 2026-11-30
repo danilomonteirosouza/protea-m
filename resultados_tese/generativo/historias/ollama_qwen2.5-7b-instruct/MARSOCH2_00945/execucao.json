@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 9.026,
-    "tempo_imagem_s": 8.168,
+    "tempo_roteiro_s": 7.323,
+    "tempo_imagem_s": 7.035,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 1905881585,
-      "tempo_s": 9.024360800016439,
+      "tempo_s": 7.3214243999973405,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -59,7 +59,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.738650999992387,
+    "tempo_traducao_s": 4.837980700016487,
     "cenas_traduzidas": [
       "A câmera mostra a placa com a sirene da defesa civil e o adulto olhando para a criança. A placa tem uma imagem de águas altas. O adulto segura a mão do objeto de conforto.",
       "A cena mostra água alagando o chão. O adulto segura a mão da criança, mantendo distância da água.",

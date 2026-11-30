@@ -28,7 +28,7 @@
     ],
     "reforco_seguranca": true,
     "quadro_autorregulacao": true,
-    "nivel_efetivo": 2,
+    "nivel_efetivo": 1,
     "formato": "conservador"
   },
   "hs_representacao_visual": 0,
@@ -43,6 +43,6 @@
   "hs_restricao_oral": 1,
   "hs_reforco_seguranca": 1,
   "hs_quadro_autorregulacao": 1,
-  "nivel_efetivo": 2,
+  "nivel_efetivo": 1,
   "conservador": true
 }

@@ -54,12 +54,12 @@
       "texto": "1,26 $\\pm$ 0,50"
     },
     "gen_tempo_roteiro_s": {
-      "valor": 19.2,
-      "texto": "19,2 $\\pm$ 6,5"
+      "valor": 18.8,
+      "texto": "18,8 $\\pm$ 6,4"
     },
     "gen_tempo_pagina_s": {
-      "valor": 8.4,
-      "texto": "8,4 $\\pm$ 1,8"
+      "valor": 8.0,
+      "texto": "8,0 $\\pm$ 1,6"
     },
     "gen_tentativas_rejeitadas": {
       "valor": 11,
@@ -134,12 +134,12 @@
       "texto": "1,62 $\\pm$ 0,79"
     },
     "gen_ollama_qwen2.5-7b-instruct_tempo_roteiro_s": {
-      "valor": 15.1,
-      "texto": "15,1 $\\pm$ 7,9"
+      "valor": 12.4,
+      "texto": "12,4 $\\pm$ 6,5"
     },
     "gen_ollama_qwen2.5-7b-instruct_tempo_pagina_s": {
-      "valor": 7.8,
-      "texto": "7,8 $\\pm$ 1,7"
+      "valor": 6.9,
+      "texto": "6,9 $\\pm$ 1,5"
     },
     "gen_ollama_qwen2.5-7b-instruct_tentativas_rejeitadas": {
       "valor": 32,
@@ -187,11 +187,11 @@
     },
     "hs_presimbolica_legenda": {
       "valor": null,
-      "texto": "representação fotografias reais do próprio ambiente da criança + objeto de referência concreto apresentado junto; texto sem texto na página: o adulto narra; 3 quadros; mediação adulto lê, modela e conduz fisicamente cada passo; restrições ativas: nenhuma"
+      "texto": "representação fotografias reais com gesto convencional modelado (apontar, acenar, balançar a cabeça); texto sem texto na página: o adulto narra; 3 quadros; mediação adulto lê e aponta cada quadro; criança observa e imita; restrições ativas: auditiva, visual, tátil, vestibular"
     },
     "hs_simbolica_legenda": {
       "valor": null,
-      "texto": "representação ilustrações com frases curtas (linguagem: combinação de símbolos); texto frase curta por quadro (até 5 palavras); 5 quadros; mediação leitura compartilhada: criança acompanha e responde; restrições ativas: auditiva, visual, tátil, oral/olfativa"
+      "texto": "representação pictogramas (símbolos abstratos) acompanhados da palavra escrita; texto uma palavra-chave por quadro; 5 quadros; mediação leitura compartilhada: criança acompanha e responde; restrições ativas: auditiva, visual, tátil, oral/olfativa"
     },
     "hs_conservadora_legenda": {
       "valor": null,

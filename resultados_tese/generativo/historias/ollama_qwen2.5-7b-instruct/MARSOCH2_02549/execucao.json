@@ -9,8 +9,8 @@
     "n_tentativas": 3,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 25.843,
-    "tempo_imagem_s": 7.522,
+    "tempo_roteiro_s": 21.439,
+    "tempo_imagem_s": 6.536,
     "erro_imagem": null,
     "violadas": [
       [
@@ -26,7 +26,7 @@
     {
       "r": 1,
       "semente": 3665378896,
-      "tempo_s": 8.993339699984062,
+      "tempo_s": 7.418368500017095,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -80,7 +80,7 @@
     {
       "r": 2,
       "semente": 3665378897,
-      "tempo_s": 7.551769699988654,
+      "tempo_s": 6.303886199981207,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -134,7 +134,7 @@
     {
       "r": 3,
       "semente": 3665378898,
-      "tempo_s": 9.293296199990436,
+      "tempo_s": 7.712139400013257,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -181,7 +181,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.269884899986209,
+    "tempo_traducao_s": 3.7809509999933653,
     "cenas_traduzidas": [
       "Child sees a red warning sign on the wall. Adult sits in a chair, looking at the sign.",
       "Child holds an emergency backpack. Adult holds child's hand and walks towards the exit.",

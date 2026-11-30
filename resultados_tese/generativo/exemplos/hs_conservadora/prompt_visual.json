@@ -1,5 +1,5 @@
 {
-  "texto": "Página única de história em quadrinhos. Estilo: fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 3 quadros numerados da esquerda para a direita e de cima para baixo; a última célula fica vazia.\nQuadro 1: A criança interrompe a atividade ao perceber o aviso visual de alerta na parede, vai até o adulto, pega a mochila de emergência e segura a mão do adulto para ir ao ponto seguro..\nQuadro 2: A criança e o adulto evitam a área alagada, marcada no chão com cones amarelos..\nQuadro 3: A criança e o adulto estão no ponto seguro, a criança segura o objeto de conforto e respira lentamente..\nSem texto na página (o adulto narra).",
+  "texto": "Página única de história em quadrinhos. Estilo: fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos.\nGrade: 2 colunas e 2 linhas, 3 quadros numerados da esquerda para a direita e de cima para baixo; a última célula fica vazia.\nQuadro 1: A criança interrompe a atividade ao ver o aviso visual de alerta na parede e vai até o adulto. Ela pega a mochila de emergência indicada e segura a mão do adulto..\nQuadro 2: A criança e o adulto estão no corredor evitando a área alagada. A água está marcada com fita adesiva..\nQuadro 3: A criança e o adulto estão no ponto seguro, a criança respira devagar e abraça seu objeto de conforto..\nSem texto na página (o adulto narra).",
   "estilo": "fotografia realista do ambiente da criança, com um objeto de referência concreto em destaque; paleta suave de cores pastel, fundo limpo, um único foco por quadro, sem luzes piscando, clarões, relâmpagos ou cores saturadas; cenas calmas e seguras, pessoas com expressão tranquila, sem texto dentro dos desenhos",
   "grade": {
     "colunas": 2,
@@ -29,14 +29,14 @@
     ]
   },
   "cenas": [
-    "A criança interrompe a atividade ao perceber o aviso visual de alerta na parede, vai até o adulto, pega a mochila de emergência e segura a mão do adulto para ir ao ponto seguro.",
-    "A criança e o adulto evitam a área alagada, marcada no chão com cones amarelos.",
-    "A criança e o adulto estão no ponto seguro, a criança segura o objeto de conforto e respira lentamente."
+    "A criança interrompe a atividade ao ver o aviso visual de alerta na parede e vai até o adulto. Ela pega a mochila de emergência indicada e segura a mão do adulto.",
+    "A criança e o adulto estão no corredor evitando a área alagada. A água está marcada com fita adesiva.",
+    "A criança e o adulto estão no ponto seguro, a criança respira devagar e abraça seu objeto de conforto."
   ],
   "textos": [
-    "Adulto avisa",
-    "Longe da água",
-    "Respirar calmo"
+    "Vou pegar a mochila",
+    "Ficar longe da água",
+    "Respirar devagar"
   ],
   "titulo": "Vamos para o Ponto Seguro",
   "imprimir_texto": false,

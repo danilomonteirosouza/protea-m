@@ -9,8 +9,8 @@
     "n_tentativas": 3,
     "valido_primeira": false,
     "contingencia": true,
-    "tempo_roteiro_s": 23.482,
-    "tempo_imagem_s": 7.362,
+    "tempo_roteiro_s": 19.458,
+    "tempo_imagem_s": 6.392,
     "erro_imagem": null,
     "violadas": [
       [
@@ -31,7 +31,7 @@
     {
       "r": 1,
       "semente": 197546431,
-      "tempo_s": 8.239190899999812,
+      "tempo_s": 6.8189637000032235,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -84,7 +84,7 @@
     {
       "r": 2,
       "semente": 197546432,
-      "tempo_s": 7.280975600006059,
+      "tempo_s": 6.088039900001604,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -137,7 +137,7 @@
     {
       "r": 3,
       "semente": 197546433,
-      "tempo_s": 7.960777999978745,
+      "tempo_s": 6.55000009998912,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -185,7 +185,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.926233900012448,
+    "tempo_traducao_s": 4.274695100000827,
     "cenas_traduzidas": [
       "child playing; a calm visual alert (water drawing on a sign) stops the child; child goes to adult, who smiles calmly nearby",
       "child grabs emergency backpack and comfort object; adult holds child's hand as they walk to safe zone together",

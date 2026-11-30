@@ -9,8 +9,8 @@
     "n_tentativas": 2,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 19.461,
-    "tempo_imagem_s": 7.873,
+    "tempo_roteiro_s": 15.587,
+    "tempo_imagem_s": 6.885,
     "erro_imagem": null,
     "violadas": [
       [
@@ -23,7 +23,7 @@
     {
       "r": 1,
       "semente": 1889248057,
-      "tempo_s": 10.252160300005926,
+      "tempo_s": 8.1910429999989,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -77,7 +77,7 @@
     {
       "r": 2,
       "semente": 1889248058,
-      "tempo_s": 9.20801339999889,
+      "tempo_s": 7.395025599980727,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -124,7 +124,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.633618599997135,
+    "tempo_traducao_s": 4.037268599990057,
     "cenas_traduzidas": [
       "A criança corre para encontrar o adulto após ver o alerta de inundação.",
       "A criança pega a mochila de emergência ao lado do adulto.",

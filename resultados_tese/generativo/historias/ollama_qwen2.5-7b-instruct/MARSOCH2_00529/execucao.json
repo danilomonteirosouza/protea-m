@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 9.785,
-    "tempo_imagem_s": 6.932,
+    "tempo_roteiro_s": 8.158,
+    "tempo_imagem_s": 6.266,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 2296277788,
-      "tempo_s": 9.783142199972644,
+      "tempo_s": 8.156440899998415,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -66,7 +66,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 3.660467300011078,
+    "tempo_traducao_s": 3.3512536000052933,
     "cenas_traduzidas": [
       "Water design plaque with siren on. Adult nearby.",
       "Adult holds emergency backpack. Child holds adult's hand.",

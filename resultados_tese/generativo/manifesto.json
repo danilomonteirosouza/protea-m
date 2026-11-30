@@ -1,8 +1,8 @@
 {
   "provisorio": false,
-  "data": "2026-11-29T23:36:16+00:00",
+  "data": "2026-11-30T01:44:56+00:00",
   "comando": "python -m protea_m reproduzir --provedor ollama",
-  "tempo_execucao_s": 2152.5,
+  "tempo_execucao_s": 1999.0,
   "codigo": {
     "protea_m": "2.0.0.dev0",
     "python": "3.11.9",
@@ -208,36 +208,43 @@
   },
   "exemplos": {
     "hs_presimbolica": {
-      "id": "MARSOCH2_00070",
-      "kappa": "PM-3059A74BA512410E",
-      "nivel_previsto": 1,
+      "id": "MARSOCH2_02377",
+      "kappa": "PM-D2FF6C684263165B",
+      "nivel_previsto": 4,
       "decisao_cefc": "EXPLICAR",
       "contingencia": false,
-      "n_tentativas": 2,
+      "n_tentativas": 1,
+      "escolha": "autor",
       "especificacao": {
-        "representacao_visual": "fotografias reais do próprio ambiente da criança + objeto de referência concreto apresentado junto",
+        "representacao_visual": "fotografias reais com gesto convencional modelado (apontar, acenar, balançar a cabeça)",
         "texto": "sem texto na página: o adulto narra",
         "acoes_por_instrucao": "1 ação por instrução",
         "numero_quadros": "3 quadros",
-        "mediacao_adulto": "adulto lê, modela e conduz fisicamente cada passo",
-        "restricoes_ativas": [],
-        "reforco_seguranca": false,
+        "mediacao_adulto": "adulto lê e aponta cada quadro; criança observa e imita",
+        "restricoes_ativas": [
+          "auditiva",
+          "visual",
+          "tátil",
+          "vestibular"
+        ],
+        "reforco_seguranca": true,
         "quadro_autorregulacao": false,
-        "nivel_efetivo": 1,
+        "nivel_efetivo": 4,
         "formato": "padrão"
       }
     },
     "hs_simbolica": {
-      "id": "MARSOCH2_00200",
-      "kappa": "PM-83BF22EC0A8EA412",
-      "nivel_previsto": 7,
+      "id": "MARSOCH2_00710",
+      "kappa": "PM-C5188537D999FB54",
+      "nivel_previsto": 6,
       "decisao_cefc": "EXPLICAR",
       "contingencia": false,
       "n_tentativas": 1,
+      "escolha": "autor",
       "especificacao": {
-        "representacao_visual": "ilustrações com frases curtas (linguagem: combinação de símbolos)",
-        "texto": "frase curta por quadro (até 5 palavras)",
-        "acoes_por_instrucao": "até 3 ações por instrução",
+        "representacao_visual": "pictogramas (símbolos abstratos) acompanhados da palavra escrita",
+        "texto": "uma palavra-chave por quadro",
+        "acoes_por_instrucao": "1 ação por instrução",
         "numero_quadros": "5 quadros",
         "mediacao_adulto": "leitura compartilhada: criança acompanha e responde",
         "restricoes_ativas": [
@@ -248,17 +255,18 @@
         ],
         "reforco_seguranca": false,
         "quadro_autorregulacao": true,
-        "nivel_efetivo": 7,
+        "nivel_efetivo": 6,
         "formato": "padrão"
       }
     },
     "hs_conservadora": {
-      "id": "MARSOCH2_00258",
-      "kappa": "PM-F766403E91E5A139",
-      "nivel_previsto": 3,
+      "id": "MARSOCH2_02186",
+      "kappa": "PM-02BE22C09F288562",
+      "nivel_previsto": 1,
       "decisao_cefc": "ABSTER",
       "contingencia": false,
       "n_tentativas": 1,
+      "escolha": "autor",
       "especificacao": {
         "representacao_visual": "fotografias reais do próprio ambiente da criança + objeto de referência concreto apresentado junto",
         "texto": "sem texto na página: o adulto narra",
@@ -274,10 +282,10 @@
         ],
         "reforco_seguranca": true,
         "quadro_autorregulacao": true,
-        "nivel_efetivo": 2,
+        "nivel_efetivo": 1,
         "formato": "conservador"
       }
     }
   },
-  "regra_exemplos": "primeiro id da amostra em cada critério (provedor principal): I–IV+EXPLICAR; V–VII+EXPLICAR; ABSTER"
+  "regra_exemplos": "critérios (provedor principal): I–IV+EXPLICAR; V–VII+EXPLICAR; ABSTER; id escolhido pelo autor em configs/exemplos_tese.yaml quando atende ao critério, senão o primeiro id"
 }

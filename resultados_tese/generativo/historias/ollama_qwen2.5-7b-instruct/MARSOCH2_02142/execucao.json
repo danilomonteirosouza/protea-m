@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 10.05,
-    "tempo_imagem_s": 7.702,
+    "tempo_roteiro_s": 8.313,
+    "tempo_imagem_s": 7.159,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 2069234042,
-      "tempo_s": 10.048223499994492,
+      "tempo_s": 8.311368399998173,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -73,7 +73,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 3.6304598999849986,
+    "tempo_traducao_s": 3.3110244999988936,
     "cenas_traduzidas": [
       "Siren and alert sign. Adult looking.",
       "Emergency backpack beside. Child grabbing backpack.",

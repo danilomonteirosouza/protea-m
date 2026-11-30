@@ -14,6 +14,7 @@ from protea_m.generativo.config import ConfigProvedor
 from protea_m.generativo.contingencia import roteiro_contingencia
 from protea_m.generativo.especificacao import especificacao_para
 from protea_m.generativo.instrucao import gamma
+from protea_m.generativo.pagina import LARGURA
 from protea_m.generativo.provedores.anthropic_texto import Anthropic, esquema_compativel
 from protea_m.generativo.provedores.imagem import Diffusers, criar_provedor_imagem
 from protea_m.generativo.provedores.texto import Offline, criar_provedor_texto, extrair_json
@@ -199,4 +200,4 @@ def test_imagem_erro_vira_pagina_offline(caso):
 def test_imagem_offline(caso):
     s, _c, h = caso
     r = criar_provedor_imagem(ConfigProvedor("offline")).gerar(psi(h, s), 1)
-    assert r.erro is None and r.imagem.width == 1240
+    assert r.erro is None and r.imagem.width == LARGURA

@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 14.315,
-    "tempo_imagem_s": 7.656,
+    "tempo_roteiro_s": 15.784,
+    "tempo_imagem_s": 7.484,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 1091138971,
-      "tempo_s": 14.308946100005414,
+      "tempo_s": 15.776667400001315,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -59,7 +59,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.176087600004394,
+    "tempo_traducao_s": 5.452830099995481,
     "cenas_traduzidas": [
       "Child stops activity, sees wall alert, goes to adult. Takes emergency backpack, holds adult's hand.",
       "Child and adult in hallway, avoiding flooded area. Water marked with tape.",

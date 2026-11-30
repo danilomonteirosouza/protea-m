@@ -9,8 +9,8 @@
     "n_tentativas": 2,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 31.598,
-    "tempo_imagem_s": 8.525,
+    "tempo_roteiro_s": 24.842,
+    "tempo_imagem_s": 7.347,
     "erro_imagem": null,
     "violadas": [
       [
@@ -23,7 +23,7 @@
     {
       "r": 1,
       "semente": 3665378896,
-      "tempo_s": 16.479214999999385,
+      "tempo_s": 12.967922499985434,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -77,7 +77,7 @@
     {
       "r": 2,
       "semente": 3665378897,
-      "tempo_s": 15.115357600006973,
+      "tempo_s": 11.870981399988523,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -124,7 +124,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.270746900001541,
+    "tempo_traducao_s": 4.578814899985446,
     "cenas_traduzidas": [
       "Child stops activity, sees warning sign, walks to adult.",
       "Child grabs emergency backpack, holds adult's hand, walks together.",

@@ -179,6 +179,11 @@ def executar(predicoes: str | Path, explicador: str | None = None, n_por_estrato
             g.pimg.liberar()
         por_prov.append((g, slug, resultados, _indicadores(resultados)))
 
+    # ---------------------------------------------------------------- cópias JPEG das páginas (versionáveis)
+    from .pagina import salvar_jpeg
+    for png in sorted((destino / "historias").glob("*/*/pagina.png")):
+        salvar_jpeg(png)
+
     # ---------------------------------------------------------------- tabelas
     colunas = [_coluna(I) for *_x, I in por_prov]
     linhas_res = [[rot] + [c[k] for c in colunas] for k, rot in enumerate(ROTULOS_RESUMO)]
@@ -193,6 +198,11 @@ def executar(predicoes: str | Path, explicador: str | None = None, n_por_estrato
     # ---------------------------------------------------------------- exemplos (provedor principal)
     exemplos = {}
     (destino / "figuras").mkdir(parents=True, exist_ok=True)
+    escolhidos = {}
+    arq_ex = RAIZ / "configs" / "exemplos_tese.yaml"
+    if arq_ex.exists():
+        import yaml
+        escolhidos = yaml.safe_load(arq_ex.read_text(encoding="utf-8")) or {}
     for nome, crit in CRITERIOS_EXEMPLOS.items():
         cand = sorted((r for r in resultados if crit(r)), key=lambda r: r.id)
         pasta_ex = destino / "exemplos" / nome
@@ -200,12 +210,14 @@ def executar(predicoes: str | Path, explicador: str | None = None, n_por_estrato
         if not cand:
             exemplos[nome] = None
             continue
-        r = cand[0]
+        preferido = [r for r in cand if r.id == escolhidos.get(nome)]
+        r = preferido[0] if preferido else cand[0]
         shutil.copytree(destino / "historias" / slug0 / r.id, pasta_ex)
         shutil.copy(pasta_ex / "pagina.png", destino / "figuras" / f"{nome}.png")
+        shutil.copy(pasta_ex / "pagina.jpg", destino / "figuras" / f"{nome}.jpg")
         exemplos[nome] = {"id": r.id, "kappa": r.kappa["kappa"], "nivel_previsto": r.saida_preditiva["nivel_previsto"],
                           "decisao_cefc": r.saida_preditiva["decisao_cefc"], "contingencia": r.contingencia,
-                          "n_tentativas": len(r.tentativas),
+                          "n_tentativas": len(r.tentativas), "escolha": "autor" if preferido else "regra",
                           "especificacao": Especificacao.de_dict(r.especificacao).descricao()}
 
     # ---------------------------------------------------------------- valores
@@ -278,8 +290,8 @@ def executar(predicoes: str | Path, explicador: str | None = None, n_por_estrato
                      "marsoch": publico(MARSOCH), "marsoch_sha256": _sha(MARSOCH)},
         "amostra": {"semente": semente_amostra, "n_por_estrato": n_por_estrato, "ids": ids, "estratos": estratos},
         "exemplos": exemplos,
-        "regra_exemplos": "primeiro id da amostra em cada critério (provedor principal): I–IV+EXPLICAR; "
-                          "V–VII+EXPLICAR; ABSTER",
+        "regra_exemplos": "critérios (provedor principal): I–IV+EXPLICAR; V–VII+EXPLICAR; ABSTER; id escolhido pelo "
+                          "autor em configs/exemplos_tese.yaml quando atende ao critério, senão o primeiro id",
     }
     (destino / "manifesto.json").write_text(json.dumps(manifesto, ensure_ascii=False, indent=2, default=str),
                                             encoding="utf-8")

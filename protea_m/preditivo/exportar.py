@@ -85,7 +85,8 @@ def _plt():
     import matplotlib.pyplot as plt
     plt.rcParams.update({"font.family": "serif", "font.size": 9, "axes.grid": True, "grid.alpha": 0.3,
                          "grid.linewidth": 0.5, "axes.spines.top": False, "axes.spines.right": False,
-                         "pdf.fonttype": 42, "savefig.bbox": "tight", "axes.formatter.use_locale": False})
+                         "pdf.fonttype": 42, "savefig.bbox": "tight", "axes.formatter.use_locale": False,
+                         "savefig.dpi": 300, "figure.dpi": 150})
     return plt
 
 
@@ -455,6 +456,8 @@ def fig_matriz_confusao(cm, caminho):
     ax.set_ylabel("Nível verdadeiro")
     cb = fig.colorbar(im, ax=ax, fraction=0.046, pad=0.04)
     cb.set_label("Proporção da linha")
+    from matplotlib.ticker import FuncFormatter
+    cb.ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:.1f}".replace(".", ",")))
     fig.savefig(caminho)
     plt.close(fig)
 
@@ -539,12 +542,8 @@ def fig_fronteira_custo(resumo_o, cm_, modelos, caminho, V=None):
         sd = float(resumo_o.loc[m, ("kappa_w", "std")])
         pts.append((m, x, yv))
         _, mk, _ = ESTILOS[i % len(ESTILOS)]
-        ax.errorbar([x], [yv], yerr=[sd], fmt=mk, color="0.1", markersize=6, capsize=2, linewidth=0.9,
-                    markerfacecolor="white" if m != "elm" else "0.1", zorder=3)
-    ordem_x = sorted(pts, key=lambda p: p[1])
-    for j, (m, x, yv) in enumerate(ordem_x):
-        ax.annotate(NOMES_MODELOS[m], (x, yv), textcoords="offset points", xytext=(6, 5 if j % 2 == 0 else -12),
-                    fontsize=7)
+        ax.errorbar([x], [yv], yerr=[sd], fmt=mk, color="0.1", markersize=7, capsize=2, linewidth=0.9,
+                    markerfacecolor="white" if m != "elm" else "0.1", zorder=3, label=NOMES_MODELOS[m])
     # não dominados: nenhum outro com treino <= e kappa_w >= (com pelo menos uma desigualdade estrita)
     nd = [p for p in pts if not any((q[1] <= p[1] and q[2] >= p[2]) and (q[1] < p[1] or q[2] > p[2])
                                     for q in pts)]
@@ -561,7 +560,7 @@ def fig_fronteira_custo(resumo_o, cm_, modelos, caminho, V=None):
     ax.set_ylabel("$\\kappa_w$ quadrático (média $\\pm$ dp nas dobras)")
     virgula(ax)
     ax.margins(x=0.3)
-    ax.legend(frameon=False, fontsize=7.5, loc="upper center", bbox_to_anchor=(0.5, -0.14), ncol=2)
+    ax.legend(frameon=False, fontsize=7.5, loc="upper center", bbox_to_anchor=(0.5, -0.14), ncol=3)
     fig.savefig(caminho)
     plt.close(fig)
 

@@ -9,8 +9,8 @@
     "n_tentativas": 2,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 26.329,
-    "tempo_imagem_s": 7.383,
+    "tempo_roteiro_s": 29.773,
+    "tempo_imagem_s": 7.496,
     "erro_imagem": null,
     "violadas": [
       [
@@ -23,7 +23,7 @@
     {
       "r": 1,
       "semente": 4149511107,
-      "tempo_s": 13.72767439999734,
+      "tempo_s": 14.500067999993917,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -70,7 +70,7 @@
     {
       "r": 2,
       "semente": 4149511108,
-      "tempo_s": 12.597435100004077,
+      "tempo_s": 15.270111200021347,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -110,7 +110,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.878047700010939,
+    "tempo_traducao_s": 5.240253299998585,
     "cenas_traduzidas": [
       "Kid stops, sees flood warning, approaches adult, grabs emergency bag. Adult extends hand to walk.",
       "Adult and kid walk through flooded area, warning sign present.",

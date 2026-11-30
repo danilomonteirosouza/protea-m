@@ -9,8 +9,8 @@
     "n_tentativas": 2,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 15.642,
-    "tempo_imagem_s": 6.69,
+    "tempo_roteiro_s": 13.182,
+    "tempo_imagem_s": 5.91,
     "erro_imagem": null,
     "violadas": [
       [
@@ -23,7 +23,7 @@
     {
       "r": 1,
       "semente": 1292087985,
-      "tempo_s": 7.610236400010763,
+      "tempo_s": 6.630035799986217,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -70,7 +70,7 @@
     {
       "r": 2,
       "semente": 1292087986,
-      "tempo_s": 8.03099659999134,
+      "tempo_s": 6.551783600007184,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -110,7 +110,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 4.221890599990729,
+    "tempo_traducao_s": 3.741105499997502,
     "cenas_traduzidas": [
       "Child in the backyard playing, sees the red warning sign, walks to the adult at the gate.",
       "Child grabs the emergency backpack, holds the adult's hand while they leave for the safe point.",

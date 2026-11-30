@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 20.958,
-    "tempo_imagem_s": 17.962,
+    "tempo_roteiro_s": 19.864,
+    "tempo_imagem_s": 17.335,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 2744582673,
-      "tempo_s": 20.949809299985645,
+      "tempo_s": 19.858869000017876,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -59,7 +59,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.275117099983618,
+    "tempo_traducao_s": 5.501705800008494,
     "cenas_traduzidas": [
       "Child stops activity, sees danger sign, approaches adult, grabs backpack, holds hand while moving.",
       "Child and adult arrive at safe spot, near flooded area sign, stay away from it.",

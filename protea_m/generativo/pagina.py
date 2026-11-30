@@ -14,11 +14,14 @@ from PIL import Image, ImageDraw, ImageFont
 
 from .visual import PromptVisual
 
-LARGURA = 1240
-MARGEM = 40
-ESPACO = 28
-ALTURA_TITULO = 110
-ALTURA_LEGENDA = 120
+ESCALA = 2                  # página em alta resolução: 2480 px de largura (A4 a 300 dpi)
+LARGURA = 1240 * ESCALA
+MARGEM = 40 * ESCALA
+ESPACO = 28 * ESCALA
+ALTURA_TITULO = 110 * ESCALA
+ALTURA_LEGENDA = 120 * ESCALA
+DPI = 300
+ALTURA_RODAPE = 80 * ESCALA
 FUNDO = (255, 255, 255)
 BORDA = (70, 70, 70)
 PALETA_SUAVE = [(222, 235, 247), (229, 245, 224), (254, 240, 217), (239, 237, 245), (253, 224, 221),
@@ -68,10 +71,21 @@ def ilustracao_offline(cena: str, j: int, lado: int) -> Image.Image:
     """Ilustração substituta determinística: fundo suave, número do quadro e a cena descrita."""
     img = Image.new("RGB", (lado, lado), PALETA_SUAVE[(j - 1) % len(PALETA_SUAVE)])
     d = ImageDraw.Draw(img)
-    d.ellipse((lado / 2 - 46, 34, lado / 2 + 46, 126), outline=BORDA, width=4)
-    _texto_centralizado(d, (lado / 2 - 46, 34, lado / 2 + 46, 126), str(j), fonte(48, True))
-    _texto_centralizado(d, (24, 150, lado - 24, lado - 24), cena, fonte(22), cor=(60, 60, 60), max_linhas=12)
+    e = lado / 1180  # proporcional ao lado da célula
+    d.ellipse((lado / 2 - 46 * e * 2, 34 * e * 2, lado / 2 + 46 * e * 2, 126 * e * 2), outline=BORDA,
+              width=max(2, int(4 * e * 2)))
+    _texto_centralizado(d, (lado / 2 - 46 * e * 2, 34 * e * 2, lado / 2 + 46 * e * 2, 126 * e * 2), str(j),
+                        fonte(int(48 * e * 2), True))
+    _texto_centralizado(d, (24 * e * 2, 150 * e * 2, lado - 24 * e * 2, lado - 24 * e * 2), cena,
+                        fonte(int(22 * e * 2)), cor=(60, 60, 60), max_linhas=12)
     return img
+
+
+def salvar_jpeg(png: Path, qualidade: int = 92) -> Path:
+    """Cópia JPEG de alta qualidade (mesma resolução, 300 dpi) da página, leve para versionar e publicar."""
+    destino = Path(png).with_suffix(".jpg")
+    Image.open(png).convert("RGB").save(destino, quality=qualidade, subsampling=0, optimize=True, dpi=(DPI, DPI))
+    return destino
 
 
 def compor_pagina(pv: PromptVisual, ilustracoes: list[Image.Image | None], rodape: str = "") -> Image.Image:
@@ -79,10 +93,11 @@ def compor_pagina(pv: PromptVisual, ilustracoes: list[Image.Image | None], rodap
     linhas = pv.grade["linhas"]
     lado = (LARGURA - 2 * MARGEM - ESPACO) // 2
     alt_leg = ALTURA_LEGENDA if pv.imprimir_texto else 0
-    altura = ALTURA_TITULO + linhas * (lado + alt_leg + ESPACO) + MARGEM + 40
+    altura = ALTURA_TITULO + linhas * (lado + alt_leg + ESPACO) + MARGEM + ALTURA_RODAPE
     pag = Image.new("RGB", (LARGURA, altura), FUNDO)
     d = ImageDraw.Draw(pag)
-    _texto_centralizado(d, (MARGEM, 20, LARGURA - MARGEM, ALTURA_TITULO - 10), pv.titulo, fonte(40, True))
+    _texto_centralizado(d, (MARGEM, 20 * ESCALA, LARGURA - MARGEM, ALTURA_TITULO - 10 * ESCALA), pv.titulo,
+                        fonte(40 * ESCALA, True))
     for j in range(Q):
         lin, col = j // 2, j % 2
         x = MARGEM + col * (lado + ESPACO)
@@ -90,11 +105,14 @@ def compor_pagina(pv: PromptVisual, ilustracoes: list[Image.Image | None], rodap
         ilu = ilustracoes[j] if j < len(ilustracoes) else None
         if ilu is None:
             ilu = ilustracao_offline(pv.cenas[j], j + 1, lado)
-        pag.paste(ilu.convert("RGB").resize((lado, lado)), (x, y))
-        d.rectangle((x, y, x + lado, y + lado + alt_leg), outline=BORDA, width=3)
+        pag.paste(ilu.convert("RGB").resize((lado, lado), Image.LANCZOS), (x, y))
+        d.rectangle((x, y, x + lado, y + lado + alt_leg), outline=BORDA, width=3 * ESCALA)
         if pv.imprimir_texto:
-            _texto_centralizado(d, (x, y + lado, x + lado, y + lado + alt_leg), pv.textos[j], fonte(36, True))
+            _texto_centralizado(d, (x, y + lado, x + lado, y + lado + alt_leg), pv.textos[j],
+                                fonte(36 * ESCALA, True))
     # célula vazia (Q ímpar): permanece em branco
     if rodape:
-        d.text((MARGEM, altura - 40), rodape, font=fonte(16), fill=(120, 120, 120))
+        f_rod = fonte(22 * ESCALA)
+        for i, li in enumerate(_quebrar(d, rodape, f_rod, LARGURA - 2 * MARGEM)[:2]):
+            d.text((MARGEM, altura - ALTURA_RODAPE + i * (f_rod.size + 8)), li, font=f_rod, fill=(90, 90, 90))
     return pag

@@ -9,8 +9,8 @@
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 13.623,
-    "tempo_imagem_s": 7.865,
+    "tempo_roteiro_s": 13.356,
+    "tempo_imagem_s": 7.77,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -19,7 +19,7 @@
     {
       "r": 1,
       "semente": 2152615283,
-      "tempo_s": 13.620108399976743,
+      "tempo_s": 13.353352799982531,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -59,7 +59,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.373523100017337,
+    "tempo_traducao_s": 5.596042799996212,
     "cenas_traduzidas": [
       "Kid stops playing, sees warning sign, walks to adult, grabs emergency backpack.",
       "Kid and adult walk hand-in-hand in flooded area, water marks show danger, adult guides kid away from it.",

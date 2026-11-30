@@ -1,16 +1,16 @@
 {
   "resumo": {
-    "id": "MARSOCH2_00258",
-    "kappa": "PM-F766403E91E5A139",
-    "nivel_previsto": 3,
+    "id": "MARSOCH2_02186",
+    "kappa": "PM-02BE22C09F288562",
+    "nivel_previsto": 1,
     "decisao_cefc": "ABSTER",
-    "nivel_efetivo": 2,
+    "nivel_efetivo": 1,
     "conservador": true,
     "n_tentativas": 1,
     "valido_primeira": true,
     "contingencia": false,
-    "tempo_roteiro_s": 15.423,
-    "tempo_imagem_s": 7.63,
+    "tempo_roteiro_s": 15.784,
+    "tempo_imagem_s": 7.484,
     "erro_imagem": null,
     "violadas": [],
     "erros_provedor": []
@@ -18,8 +18,8 @@
   "tentativas": [
     {
       "r": 1,
-      "semente": 3976620172,
-      "tempo_s": 15.421644500020193,
+      "semente": 1091138971,
+      "tempo_s": 15.776667400001315,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -28,9 +28,9 @@
         "titulo": "Vamos para o Ponto Seguro",
         "quadros": [
           {
-            "texto": "Adulto avisa",
+            "texto": "Vou pegar a mochila",
             "tipo": "descritivo",
-            "cena": "A criança interrompe a atividade ao perceber o aviso visual de alerta na parede, vai até o adulto, pega a mochila de emergência e segura a mão do adulto para ir ao ponto seguro.",
+            "cena": "A criança interrompe a atividade ao ver o aviso visual de alerta na parede e vai até o adulto. Ela pega a mochila de emergência indicada e segura a mão do adulto.",
             "passos": [
               1,
               2,
@@ -39,17 +39,17 @@
             ]
           },
           {
-            "texto": "Longe da água",
+            "texto": "Ficar longe da água",
             "tipo": "orientacao",
-            "cena": "A criança e o adulto evitam a área alagada, marcada no chão com cones amarelos.",
+            "cena": "A criança e o adulto estão no corredor evitando a área alagada. A água está marcada com fita adesiva.",
             "passos": [
               5
             ]
           },
           {
-            "texto": "Respirar calmo",
+            "texto": "Respirar devagar",
             "tipo": "autorregulacao",
-            "cena": "A criança e o adulto estão no ponto seguro, a criança segura o objeto de conforto e respira lentamente.",
+            "cena": "A criança e o adulto estão no ponto seguro, a criança respira devagar e abraça seu objeto de conforto.",
             "passos": [
               6
             ]
@@ -59,17 +59,17 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.176814000005834,
+    "tempo_traducao_s": 5.452830099995481,
     "cenas_traduzidas": [
-      "Kid stops activity, sees wall alert, goes to adult, grabs emergency bag, holds adult's hand to safe spot.",
-      "Kid and adult avoid flooded area marked with yellow cones.",
-      "Kid and adult at safe spot, kid holds comfort item, breathes slowly."
+      "Child stops activity, sees wall alert, goes to adult. Takes emergency backpack, holds adult's hand.",
+      "Child and adult in hallway, avoiding flooded area. Water marked with tape.",
+      "Child and adult at safe point. Child breathes slowly, hugs comfort item."
     ],
     "modo": "quadros",
     "prompts_quadros": [
-      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Kid stops activity, sees wall alert, goes to adult, grabs emergency bag, holds adult's hand to safe spot.",
-      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Kid and adult avoid flooded area marked with yellow cones.",
-      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Kid and adult at safe spot, kid holds comfort item, breathes slowly."
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child stops activity, sees wall alert, goes to adult. Takes emergency backpack, holds adult's hand.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult in hallway, avoiding flooded area. Water marked with tape.",
+      "realistic photograph of a child at home, one concrete reference object clearly visible; soft pastel colors, plain clean background, single focus, calm lighting; calm and safe scene, people with relaxed expressions, no text, no letters. Child and adult at safe point. Child breathes slowly, hugs comfort item."
     ]
   }
 }

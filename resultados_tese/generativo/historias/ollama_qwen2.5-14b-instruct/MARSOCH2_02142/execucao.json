@@ -9,8 +9,8 @@
     "n_tentativas": 2,
     "valido_primeira": false,
     "contingencia": false,
-    "tempo_roteiro_s": 35.989,
-    "tempo_imagem_s": 9.313,
+    "tempo_roteiro_s": 28.488,
+    "tempo_imagem_s": 8.134,
     "erro_imagem": null,
     "violadas": [
       [
@@ -23,7 +23,7 @@
     {
       "r": 1,
       "semente": 2069234042,
-      "tempo_s": 18.31628259998979,
+      "tempo_s": 14.791244100022595,
       "erro": null,
       "valido": false,
       "violadas": [
@@ -84,7 +84,7 @@
     {
       "r": 2,
       "semente": 2069234043,
-      "tempo_s": 17.66949879997992,
+      "tempo_s": 13.693839700019453,
       "erro": null,
       "valido": true,
       "violadas": [],
@@ -138,7 +138,7 @@
     }
   ],
   "meta_imagem": {
-    "tempo_traducao_s": 5.135565900010988,
+    "tempo_traducao_s": 4.549996999994619,
     "cenas_traduzidas": [
       "Child sees sign, stops. Adult nearby.",
       "Child grabs emergency bag, holds it.",
